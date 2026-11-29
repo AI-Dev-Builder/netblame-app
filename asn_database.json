@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-11-28T05:36:33.177Z",
+  "updated_at": "2026-11-29T04:43:26.557Z",
   "source": "PeeringDB",
-  "entry_count": 36059,
+  "entry_count": 36063,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -97729,7 +97729,7 @@
       "type": "Unknown"
     },
     "210699": {
-      "name": "WEDEPLOY (INFRAWIRE.NET)",
+      "name": "INFRAWIRE.NET",
       "type": "Network Services"
     },
     "152648": {
@@ -100302,7 +100302,7 @@
     },
     "201251": {
       "name": "HOSTZERO",
-      "type": "Unknown"
+      "type": "Content"
     },
     "402182": {
       "name": "Hazel Sudzilouski",
@@ -102638,7 +102638,7 @@
     },
     "329740": {
       "name": "TRYANNET SOLUTIONS LIMITED",
-      "type": "Cable/DSL/ISP"
+      "type": "Enterprise"
     },
     "275740": {
       "name": "COM PROVEDOR DE INTERNET E EQUIPAMENTO",
@@ -103429,8 +103429,8 @@
       "type": "Educational/Research"
     },
     "402570": {
-      "name": "PANDAISP",
-      "type": "Unknown"
+      "name": "PANDA LLC",
+      "type": "Network Services"
     },
     "197176": {
       "name": "Kyliecdn",
@@ -109366,7 +109366,7 @@
     },
     "218057": {
       "name": "766 INFORMATION CONSULTING",
-      "type": "Unknown"
+      "type": "Enterprise"
     },
     "206996": {
       "name": "zap-hosting",
@@ -109866,7 +109866,7 @@
     },
     "217955": {
       "name": "TIMOTHYNELSO",
-      "type": "Unknown"
+      "type": "Educational/Research"
     },
     "401586": {
       "name": "SQUIRREL",
@@ -109874,6 +109874,22 @@
     },
     "217954": {
       "name": "TES286-AS",
+      "type": "Unknown"
+    },
+    "56897": {
+      "name": "RedSwitches SG",
+      "type": "Content"
+    },
+    "213569": {
+      "name": "LUCIA-AS",
+      "type": "Unknown"
+    },
+    "273914": {
+      "name": "273914",
+      "type": "Unknown"
+    },
+    "274585": {
+      "name": "ASN274585",
       "type": "Unknown"
     },
     "22822": {
@@ -142810,7 +142826,7 @@
     },
     "142205": {
       "name": "NetOz",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "139649": {
       "name": "Digitize Networks",
@@ -144081,7 +144097,7 @@
       "type": "Content"
     },
     "218215": {
-      "name": "Artem Zinoviev",
+      "name": "NETWORK !",
       "type": "Network Services"
     },
     "218218": {
