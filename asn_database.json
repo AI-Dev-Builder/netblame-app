@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-11-29T04:43:26.557Z",
+  "updated_at": "2026-11-30T05:17:11.552Z",
   "source": "PeeringDB",
-  "entry_count": 36063,
+  "entry_count": 36064,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -5476,10 +5476,6 @@
       "name": "Coolhousing",
       "type": "Content"
     },
-    "42896": {
-      "name": "TOV NPF ACS-Group",
-      "type": "NSP"
-    },
     "21232": {
       "name": "GGA Maur",
       "type": "Cable/DSL/ISP"
@@ -9817,7 +9813,7 @@
       "type": "NSP"
     },
     "24006": {
-      "name": "Knossos Networks Limited",
+      "name": "Liverton Limited",
       "type": "Cable/DSL/ISP"
     },
     "33047": {
@@ -66333,8 +66329,8 @@
       "type": "Unknown"
     },
     "399577": {
-      "name": "SUREFIRE",
-      "type": "Unknown"
+      "name": "SureFire Internet",
+      "type": "Cable/DSL/ISP"
     },
     "141612": {
       "name": "PT Mukti Dua Bersama",
@@ -89230,7 +89226,7 @@
     },
     "141040": {
       "name": "CHELMER",
-      "type": "Unknown"
+      "type": "Enterprise"
     },
     "46063": {
       "name": "GTNET-ID",
@@ -94702,7 +94698,7 @@
     },
     "139373": {
       "name": "Akses Artha Media",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "208084": {
       "name": "ELVD",
@@ -109874,7 +109870,7 @@
     },
     "217954": {
       "name": "TES286-AS",
-      "type": "Unknown"
+      "type": "Educational/Research"
     },
     "56897": {
       "name": "RedSwitches SG",
@@ -109891,6 +109887,14 @@
     "274585": {
       "name": "ASN274585",
       "type": "Unknown"
+    },
+    "134828": {
+      "name": "MEDIAONE-AS-AP",
+      "type": "Cable/DSL/ISP"
+    },
+    "275318": {
+      "name": "ASN275318",
+      "type": "Cable/DSL/ISP"
     },
     "22822": {
       "name": "Edgio - AS22822",
@@ -129828,10 +129832,6 @@
       "name": "CIPTA TRIMETIKA",
       "type": "Cable/DSL/ISP"
     },
-    "211498": {
-      "name": "Calvin Caris",
-      "type": "Educational/Research"
-    },
     "55659": {
       "name": "Omadata IX Route Servers",
       "type": "Route Server"
@@ -144255,6 +144255,10 @@
     "154563": {
       "name": "XIS-AS-AP",
       "type": "Cable/DSL/ISP"
+    },
+    "403125": {
+      "name": "QILAK",
+      "type": "Content"
     }
   }
 }
