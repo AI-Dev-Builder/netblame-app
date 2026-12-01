@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-11-30T05:17:11.552Z",
+  "updated_at": "2026-12-01T13:11:04.101Z",
   "source": "PeeringDB",
-  "entry_count": 36064,
+  "entry_count": 36078,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -15062,7 +15062,7 @@
     },
     "394109": {
       "name": "CFH CABLE INC",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "327872": {
       "name": "IBITS Internet",
@@ -25698,7 +25698,7 @@
     },
     "197612": {
       "name": "UltraVM",
-      "type": "Unknown"
+      "type": "Enterprise"
     },
     "33133": {
       "name": "CopperNet Systems Inc",
@@ -60302,7 +60302,7 @@
     },
     "211448": {
       "name": "WEBCONEX",
-      "type": "Enterprise"
+      "type": "NSP"
     },
     "16189": {
       "name": "KLEE",
@@ -65657,7 +65657,7 @@
       "type": "Cable/DSL/ISP"
     },
     "17471": {
-      "name": "Grameen Cybernet",
+      "name": "Grameen CyberNet",
       "type": "Cable/DSL/ISP"
     },
     "55815": {
@@ -72292,10 +72292,6 @@
       "name": "Rio Online Telecomunicações e Informática Ltda Me",
       "type": "Cable/DSL/ISP"
     },
-    "136290": {
-      "name": "Country Online Services",
-      "type": "Cable/DSL/ISP"
-    },
     "37796": {
       "name": "CV-IXP Route Servers",
       "type": "Route Server"
@@ -75628,6 +75624,10 @@
       "name": "Mykola Turskyi",
       "type": "Educational/Research"
     },
+    "199439": {
+      "name": "Dreamlink sp. z o.o.",
+      "type": "Cable/DSL/ISP"
+    },
     "198895": {
       "name": "TechAde",
       "type": "Cable/DSL/ISP"
@@ -76867,10 +76867,6 @@
     "26533": {
       "name": "STiBaRC",
       "type": "Content"
-    },
-    "151366": {
-      "name": "AKM INTERNET INSTALLATION SERVICES",
-      "type": "Cable/DSL/ISP"
     },
     "150945": {
       "name": "Harrisma Data Citta",
@@ -80187,6 +80183,10 @@
     "133712": {
       "name": "Spectra Technologies India Private Limited",
       "type": "Unknown"
+    },
+    "151992": {
+      "name": "Jet Cyber Net",
+      "type": "Cable/DSL/ISP"
     },
     "152007": {
       "name": "AIX Route Servers",
@@ -89204,10 +89204,6 @@
       "name": "Aufa Berkah Media",
       "type": "NSP"
     },
-    "33481": {
-      "name": "BELWAVE COMMUNICATIONS",
-      "type": "Unknown"
-    },
     "274661": {
       "name": "ASN274661 Mega Router Telecom",
       "type": "Cable/DSL/ISP"
@@ -89223,10 +89219,6 @@
     "401429": {
       "name": "PRIME-ONE",
       "type": "Unknown"
-    },
-    "141040": {
-      "name": "CHELMER",
-      "type": "Enterprise"
     },
     "46063": {
       "name": "GTNET-ID",
@@ -97113,8 +97105,8 @@
       "type": "Unknown"
     },
     "269855": {
-      "name": "WORLD CONNECTION",
-      "type": "Unknown"
+      "name": "WORLD CONNECTIONS",
+      "type": "Cable/DSL/ISP"
     },
     "135162": {
       "name": "eUP-University of the Philippines System",
@@ -100143,6 +100135,10 @@
     "154486": {
       "name": "lessismore",
       "type": "Non-Profit"
+    },
+    "142201": {
+      "name": "PT Axindo Infinitas Network",
+      "type": "Cable/DSL/ISP"
     },
     "201392": {
       "name": "Team Inverse",
@@ -104369,8 +104365,8 @@
       "type": "Cable/DSL/ISP"
     },
     "200999": {
-      "name": "pl-cloudferro",
-      "type": "Unknown"
+      "name": "CloudFerro",
+      "type": "Content"
     },
     "219352": {
       "name": "KuronekoServer",
@@ -107330,7 +107326,7 @@
     },
     "401144": {
       "name": "Corvaglia Networks",
-      "type": "Unknown"
+      "type": "Educational/Research"
     },
     "154938": {
       "name": "PT DIGITECH INDO NETRA",
@@ -107383,6 +107379,10 @@
     "7066": {
       "name": "VATECH-NET",
       "type": "Unknown"
+    },
+    "154833": {
+      "name": "PT WIRA HASTA JITU",
+      "type": "Cable/DSL/ISP"
     },
     "152584": {
       "name": "Infinivan2",
@@ -109584,10 +109584,6 @@
       "name": "CLOUD FIVE",
       "type": "Unknown"
     },
-    "218093": {
-      "name": "CarlHost",
-      "type": "Unknown"
-    },
     "403218": {
       "name": "FURRY-LLC",
       "type": "Unknown"
@@ -109718,7 +109714,7 @@
     },
     "273951": {
       "name": "PASTAZATV S.A.",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "402834": {
       "name": "ESKIMO-SOFTWARE",
@@ -109895,6 +109891,62 @@
     "275318": {
       "name": "ASN275318",
       "type": "Cable/DSL/ISP"
+    },
+    "198691": {
+      "name": "spaceadmins",
+      "type": "Unknown"
+    },
+    "219090": {
+      "name": "FIBERGARDEN",
+      "type": "Non-Profit"
+    },
+    "206722": {
+      "name": "LUXAIR-AS",
+      "type": "Unknown"
+    },
+    "217946": {
+      "name": "BWN-AS",
+      "type": "Unknown"
+    },
+    "217936": {
+      "name": "AI7KU",
+      "type": "Unknown"
+    },
+    "217945": {
+      "name": "WEXNET",
+      "type": "Unknown"
+    },
+    "218316": {
+      "name": "SpaceCore BYOIP",
+      "type": "Content"
+    },
+    "274914": {
+      "name": "274914",
+      "type": "Government"
+    },
+    "28439": {
+      "name": "28439",
+      "type": "Unknown"
+    },
+    "136137": {
+      "name": "RILEYNET-AS-AP",
+      "type": "Unknown"
+    },
+    "155121": {
+      "name": "AIVPS-AS-AP",
+      "type": "Unknown"
+    },
+    "39101": {
+      "name": "PITEL",
+      "type": "Unknown"
+    },
+    "218148": {
+      "name": "Volna Network",
+      "type": "Unknown"
+    },
+    "329854": {
+      "name": "LINAXNET SOLUTION LIMITED",
+      "type": "NSP"
     },
     "22822": {
       "name": "Edgio - AS22822",
@@ -134616,6 +134668,10 @@
       "name": "Behrndt-IT",
       "type": "Unknown"
     },
+    "136290": {
+      "name": "Country Online Services",
+      "type": "Cable/DSL/ISP"
+    },
     "329138": {
       "name": "Banco Caboverdiano de Negócios",
       "type": "Unknown"
@@ -135756,10 +135812,6 @@
       "name": "PROJECT ELIV",
       "type": "Content"
     },
-    "199439": {
-      "name": "Dreamlink sp. z o.o.",
-      "type": "Cable/DSL/ISP"
-    },
     "198981": {
       "name": "netshield :-)",
       "type": "Content"
@@ -136139,6 +136191,10 @@
     "150982": {
       "name": "Diskominfo Kampar",
       "type": "Government"
+    },
+    "151366": {
+      "name": "AKM INTERNET INSTALLATION SERVICES",
+      "type": "Cable/DSL/ISP"
     },
     "151112": {
       "name": "MAHALAXMI NET",
@@ -136757,8 +136813,8 @@
       "type": "Cable/DSL/ISP"
     },
     "198037": {
-      "name": "SPACECORE SOLUTION LTD",
-      "type": "NSP"
+      "name": "SpaceCore",
+      "type": "Content"
     },
     "151533": {
       "name": "PT. Sarana Optima Berdikari",
@@ -137435,10 +137491,6 @@
     "216367": {
       "name": "FUSSELIG",
       "type": "Content"
-    },
-    "151992": {
-      "name": "Jet Cyber Net",
-      "type": "Cable/DSL/ISP"
     },
     "206322": {
       "name": "Österreichische Post AG",
@@ -140264,6 +140316,14 @@
       "name": "NATHANMOORE",
       "type": "Unknown"
     },
+    "33481": {
+      "name": "BELWAVE COMMUNICATIONS",
+      "type": "Cable/DSL/ISP"
+    },
+    "141040": {
+      "name": "CHELMER",
+      "type": "Enterprise"
+    },
     "61790": {
       "name": "CETEL",
       "type": "Unknown"
@@ -142437,7 +142497,7 @@
       "type": "Cable/DSL/ISP"
     },
     "202934": {
-      "name": "SINCITY HOSTING",
+      "name": "SINCITY HOSTING LLC",
       "type": "Content"
     },
     "202734": {
@@ -142679,10 +142739,6 @@
     "51219": {
       "name": "K2 Cloud",
       "type": "Enterprise"
-    },
-    "142201": {
-      "name": "PT Axindo Infinitas Network",
-      "type": "Cable/DSL/ISP"
     },
     "41714": {
       "name": "SpotNet_Ltd",
@@ -143884,10 +143940,6 @@
       "name": "TEAMRIVERBUBBLES",
       "type": "Educational/Research"
     },
-    "154833": {
-      "name": "PT WIRA HASTA JITU",
-      "type": "Cable/DSL/ISP"
-    },
     "218605": {
       "name": "Hamza Deniz Yilmaz",
       "type": "Content"
@@ -144231,6 +144283,10 @@
     "218024": {
       "name": "SYSTEMCROSSING",
       "type": "Educational/Research"
+    },
+    "218093": {
+      "name": "CarlHost",
+      "type": "Content"
     },
     "398892": {
       "name": "Quad9 Administrative",
