@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-01T13:11:04.101Z",
+  "updated_at": "2026-12-02T19:17:49.683Z",
   "source": "PeeringDB",
-  "entry_count": 36078,
+  "entry_count": 36101,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -36552,6 +36552,10 @@
       "name": "Vero Internet AS267085",
       "type": "Cable/DSL/ISP"
     },
+    "137912": {
+      "name": "EXTREMELINK (SMC-Pvt.) Limited.",
+      "type": "Unknown"
+    },
     "4575": {
       "name": "CyberHouse",
       "type": "Unknown"
@@ -39825,7 +39829,7 @@
       "type": "Unknown"
     },
     "209757": {
-      "name": "brillia-as",
+      "name": "Cava Energia",
       "type": "Cable/DSL/ISP"
     },
     "3389": {
@@ -40198,7 +40202,7 @@
     },
     "267745": {
       "name": "TELECOMUNICACIONES WIFIRED",
-      "type": "Network Services"
+      "type": "Cable/DSL/ISP"
     },
     "42500": {
       "name": "FOOBAR AS",
@@ -48506,7 +48510,7 @@
     },
     "13215": {
       "name": "Convey Plus",
-      "type": "Cable/DSL/ISP"
+      "type": "Enterprise"
     },
     "207910": {
       "name": "DAM64",
@@ -52578,7 +52582,7 @@
     },
     "16545": {
       "name": "OSSDS",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "10160": {
       "name": "KDDIKOREA",
@@ -55569,7 +55573,7 @@
       "type": "Unknown"
     },
     "17413": {
-      "name": "DODO-TW-ISP",
+      "name": "Dodo (AS17413)",
       "type": "Cable/DSL/ISP"
     },
     "37061": {
@@ -59530,10 +59534,6 @@
     },
     "137645": {
       "name": "Macro Signal Pvt Ltd",
-      "type": "Cable/DSL/ISP"
-    },
-    "328819": {
-      "name": "Bluecentrix",
       "type": "Cable/DSL/ISP"
     },
     "141463": {
@@ -92938,7 +92938,7 @@
     },
     "273192": {
       "name": "ALFIBER TELECOMUNICACIONES S.A.C.",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "153664": {
       "name": "PT NAOMI AURORA TEKNOLOGI",
@@ -94847,10 +94847,6 @@
     "206568": {
       "name": "FR-ALTSYSNET",
       "type": "Unknown"
-    },
-    "215685": {
-      "name": "Dotnet",
-      "type": "NSP"
     },
     "34696": {
       "name": "Mismelink Networks",
@@ -97129,7 +97125,7 @@
       "type": "Cable/DSL/ISP"
     },
     "152873": {
-      "name": "NEODY-NET",
+      "name": "Neodyland",
       "type": "Educational/Research"
     },
     "132061": {
@@ -101333,8 +101329,8 @@
       "type": "Unknown"
     },
     "264055": {
-      "name": "WOOMER REIS DE LACERDA -ME",
-      "type": "Unknown"
+      "name": "WL TELECOM LTDA",
+      "type": "Cable/DSL/ISP"
     },
     "199892": {
       "name": "Muhammad Akmal Hazim Bin Hafizul Rasydan",
@@ -103018,10 +103014,6 @@
     },
     "150937": {
       "name": "PT Neutron Mitra Nusantara",
-      "type": "Unknown"
-    },
-    "154680": {
-      "name": "UBIFI CONNECT",
       "type": "Unknown"
     },
     "149680": {
@@ -105225,7 +105217,7 @@
       "type": "Unknown"
     },
     "401130": {
-      "name": "SATURN-ASN-01",
+      "name": "SaturnDotDev",
       "type": "Unknown"
     },
     "153980": {
@@ -105233,7 +105225,7 @@
       "type": "Unknown"
     },
     "53336": {
-      "name": "BSQL-AS-01",
+      "name": "BSQL Networking",
       "type": "Content"
     },
     "213783": {
@@ -105265,7 +105257,7 @@
       "type": "Unknown"
     },
     "200275": {
-      "name": "scsynergy-as",
+      "name": "sc synergy",
       "type": "Unknown"
     },
     "402790": {
@@ -105285,7 +105277,7 @@
       "type": "Unknown"
     },
     "15304": {
-      "name": "WASHOE-NET",
+      "name": "Washoe County",
       "type": "Unknown"
     },
     "219134": {
@@ -105357,7 +105349,7 @@
       "type": "Unknown"
     },
     "329452": {
-      "name": "ORG-ANCL1-AFRINIC",
+      "name": "Alwen Networks",
       "type": "Unknown"
     },
     "275808": {
@@ -105381,7 +105373,7 @@
       "type": "Unknown"
     },
     "402766": {
-      "name": "MARKVD-NET",
+      "name": "Mark Van Daele, Sole Proprietorship",
       "type": "Content"
     },
     "154522": {
@@ -105417,7 +105409,7 @@
       "type": "NSP"
     },
     "329341": {
-      "name": "ORG-TTCS1-AFRINIC",
+      "name": "Tatu Telecom Company SEZ",
       "type": "Cable/DSL/ISP"
     },
     "264477": {
@@ -105593,7 +105585,7 @@
       "type": "Unknown"
     },
     "329748": {
-      "name": "ORG-ML18-AFRINIC",
+      "name": "Molotel",
       "type": "Unknown"
     },
     "42241": {
@@ -105605,7 +105597,7 @@
       "type": "Network Services"
     },
     "329755": {
-      "name": "ORG-EUCL1-AFRINIC",
+      "name": "ENERGY UTILITY CORPORATION (EUCL)",
       "type": "Unknown"
     },
     "274005": {
@@ -105617,7 +105609,7 @@
       "type": "Cable/DSL/ISP"
     },
     "26194": {
-      "name": "26194",
+      "name": "123.com.ve",
       "type": "Unknown"
     },
     "219123": {
@@ -105653,7 +105645,7 @@
       "type": "Unknown"
     },
     "1254": {
-      "name": "AS1254",
+      "name": "National Aeronautics and Space Administration",
       "type": "Unknown"
     },
     "36003": {
@@ -105665,7 +105657,7 @@
       "type": "Content"
     },
     "37654": {
-      "name": "ORG-RMoE1-AFRINIC",
+      "name": "Rwanda Ministry of Education",
       "type": "Unknown"
     },
     "274494": {
@@ -105673,7 +105665,7 @@
       "type": "Cable/DSL/ISP"
     },
     "219051": {
-      "name": "XND-NET",
+      "name": "X Next Digital",
       "type": "NSP"
     },
     "274207": {
@@ -105717,7 +105709,7 @@
       "type": "Cable/DSL/ISP"
     },
     "402725": {
-      "name": "1N7ER-NET",
+      "name": "1n7er.net",
       "type": "Content"
     },
     "266184": {
@@ -105797,7 +105789,7 @@
       "type": "Content"
     },
     "21139": {
-      "name": "EU-SONY-ITE",
+      "name": "Sony Europe",
       "type": "Unknown"
     },
     "402732": {
@@ -105825,7 +105817,7 @@
       "type": "Unknown"
     },
     "218981": {
-      "name": "Astral-Clocktower-LLC",
+      "name": "Astral Clocktower",
       "type": "Content"
     },
     "329785": {
@@ -105881,7 +105873,7 @@
       "type": "Unknown"
     },
     "32424": {
-      "name": "SYMBIOTIC-NET",
+      "name": "Symbiotic Networks",
       "type": "Unknown"
     },
     "402117": {
@@ -105905,7 +105897,7 @@
       "type": "Network Services"
     },
     "329786": {
-      "name": "ORG-SSIL1-AFRINIC",
+      "name": "Syndeo Solutions International",
       "type": "Network Services"
     },
     "218961": {
@@ -105953,7 +105945,7 @@
       "type": "Cable/DSL/ISP"
     },
     "219015": {
-      "name": "maevi-as",
+      "name": "Mae Vielle",
       "type": "Unknown"
     },
     "3507": {
@@ -106157,7 +106149,7 @@
       "type": "Content"
     },
     "218942": {
-      "name": "FIL-NET",
+      "name": "Forge Innovation",
       "type": "Cable/DSL/ISP"
     },
     "30350": {
@@ -106181,7 +106173,7 @@
       "type": "Cable/DSL/ISP"
     },
     "37802": {
-      "name": "ORG-MISP1-AFRINIC",
+      "name": "Malawi Internet Service Providers Association - MISPA",
       "type": "Unknown"
     },
     "218907": {
@@ -106193,7 +106185,7 @@
       "type": "Content"
     },
     "219173": {
-      "name": "MTNET !",
+      "name": "MTNET (AS219173)",
       "type": "NSP"
     },
     "218904": {
@@ -106233,7 +106225,7 @@
       "type": "Unknown"
     },
     "219207": {
-      "name": "AS-FUYANG-SIQIN",
+      "name": "YIYUAN CHEN",
       "type": "Cable/DSL/ISP"
     },
     "12533": {
@@ -106309,7 +106301,7 @@
       "type": "Enterprise"
     },
     "329599": {
-      "name": "ORG-MCL9-AFRINIC",
+      "name": "Megin Cloud",
       "type": "Unknown"
     },
     "218882": {
@@ -106382,14 +106374,14 @@
     },
     "219280": {
       "name": "Astrondo",
-      "type": "Unknown"
+      "type": "Enterprise"
     },
     "275827": {
       "name": "VSNET CIPO",
       "type": "Unknown"
     },
     "329783": {
-      "name": "ORG-KSL1-AFRINIC",
+      "name": "KEPTIS SYSTEMS",
       "type": "Unknown"
     },
     "152885": {
@@ -106429,11 +106421,11 @@
       "type": "Unknown"
     },
     "402810": {
-      "name": "TDDT-NET",
+      "name": "TDDT",
       "type": "Unknown"
     },
     "329630": {
-      "name": "ORG-TNL7-AFRINIC",
+      "name": "Tego Networks",
       "type": "Network Services"
     },
     "154804": {
@@ -106489,7 +106481,7 @@
       "type": "NSP"
     },
     "218805": {
-      "name": "STACKLAYER-NET",
+      "name": "Stacklayer Communications",
       "type": "Content"
     },
     "197448": {
@@ -106525,7 +106517,7 @@
       "type": "Unknown"
     },
     "37421": {
-      "name": "ORG-CL9-AFRINIC",
+      "name": "Cellulant",
       "type": "Unknown"
     },
     "271750": {
@@ -106573,7 +106565,7 @@
       "type": "Unknown"
     },
     "329782": {
-      "name": "ORG-VTPD1-AFRINIC",
+      "name": "Vertical Telecom - Prestação de Serviços",
       "type": "Unknown"
     },
     "268704": {
@@ -106625,7 +106617,7 @@
       "type": "Cable/DSL/ISP"
     },
     "36014": {
-      "name": "ONE-STOP-INTERNET",
+      "name": "One-Stop Communications of PA",
       "type": "Cable/DSL/ISP"
     },
     "199967": {
@@ -106661,7 +106653,7 @@
       "type": "Unknown"
     },
     "402932": {
-      "name": "BCN-NET",
+      "name": "BlueComet Networks",
       "type": "Enterprise"
     },
     "218772": {
@@ -106669,7 +106661,7 @@
       "type": "NSP"
     },
     "328318": {
-      "name": "ORG-RNDE1-AFRINIC",
+      "name": "Réseau National d'Education et de Recherche du Mali - MALIREN",
       "type": "Educational/Research"
     },
     "273475": {
@@ -106681,7 +106673,7 @@
       "type": "Unknown"
     },
     "329610": {
-      "name": "ORG-KNPD1-AFRINIC",
+      "name": "Kenya National Police Deposit Taking Savings and Credit Co-Operative Society",
       "type": "Enterprise"
     },
     "275798": {
@@ -106697,7 +106689,7 @@
       "type": "Content"
     },
     "329686": {
-      "name": "ORG-RNPD1-AFRINIC",
+      "name": "Ramos Network Prestação de Serviços",
       "type": "NSP"
     },
     "205900": {
@@ -106797,11 +106789,11 @@
       "type": "Network Services"
     },
     "218740": {
-      "name": "simonova-as",
+      "name": "Diana Simonova",
       "type": "Enterprise"
     },
     "329470": {
-      "name": "ORG-AFB1-AFRINIC",
+      "name": "Afriland First Bank",
       "type": "Enterprise"
     },
     "264586": {
@@ -106909,7 +106901,7 @@
       "type": "Cable/DSL/ISP"
     },
     "329805": {
-      "name": "ORG-AWNS1-AFRINIC",
+      "name": "ATTIC WIFI & NETWORK SYSTEMS",
       "type": "Unknown"
     },
     "272232": {
@@ -106949,7 +106941,7 @@
       "type": "Cable/DSL/ISP"
     },
     "218699": {
-      "name": "NLSYS-NET",
+      "name": "NexusLayer Systems",
       "type": "Unknown"
     },
     "394030": {
@@ -106965,7 +106957,7 @@
       "type": "Unknown"
     },
     "285": {
-      "name": "DNIC-AS-00285",
+      "name": "Headquarters, USAISC",
       "type": "Unknown"
     },
     "218722": {
@@ -106993,7 +106985,7 @@
       "type": "NSP"
     },
     "213846": {
-      "name": "nalmi-as",
+      "name": "NALMI",
       "type": "Unknown"
     },
     "153889": {
@@ -107017,7 +107009,7 @@
       "type": "Cable/DSL/ISP"
     },
     "395571": {
-      "name": "TYR-VLT-110",
+      "name": "Tyler Vault",
       "type": "Unknown"
     },
     "53809": {
@@ -107081,7 +107073,7 @@
       "type": "Cable/DSL/ISP"
     },
     "329749": {
-      "name": "ORG-ABL3-AFRINIC",
+      "name": "AIRNET BROADBAND",
       "type": "Unknown"
     },
     "218652": {
@@ -107125,7 +107117,7 @@
       "type": "Content"
     },
     "398377": {
-      "name": "SHRUG-NET",
+      "name": "Shrug.Host",
       "type": "Unknown"
     },
     "214857": {
@@ -107145,7 +107137,7 @@
       "type": "Unknown"
     },
     "214302": {
-      "name": "LOOMIS-NET",
+      "name": "Loomis",
       "type": "Enterprise"
     },
     "266337": {
@@ -107177,7 +107169,7 @@
       "type": "Cable/DSL/ISP"
     },
     "329812": {
-      "name": "ORG-SZPL1-AFRINIC",
+      "name": "Spusu ZA",
       "type": "Unknown"
     },
     "212353": {
@@ -107233,7 +107225,7 @@
       "type": "Unknown"
     },
     "218954": {
-      "name": "NETZONE !",
+      "name": "NETZONE Teknoloji ve Savunma Sanayi Ticaret Anonim Sirketi",
       "type": "Unknown"
     },
     "56178": {
@@ -107377,7 +107369,7 @@
       "type": "Unknown"
     },
     "7066": {
-      "name": "VATECH-NET",
+      "name": "Virginia Polytechnic Institute and State Univ",
       "type": "Unknown"
     },
     "154833": {
@@ -107669,7 +107661,7 @@
       "type": "Cable/DSL/ISP"
     },
     "218842": {
-      "name": "SEIBERT-HOSTING-1",
+      "name": "Seibert Group",
       "type": "Unknown"
     },
     "219018": {
@@ -107677,7 +107669,7 @@
       "type": "Unknown"
     },
     "403016": {
-      "name": "MELO-THE-ROCKET",
+      "name": "ViVa Games",
       "type": "Content"
     },
     "154950": {
@@ -107705,7 +107697,7 @@
       "type": "Educational/Research"
     },
     "402861": {
-      "name": "SL-AS-1",
+      "name": "StratusLIVE",
       "type": "Enterprise"
     },
     "218558": {
@@ -107721,7 +107713,7 @@
       "type": "Unknown"
     },
     "400929": {
-      "name": "WRI-ASN-A",
+      "name": "Wood River Internet",
       "type": "Unknown"
     },
     "197344": {
@@ -107913,7 +107905,7 @@
       "type": "Cable/DSL/ISP"
     },
     "50284": {
-      "name": "DLINE-AS",
+      "name": "DLine Media (AS50284)",
       "type": "NSP"
     },
     "218751": {
@@ -108189,7 +108181,7 @@
       "type": "Unknown"
     },
     "218373": {
-      "name": "SAPISCH-NET",
+      "name": "Sandro Pischinger",
       "type": "Educational/Research"
     },
     "218381": {
@@ -108541,7 +108533,7 @@
       "type": "Cable/DSL/ISP"
     },
     "17674": {
-      "name": "IWNOC26-NET",
+      "name": "Internet Week 2026",
       "type": "Non-Profit"
     },
     "63084": {
@@ -108625,7 +108617,7 @@
       "type": "Network Services"
     },
     "403102": {
-      "name": "SLEEPTIME-NETWORK",
+      "name": "Dreamstation Systems",
       "type": "Enterprise"
     },
     "218268": {
@@ -108669,7 +108661,7 @@
       "type": "Unknown"
     },
     "84": {
-      "name": "DNIC-AS-00084",
+      "name": "Navy Network Information Center (NNIC) (AS84)",
       "type": "Unknown"
     },
     "155039": {
@@ -108745,7 +108737,7 @@
       "type": "Unknown"
     },
     "23155": {
-      "name": "HTC-NET",
+      "name": "HARRISONVILLE TELEPHONE",
       "type": "Cable/DSL/ISP"
     },
     "218239": {
@@ -108765,7 +108757,7 @@
       "type": "Enterprise"
     },
     "402294": {
-      "name": "RT-NET",
+      "name": "Redland Trust",
       "type": "Unknown"
     },
     "154777": {
@@ -108865,7 +108857,7 @@
       "type": "NSP"
     },
     "218210": {
-      "name": "MPL-NET",
+      "name": "Matthias Plassmann",
       "type": "Unknown"
     },
     "218564": {
@@ -109041,7 +109033,7 @@
       "type": "Content"
     },
     "218280": {
-      "name": "HILDREY-NET",
+      "name": "Stephen Hildrey",
       "type": "Unknown"
     },
     "44671": {
@@ -109054,10 +109046,6 @@
     },
     "149737": {
       "name": "Data Lintas Media Indonesia",
-      "type": "Unknown"
-    },
-    "394381": {
-      "name": "L7-CONNECT",
       "type": "Unknown"
     },
     "403061": {
@@ -109141,7 +109129,7 @@
       "type": "Unknown"
     },
     "25846": {
-      "name": "US-CLOUDNIUM-01",
+      "name": "Cloudnium",
       "type": "Unknown"
     },
     "274196": {
@@ -109266,7 +109254,7 @@
     },
     "218213": {
       "name": "ceccun",
-      "type": "Unknown"
+      "type": "Educational/Research"
     },
     "403229": {
       "name": "SULPHANIC",
@@ -109333,7 +109321,7 @@
       "type": "Cable/DSL/ISP"
     },
     "218058": {
-      "name": "VUJCEC-NET",
+      "name": "Hrvoje Vujcec",
       "type": "Enterprise"
     },
     "218065": {
@@ -109366,7 +109354,7 @@
     },
     "206996": {
       "name": "zap-hosting",
-      "type": "Unknown"
+      "type": "Content"
     },
     "328494": {
       "name": "3D WIRELESS PLUS",
@@ -109405,7 +109393,7 @@
       "type": "Unknown"
     },
     "42431": {
-      "name": "B-NET",
+      "name": "BiConsult",
       "type": "Cable/DSL/ISP"
     },
     "218097": {
@@ -109462,7 +109450,7 @@
     },
     "50332": {
       "name": "SQUILD",
-      "type": "Unknown"
+      "type": "Content"
     },
     "218039": {
       "name": "Serverhelden",
@@ -109509,7 +109497,7 @@
       "type": "Unknown"
     },
     "151802": {
-      "name": "FSAS-AS-MM",
+      "name": "FIND SOLUTION AND SERVICES",
       "type": "Unknown"
     },
     "214829": {
@@ -109664,10 +109652,6 @@
       "name": "Green E Solutions",
       "type": "Unknown"
     },
-    "142202": {
-      "name": "Sinergi Jaringan Telekomunikasi",
-      "type": "Unknown"
-    },
     "329846": {
       "name": "WAKANET INTERNET SOLUTIONS",
       "type": "Cable/DSL/ISP"
@@ -109745,7 +109729,7 @@
       "type": "Unknown"
     },
     "154864": {
-      "name": "IDNIC-TELIM-ID",
+      "name": "Telematika Lintas Media",
       "type": "Cable/DSL/ISP"
     },
     "209872": {
@@ -109761,7 +109745,7 @@
       "type": "Unknown"
     },
     "153347": {
-      "name": "LCTLAOS-AS-AP",
+      "name": "Lao Communication Technology Sole",
       "type": "Unknown"
     },
     "218008": {
@@ -109789,31 +109773,31 @@
       "type": "NSP"
     },
     "267434": {
-      "name": "ASN267434",
+      "name": "Xingu Assessoria em Redes Ltda ME",
       "type": "Unknown"
     },
     "155068": {
-      "name": "IDNIC-GUGIK-ID",
+      "name": "Gugik Digital Indonesia",
       "type": "Unknown"
     },
     "217971": {
-      "name": "TEMP-AS",
+      "name": "Niklas Temp",
       "type": "Network Services"
     },
     "64410": {
-      "name": "BELICOMNET-AS",
+      "name": "BELICOM.NET",
       "type": "Cable/DSL/ISP"
     },
     "204552": {
-      "name": "POPILNYANET-AS",
+      "name": "POPILNYA.NET",
       "type": "Cable/DSL/ISP"
     },
     "217963": {
-      "name": "TUTNETONLINE-AS",
+      "name": "TUTNETONLINE LTD",
       "type": "Unknown"
     },
     "275120": {
-      "name": "275120",
+      "name": "VELINETWORK SRL",
       "type": "Unknown"
     },
     "217962": {
@@ -109821,11 +109805,11 @@
       "type": "Unknown"
     },
     "274226": {
-      "name": "274226",
+      "name": "ISP PROVEEDOR DE SERVICIOS DE INTERNET",
       "type": "Cable/DSL/ISP"
     },
     "210971": {
-      "name": "FR0ZEN-AS",
+      "name": "Dennis Beck",
       "type": "Unknown"
     },
     "403085": {
@@ -109833,7 +109817,7 @@
       "type": "Unknown"
     },
     "25502": {
-      "name": "EKM-NET",
+      "name": "ELECTRONIC COMMUNICATION NETWORK",
       "type": "Cable/DSL/ISP"
     },
     "218098": {
@@ -109841,7 +109825,7 @@
       "type": "Unknown"
     },
     "25281": {
-      "name": "MTM-AS",
+      "name": "MTM",
       "type": "Cable/DSL/ISP"
     },
     "217984": {
@@ -109853,7 +109837,7 @@
       "type": "Unknown"
     },
     "155139": {
-      "name": "BITASERVER-AS-AP",
+      "name": "BitaServer",
       "type": "Unknown"
     },
     "217955": {
@@ -109865,7 +109849,7 @@
       "type": "Unknown"
     },
     "217954": {
-      "name": "TES286-AS",
+      "name": "TES286",
       "type": "Educational/Research"
     },
     "56897": {
@@ -109873,23 +109857,23 @@
       "type": "Content"
     },
     "213569": {
-      "name": "LUCIA-AS",
+      "name": "Lucia Volkland",
       "type": "Unknown"
     },
     "273914": {
-      "name": "273914",
+      "name": "FIBRAMAX TEL",
       "type": "Unknown"
     },
     "274585": {
-      "name": "ASN274585",
+      "name": "COREVAULT DATACENTER",
       "type": "Unknown"
     },
     "134828": {
-      "name": "MEDIAONE-AS-AP",
+      "name": "Media One",
       "type": "Cable/DSL/ISP"
     },
     "275318": {
-      "name": "ASN275318",
+      "name": "3I PROVIDER",
       "type": "Cable/DSL/ISP"
     },
     "198691": {
@@ -109901,11 +109885,7 @@
       "type": "Non-Profit"
     },
     "206722": {
-      "name": "LUXAIR-AS",
-      "type": "Unknown"
-    },
-    "217946": {
-      "name": "BWN-AS",
+      "name": "LUXAIR, Societe Luxembourgeoise de Navigation Aerienne",
       "type": "Unknown"
     },
     "217936": {
@@ -109921,20 +109901,20 @@
       "type": "Content"
     },
     "274914": {
-      "name": "274914",
+      "name": "DEPARTAMENTO DEL ARAUCA",
       "type": "Government"
     },
     "28439": {
-      "name": "28439",
+      "name": "Mediared Telecomunicaciones",
       "type": "Unknown"
     },
     "136137": {
-      "name": "RILEYNET-AS-AP",
+      "name": "RileyNet",
       "type": "Unknown"
     },
     "155121": {
-      "name": "AIVPS-AS-AP",
-      "type": "Unknown"
+      "name": "AIVPS",
+      "type": "Content"
     },
     "39101": {
       "name": "PITEL",
@@ -109947,6 +109927,94 @@
     "329854": {
       "name": "LINAXNET SOLUTION LIMITED",
       "type": "NSP"
+    },
+    "217969": {
+      "name": "Ben Tolley",
+      "type": "Educational/Research"
+    },
+    "399950": {
+      "name": "ATORI LLC",
+      "type": "Unknown"
+    },
+    "54223": {
+      "name": "ETRAILER",
+      "type": "Enterprise"
+    },
+    "44546": {
+      "name": "ALFA TELECOM (AS44546)",
+      "type": "Unknown"
+    },
+    "215029": {
+      "name": "OXIGEN Data Center",
+      "type": "Unknown"
+    },
+    "35030": {
+      "name": "Comfone",
+      "type": "Unknown"
+    },
+    "204966": {
+      "name": "ERIKM",
+      "type": "Unknown"
+    },
+    "217927": {
+      "name": "ORQOO",
+      "type": "Unknown"
+    },
+    "217918": {
+      "name": "ProxPanel",
+      "type": "NSP"
+    },
+    "217925": {
+      "name": "ANKRO PRODUCTS",
+      "type": "Unknown"
+    },
+    "217916": {
+      "name": "SUBNETPANEL-EU",
+      "type": "NSP"
+    },
+    "403284": {
+      "name": "ETHRYN",
+      "type": "Unknown"
+    },
+    "200097": {
+      "name": "Linksma",
+      "type": "Unknown"
+    },
+    "212337": {
+      "name": "PatrasBroadband",
+      "type": "Unknown"
+    },
+    "14027": {
+      "name": "BEACONWIRELESS",
+      "type": "Unknown"
+    },
+    "403116": {
+      "name": "Drawbridge Digital",
+      "type": "Content"
+    },
+    "141455": {
+      "name": "Halum Properties (HALPROP)",
+      "type": "Unknown"
+    },
+    "401935": {
+      "name": "DEEPFIELD",
+      "type": "Unknown"
+    },
+    "138445": {
+      "name": "Lightspeed Hosting (AS138445)",
+      "type": "Unknown"
+    },
+    "200513": {
+      "name": "STM-NVR",
+      "type": "Unknown"
+    },
+    "329090": {
+      "name": "Alhadatha Alalamiya for telecommunications and information technology",
+      "type": "Unknown"
+    },
+    "218001": {
+      "name": "MyRemoteMac",
+      "type": "Unknown"
     },
     "22822": {
       "name": "Edgio - AS22822",
@@ -116389,7 +116457,7 @@
       "type": "NSP"
     },
     "203923": {
-      "name": "Hoyoverse Network",
+      "name": "Suzukumo Network",
       "type": "Cable/DSL/ISP"
     },
     "135423": {
@@ -128645,7 +128713,7 @@
       "type": "Cable/DSL/ISP"
     },
     "141461": {
-      "name": "RA-NET",
+      "name": "Reconciled Awareness Network",
       "type": "Network Services"
     },
     "141145": {
@@ -141221,8 +141289,8 @@
       "type": "Cable/DSL/ISP"
     },
     "153871": {
-      "name": "Cloudee",
-      "type": "NSP"
+      "name": "Cloudee Network",
+      "type": "Cable/DSL/ISP"
     },
     "208754": {
       "name": "Chiyoda Network",
@@ -141647,6 +141715,10 @@
     "153359": {
       "name": "Imtech Solution and Data Providers",
       "type": "Cable/DSL/ISP"
+    },
+    "215685": {
+      "name": "Dotnet",
+      "type": "NSP"
     },
     "273976": {
       "name": "FICOM INTERNATIONAL",
@@ -143172,6 +143244,10 @@
       "name": "Nicholas Marshall",
       "type": "Unknown"
     },
+    "154680": {
+      "name": "UBIFI CONNECT",
+      "type": "Cable/DSL/ISP"
+    },
     "56320": {
       "name": "VIKING",
       "type": "Unknown"
@@ -143209,7 +143285,7 @@
       "type": "Network Services"
     },
     "402425": {
-      "name": "QLL-AS-001",
+      "name": "QOREXA LABS (AS402425)",
       "type": "Content"
     },
     "402547": {
@@ -143593,7 +143669,7 @@
       "type": "Cable/DSL/ISP"
     },
     "402801": {
-      "name": "ANDRII-NET",
+      "name": "Andrii",
       "type": "Enterprise"
     },
     "401880": {
@@ -143625,7 +143701,7 @@
       "type": "NSP"
     },
     "402825": {
-      "name": "SCRUMPTIOUS-NET",
+      "name": "Scrumptious Yeets",
       "type": "Unknown"
     },
     "275811": {
@@ -143633,7 +143709,7 @@
       "type": "Cable/DSL/ISP"
     },
     "329635": {
-      "name": "ORG-SNTL2-AFRINIC",
+      "name": "Spacelink Network Technology",
       "type": "Unknown"
     },
     "154772": {
@@ -143681,7 +143757,7 @@
       "type": "Network Services"
     },
     "402902": {
-      "name": "JC-FLOAT-01",
+      "name": "Jason Couture, Sole Proprietorship",
       "type": "Content"
     },
     "10761": {
@@ -143713,7 +143789,7 @@
       "type": "Network Services"
     },
     "207543": {
-      "name": "DUG-APIC-AUS",
+      "name": "DOWNUNDER GEOSOLUTIONS (LONDON)",
       "type": "Enterprise"
     },
     "218991": {
@@ -143885,11 +143961,11 @@
       "type": "Cable/DSL/ISP"
     },
     "218766": {
-      "name": "HDS-AS",
+      "name": "Horváth Digital Solutions",
       "type": "Network Services"
     },
     "31806": {
-      "name": "TERRIBLE-NETWORK",
+      "name": "terrible.network",
       "type": "NSP"
     },
     "402960": {
@@ -143901,7 +143977,7 @@
       "type": "Educational/Research"
     },
     "218668": {
-      "name": "CENA-NET",
+      "name": "CENA",
       "type": "Unknown"
     },
     "218654": {
@@ -143921,7 +143997,7 @@
       "type": "NSP"
     },
     "218767": {
-      "name": "SHIYUAN-NET",
+      "name": "SYUAN TRADING",
       "type": "Content"
     },
     "218681": {
@@ -143977,11 +144053,11 @@
       "type": "Network Services"
     },
     "215910": {
-      "name": "EDMA-NET",
+      "name": "EDMA",
       "type": "Cable/DSL/ISP"
     },
     "403070": {
-      "name": "RRAINN-NET-01",
+      "name": "rrainn",
       "type": "Content"
     },
     "269528": {
@@ -144081,7 +144157,7 @@
       "type": "Educational/Research"
     },
     "64160": {
-      "name": "64160",
+      "name": "NimblyNet",
       "type": "Content"
     },
     "218274": {
@@ -144149,7 +144225,7 @@
       "type": "Content"
     },
     "218215": {
-      "name": "NETWORK !",
+      "name": "Network (AS218215)",
       "type": "Network Services"
     },
     "218218": {
@@ -144277,7 +144353,7 @@
       "type": "Enterprise"
     },
     "215052": {
-      "name": "DINSERVGRO-NET",
+      "name": "Din Server Group",
       "type": "Unknown"
     },
     "218024": {
@@ -144296,6 +144372,10 @@
       "name": "Quad9 Administrative 2",
       "type": "Non-Profit"
     },
+    "142202": {
+      "name": "Sinergi Jaringan Telekomunikasi",
+      "type": "Cable/DSL/ISP"
+    },
     "201948": {
       "name": "ITKOM",
       "type": "Cable/DSL/ISP"
@@ -144309,12 +144389,24 @@
       "type": "Enterprise"
     },
     "154563": {
-      "name": "XIS-AS-AP",
+      "name": "Xpacs's IT Solutions",
       "type": "Cable/DSL/ISP"
     },
     "403125": {
       "name": "QILAK",
       "type": "Content"
+    },
+    "217946": {
+      "name": "Burstwhite Network",
+      "type": "Educational/Research"
+    },
+    "34411": {
+      "name": "NETWORK +",
+      "type": "Content"
+    },
+    "269586": {
+      "name": "ARENNA FIBRA TELECOM",
+      "type": "Cable/DSL/ISP"
     }
   }
 }
