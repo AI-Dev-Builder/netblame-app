@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-02T19:17:49.683Z",
+  "updated_at": "2026-12-03T22:56:01.755Z",
   "source": "PeeringDB",
-  "entry_count": 36101,
+  "entry_count": 36112,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -4011,10 +4011,6 @@
     "23308": {
       "name": "Utility Telephone, Inc.",
       "type": "Cable/DSL/ISP"
-    },
-    "23967": {
-      "name": "Produce on Demand,Inc.",
-      "type": "Content"
     },
     "39301": {
       "name": "Televork",
@@ -43165,7 +43161,7 @@
       "type": "Cable/DSL/ISP"
     },
     "209529": {
-      "name": "WIBER",
+      "name": "Wbr",
       "type": "Cable/DSL/ISP"
     },
     "32639": {
@@ -50314,7 +50310,7 @@
     },
     "265062": {
       "name": "NETFORCE Telecom",
-      "type": "NSP"
+      "type": "Cable/DSL/ISP"
     },
     "205032": {
       "name": "Smartline",
@@ -58468,6 +58464,10 @@
       "name": "Wide Netcom India",
       "type": "Unknown"
     },
+    "9434": {
+      "name": "ABONE-AS-AP",
+      "type": "Educational/Research"
+    },
     "50892": {
       "name": "Transfered",
       "type": "Unknown"
@@ -59671,10 +59671,6 @@
     "212538": {
       "name": "Poyrazwifi Telekomunikasyon",
       "type": "Unknown"
-    },
-    "399521": {
-      "name": "BNS AMERICA",
-      "type": "Network Services"
     },
     "269665": {
       "name": "LEKST TELECOM",
@@ -65836,10 +65832,6 @@
       "name": "PacketHub AS147049",
       "type": "Unknown"
     },
-    "149433": {
-      "name": "FM Networks",
-      "type": "Cable/DSL/ISP"
-    },
     "56270": {
       "name": "Rojan Australia",
       "type": "Unknown"
@@ -66655,10 +66647,6 @@
     "212694": {
       "name": "AST Networks EMEA",
       "type": "Cable/DSL/ISP"
-    },
-    "37729": {
-      "name": "National Communication Authority South Sudan",
-      "type": "Unknown"
     },
     "47498": {
       "name": "FogIXP Route Servers",
@@ -77490,7 +77478,7 @@
     },
     "197919": {
       "name": "Noah van der Aa",
-      "type": "Educational/Research"
+      "type": "Cable/DSL/ISP"
     },
     "149019": {
       "name": "Penta-Six Communication",
@@ -78042,7 +78030,7 @@
     },
     "4771": {
       "name": "Spark New Zealand Trading Ltd.",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "207024": {
       "name": "CLOUDCELL TELEKOM",
@@ -90111,10 +90099,6 @@
     "58051": {
       "name": "Alpha Internet",
       "type": "Unknown"
-    },
-    "213641": {
-      "name": "AS213641 Network",
-      "type": "NSP"
     },
     "131611": {
       "name": "San Da Cable TV",
@@ -103282,7 +103266,7 @@
     },
     "274294": {
       "name": "CABLE VISION MAGES S.A.C.",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "267317": {
       "name": "D.R SERVICOS DE COMUNICACAO",
@@ -106270,7 +106254,7 @@
     },
     "218890": {
       "name": "Yuri Systems LLC",
-      "type": "Network Services"
+      "type": "Content"
     },
     "151615": {
       "name": "GenNext Technologies Limited",
@@ -109565,7 +109549,7 @@
       "type": "Unknown"
     },
     "59091": {
-      "name": "KAIT-NWLAB",
+      "name": "Kanagawa Institute of Technology",
       "type": "Unknown"
     },
     "218808": {
@@ -109774,7 +109758,7 @@
     },
     "267434": {
       "name": "Xingu Assessoria em Redes Ltda ME",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "155068": {
       "name": "Gugik Digital Indonesia",
@@ -109798,7 +109782,7 @@
     },
     "275120": {
       "name": "VELINETWORK SRL",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "217962": {
       "name": "JACOBSWAN",
@@ -109813,7 +109797,7 @@
       "type": "Unknown"
     },
     "403085": {
-      "name": "NoahNet",
+      "name": "NoahNet LLC",
       "type": "Unknown"
     },
     "25502": {
@@ -109825,7 +109809,7 @@
       "type": "Unknown"
     },
     "25281": {
-      "name": "MTM",
+      "name": "MTM s.a.r.l",
       "type": "Cable/DSL/ISP"
     },
     "217984": {
@@ -110014,6 +109998,46 @@
     },
     "218001": {
       "name": "MyRemoteMac",
+      "type": "Unknown"
+    },
+    "402400": {
+      "name": "NOR-DEL",
+      "type": "Cable/DSL/ISP"
+    },
+    "217919": {
+      "name": "ALTIVANETWORKSLTD",
+      "type": "Enterprise"
+    },
+    "403297": {
+      "name": "RSX2",
+      "type": "Unknown"
+    },
+    "403301": {
+      "name": "TEAM-INVERSE-LLC",
+      "type": "Unknown"
+    },
+    "219279": {
+      "name": "YOLOMEDIA",
+      "type": "Content"
+    },
+    "213394": {
+      "name": "Clever Cloud",
+      "type": "Content"
+    },
+    "217900": {
+      "name": "NBADNJAR-AS",
+      "type": "Educational/Research"
+    },
+    "217898": {
+      "name": "EDEN Network",
+      "type": "Educational/Research"
+    },
+    "200489": {
+      "name": "ARKYANETWORK",
+      "type": "Unknown"
+    },
+    "52213": {
+      "name": "ISP-EXSTREAM-AS",
       "type": "Unknown"
     },
     "22822": {
@@ -129816,6 +129840,10 @@
       "name": "AgocsNet",
       "type": "Educational/Research"
     },
+    "399521": {
+      "name": "BNS AMERICA",
+      "type": "Network Services"
+    },
     "264962": {
       "name": "Voltec Automação",
       "type": "NSP"
@@ -132403,6 +132431,10 @@
     "23261": {
       "name": "NCS Managed Services Inc",
       "type": "Cable/DSL/ISP"
+    },
+    "149433": {
+      "name": "FM Networks",
+      "type": "Network Services"
     },
     "269433": {
       "name": "LINK TELECOM SERVIÇOS DE INTERNET",
@@ -140592,6 +140624,10 @@
       "name": "VNTT",
       "type": "Cable/DSL/ISP"
     },
+    "213641": {
+      "name": "AS213641 Network",
+      "type": "Network Services"
+    },
     "135474": {
       "name": "PT. Hafiz Jaya Infotama",
       "type": "Cable/DSL/ISP"
@@ -143961,7 +143997,7 @@
       "type": "Cable/DSL/ISP"
     },
     "218766": {
-      "name": "Horváth Digital Solutions",
+      "name": "HDS-AS",
       "type": "Network Services"
     },
     "31806": {
@@ -144225,7 +144261,7 @@
       "type": "Content"
     },
     "218215": {
-      "name": "Network (AS218215)",
+      "name": "NETWORK !",
       "type": "Network Services"
     },
     "218218": {
@@ -144407,6 +144443,14 @@
     "269586": {
       "name": "ARENNA FIBRA TELECOM",
       "type": "Cable/DSL/ISP"
+    },
+    "217908": {
+      "name": "Next Networks Inc.",
+      "type": "Cable/DSL/ISP"
+    },
+    "329840": {
+      "name": "ORG-ZCFH1-AFRINIC",
+      "type": "Educational/Research"
     }
   }
 }
