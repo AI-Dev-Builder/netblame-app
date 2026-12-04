@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-03T22:56:01.755Z",
+  "updated_at": "2026-12-04T12:08:59.645Z",
   "source": "PeeringDB",
-  "entry_count": 36112,
+  "entry_count": 36116,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -109409,7 +109409,7 @@
       "type": "Unknown"
     },
     "218034": {
-      "name": "FurrIX Vrtual Internet Exchange",
+      "name": "FurrIX Virtual Internet Exchange",
       "type": "Educational/Research"
     },
     "218046": {
@@ -110038,6 +110038,22 @@
     },
     "52213": {
       "name": "ISP-EXSTREAM-AS",
+      "type": "Unknown"
+    },
+    "219536": {
+      "name": "TEVIODATACENTER",
+      "type": "Unknown"
+    },
+    "203235": {
+      "name": "ZANANET",
+      "type": "Unknown"
+    },
+    "218678": {
+      "name": "ANDESIP-AS",
+      "type": "Cable/DSL/ISP"
+    },
+    "132367": {
+      "name": "AIRTEKNETWORK-AS-AP",
       "type": "Unknown"
     },
     "22822": {
@@ -143453,7 +143469,7 @@
       "type": "Enterprise"
     },
     "219458": {
-      "name": "Volodymyr Puzanov",
+      "name": "farcaller-net",
       "type": "Educational/Research"
     },
     "263317": {
