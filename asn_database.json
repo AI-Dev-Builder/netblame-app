@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-04T12:08:59.645Z",
+  "updated_at": "2026-12-05T05:19:51.457Z",
   "source": "PeeringDB",
-  "entry_count": 36116,
+  "entry_count": 36117,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -9400,10 +9400,6 @@
       "name": "ICEnet Telecomunicações (Totalvia Internet)",
       "type": "Cable/DSL/ISP"
     },
-    "262391": {
-      "name": "Brasil TecPar (ALT/Acessoline)",
-      "type": "NSP"
-    },
     "35834": {
       "name": "CCP Games",
       "type": "Content"
@@ -10427,10 +10423,6 @@
     "28264": {
       "name": "ADLLink Telecom",
       "type": "NSP"
-    },
-    "28198": {
-      "name": "Brasil TecPar (Sempre)",
-      "type": "Cable/DSL/ISP"
     },
     "28262": {
       "name": "InterNexo",
@@ -13795,10 +13787,6 @@
     "133854": {
       "name": "X-Press Technologies Limited",
       "type": "Cable/DSL/ISP"
-    },
-    "59842": {
-      "name": "Believe Digital",
-      "type": "Content"
     },
     "19116": {
       "name": "Washington Broadband",
@@ -19950,6 +19938,10 @@
     },
     "11647": {
       "name": "Sentex Communications",
+      "type": "Cable/DSL/ISP"
+    },
+    "265403": {
+      "name": "JD Internet",
       "type": "Cable/DSL/ISP"
     },
     "203221": {
@@ -29509,7 +29501,7 @@
       "type": "Unknown"
     },
     "57069": {
-      "name": "Dempsey and Clark",
+      "name": "Dempsey and Clark s.r.o.",
       "type": "NSP"
     },
     "47317": {
@@ -54872,10 +54864,6 @@
       "name": "HERITAGE BROADBAND",
       "type": "Cable/DSL/ISP"
     },
-    "270277": {
-      "name": "Nexus Telecom",
-      "type": "NSP"
-    },
     "18865": {
       "name": "INTUIX",
       "type": "Unknown"
@@ -56306,10 +56294,6 @@
     },
     "60262": {
       "name": "Panq",
-      "type": "Unknown"
-    },
-    "271097": {
-      "name": "Brasil TecPar (ALT/RB)",
       "type": "Unknown"
     },
     "131976": {
@@ -71802,7 +71786,7 @@
     },
     "201901": {
       "name": "TMP SYSTEM SERVICE",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "133422": {
       "name": "Aviva Asia",
@@ -74718,10 +74702,6 @@
     },
     "208833": {
       "name": "MyComms",
-      "type": "Cable/DSL/ISP"
-    },
-    "273683": {
-      "name": "Brasil TecPar (Allrede)",
       "type": "Cable/DSL/ISP"
     },
     "11839": {
@@ -83927,10 +83907,6 @@
     "207777": {
       "name": "nl-bluefiber",
       "type": "NSP"
-    },
-    "214992": {
-      "name": "Malte Reddig",
-      "type": "Unknown"
     },
     "19949": {
       "name": "FNFISP",
@@ -96073,8 +96049,8 @@
       "type": "Enterprise"
     },
     "48269": {
-      "name": "Identiqa",
-      "type": "Unknown"
+      "name": "Identiqa North America",
+      "type": "Content"
     },
     "36367": {
       "name": "AGN-TECH",
@@ -99564,10 +99540,6 @@
       "name": "Lyte Fiber, LLC",
       "type": "Cable/DSL/ISP"
     },
-    "202163": {
-      "name": "AL TAREK ENERGY SPC",
-      "type": "Cable/DSL/ISP"
-    },
     "273238": {
       "name": "CABLE EXITO S.A.S.",
       "type": "Cable/DSL/ISP"
@@ -99933,8 +99905,8 @@
       "type": "Cable/DSL/ISP"
     },
     "201790": {
-      "name": "Respawnhost",
-      "type": "Unknown"
+      "name": "Wolfscastle",
+      "type": "Content"
     },
     "154309": {
       "name": "Intelligent Cloud Limited",
@@ -101853,8 +101825,8 @@
       "type": "Unknown"
     },
     "59965": {
-      "name": "IDQA",
-      "type": "Unknown"
+      "name": "Identiqa Europe",
+      "type": "Content"
     },
     "213738": {
       "name": "HOSTEG",
@@ -106469,7 +106441,7 @@
       "type": "Content"
     },
     "197448": {
-      "name": "NTGroupAS",
+      "name": "NT Group Systemy Informatyczne Sp. z o.o.",
       "type": "Unknown"
     },
     "269624": {
@@ -107985,7 +107957,7 @@
       "type": "Cable/DSL/ISP"
     },
     "218426": {
-      "name": "Renzo van Kleef",
+      "name": "TRFQ.eu",
       "type": "Content"
     },
     "397892": {
@@ -109817,7 +109789,7 @@
       "type": "Content"
     },
     "57559": {
-      "name": "Sidarion",
+      "name": "Sidarion AG",
       "type": "Unknown"
     },
     "155139": {
@@ -109845,11 +109817,11 @@
       "type": "Unknown"
     },
     "273914": {
-      "name": "FIBRAMAX TEL",
+      "name": "FIBRAMAX TEL S.A.C.",
       "type": "Unknown"
     },
     "274585": {
-      "name": "COREVAULT DATACENTER",
+      "name": "COREVAULT DATACENTER LTDA",
       "type": "Unknown"
     },
     "134828": {
@@ -109892,10 +109864,6 @@
       "name": "Mediared Telecomunicaciones",
       "type": "Unknown"
     },
-    "136137": {
-      "name": "RileyNet",
-      "type": "Unknown"
-    },
     "155121": {
       "name": "AIVPS",
       "type": "Content"
@@ -109918,7 +109886,7 @@
     },
     "399950": {
       "name": "ATORI LLC",
-      "type": "Unknown"
+      "type": "Enterprise"
     },
     "54223": {
       "name": "ETRAILER",
@@ -110055,6 +110023,42 @@
     "132367": {
       "name": "AIRTEKNETWORK-AS-AP",
       "type": "Unknown"
+    },
+    "4393": {
+      "name": "TIME-INC",
+      "type": "Unknown"
+    },
+    "208764": {
+      "name": "FRANZ-NET",
+      "type": "Unknown"
+    },
+    "217922": {
+      "name": "N3XTHOP",
+      "type": "Unknown"
+    },
+    "218646": {
+      "name": "MintCloud",
+      "type": "Content"
+    },
+    "54320": {
+      "name": "Cathrix Network Services",
+      "type": "Unknown"
+    },
+    "274942": {
+      "name": "274942",
+      "type": "Unknown"
+    },
+    "217885": {
+      "name": "NAING",
+      "type": "Unknown"
+    },
+    "40108": {
+      "name": "LOGNET",
+      "type": "Unknown"
+    },
+    "217907": {
+      "name": "Huangyu Network EU",
+      "type": "Educational/Research"
     },
     "22822": {
       "name": "Edgio - AS22822",
@@ -111921,7 +111925,7 @@
       "type": "Content"
     },
     "61333": {
-      "name": "Astralus",
+      "name": "Astralus (Legacy)",
       "type": "Network Services"
     },
     "4434": {
@@ -111937,8 +111941,12 @@
       "type": "Cable/DSL/ISP"
     },
     "53062": {
-      "name": "Brasil TecPar",
+      "name": "evo (Backbone)",
       "type": "NSP"
+    },
+    "262391": {
+      "name": "evo (ALT/Acessoline)",
+      "type": "Cable/DSL/ISP"
     },
     "36459": {
       "name": "GitHub, Inc.",
@@ -112148,6 +112156,10 @@
       "name": "Vero Internet AS28667",
       "type": "Cable/DSL/ISP"
     },
+    "28198": {
+      "name": "evo (Sempre)",
+      "type": "Cable/DSL/ISP"
+    },
     "263047": {
       "name": "Speednet Provedor de acesso a internet",
       "type": "Cable/DSL/ISP"
@@ -112165,7 +112177,7 @@
       "type": "Cable/DSL/ISP"
     },
     "262907": {
-      "name": "Brasil TecPar (Avato)",
+      "name": "evo (Avato)",
       "type": "Cable/DSL/ISP"
     },
     "52527": {
@@ -112989,7 +113001,7 @@
       "type": "Cable/DSL/ISP"
     },
     "264552": {
-      "name": "Brasil TecPar (Justweb)",
+      "name": "evo (Justweb)",
       "type": "Cable/DSL/ISP"
     },
     "327781": {
@@ -113401,7 +113413,7 @@
       "type": "Content"
     },
     "264228": {
-      "name": "Brasil TecPar (Blink/AS264228)",
+      "name": "evo (Blink/AS264228)",
       "type": "Cable/DSL/ISP"
     },
     "327909": {
@@ -114093,7 +114105,7 @@
       "type": "Content"
     },
     "263629": {
-      "name": "Brasil TecPar (Allrede/Master)",
+      "name": "evo (Allrede/Master)",
       "type": "Cable/DSL/ISP"
     },
     "37195": {
@@ -114569,8 +114581,8 @@
       "type": "Network Services"
     },
     "262595": {
-      "name": "Brasil TecPar (OnNet)",
-      "type": "NSP"
+      "name": "evo (OnNet)",
+      "type": "Cable/DSL/ISP"
     },
     "265315": {
       "name": "BINDNET",
@@ -115341,7 +115353,7 @@
       "type": "Cable/DSL/ISP"
     },
     "262324": {
-      "name": "Brasil TecPar (Allrede/Unilink)",
+      "name": "evo (Allrede/Unilink)",
       "type": "Cable/DSL/ISP"
     },
     "28361": {
@@ -116633,7 +116645,7 @@
       "type": "Unknown"
     },
     "28656": {
-      "name": "Brasil TecPar (Blink)",
+      "name": "evo (Blink)",
       "type": "Cable/DSL/ISP"
     },
     "263961": {
@@ -116681,7 +116693,7 @@
       "type": "Cable/DSL/ISP"
     },
     "262514": {
-      "name": "Brasil TecPar (Blink/AS262514)",
+      "name": "evo (Blink/AS262514)",
       "type": "Cable/DSL/ISP"
     },
     "26523": {
@@ -116949,8 +116961,8 @@
       "type": "NSP"
     },
     "52674": {
-      "name": "Brasil TecPar (NeoGrid)",
-      "type": "Enterprise"
+      "name": "evo (NeoGrid)",
+      "type": "Cable/DSL/ISP"
     },
     "395657": {
       "name": "Hoplite Industries, Inc.",
@@ -122097,7 +122109,7 @@
       "type": "Unknown"
     },
     "262504": {
-      "name": "Brasil TecPar (Nova Rede)",
+      "name": "evo (Nova Rede)",
       "type": "Cable/DSL/ISP"
     },
     "209762": {
@@ -125644,10 +125656,6 @@
       "name": "Theko Digital Solusindo",
       "type": "Cable/DSL/ISP"
     },
-    "209297": {
-      "name": "Nichi Networks",
-      "type": "Educational/Research"
-    },
     "58317": {
       "name": "Embark Studios (AS58317)",
       "type": "Unknown"
@@ -127776,6 +127784,10 @@
       "name": "Pegasuswave",
       "type": "Network Services"
     },
+    "270277": {
+      "name": "Nexus Telecom",
+      "type": "NSP"
+    },
     "36881": {
       "name": "Multitel Servicos de Telecomunicacoes",
       "type": "Cable/DSL/ISP"
@@ -128443,6 +128455,10 @@
     "133504": {
       "name": "PAOCLOUD",
       "type": "Educational/Research"
+    },
+    "271097": {
+      "name": "evo (ALT/RB)",
+      "type": "Cable/DSL/ISP"
     },
     "137000": {
       "name": "VIJAYALAKSHMI NET SERVICES PVT LTD",
@@ -130010,10 +130026,6 @@
     },
     "267271": {
       "name": "PRIMMUS PROVEDOR",
-      "type": "Cable/DSL/ISP"
-    },
-    "328843": {
-      "name": "South Coast Fibre",
       "type": "Cable/DSL/ISP"
     },
     "211414": {
@@ -132872,10 +132884,6 @@
       "name": "Jagat Media Teknologi",
       "type": "Network Services"
     },
-    "207947": {
-      "name": "Karl Unlimited",
-      "type": "Educational/Research"
-    },
     "43476": {
       "name": "leniwiec.biz",
       "type": "Content"
@@ -134285,8 +134293,8 @@
       "type": "Unknown"
     },
     "268367": {
-      "name": "Brasil TecPar (ALT/Itelfibra)",
-      "type": "NSP"
+      "name": "evo (ALT/Itelfibra)",
+      "type": "Cable/DSL/ISP"
     },
     "400771": {
       "name": "Codehof",
@@ -135616,6 +135624,10 @@
       "name": "Electric Power Research Institute",
       "type": "Non-Profit"
     },
+    "273683": {
+      "name": "evo (Allrede)",
+      "type": "Cable/DSL/ISP"
+    },
     "212245": {
       "name": "Stephie",
       "type": "Unknown"
@@ -135803,10 +135815,6 @@
     "206383": {
       "name": "VOXLAN",
       "type": "Network Services"
-    },
-    "203511": {
-      "name": "ÖZBAY BİLİŞİM İNTERNET HİZMETLERİ",
-      "type": "Unknown"
     },
     "17440": {
       "name": "PT Sinar Alam Abadi",
@@ -136699,10 +136707,6 @@
     "53616": {
       "name": "ASYMPTOTE NETWORK",
       "type": "NSP"
-    },
-    "48280": {
-      "name": "GL-IX Route Servers",
-      "type": "Route Server"
     },
     "150998": {
       "name": "PT Atmega Telecomindo Nusantara",
@@ -138935,10 +138939,6 @@
     "214938": {
       "name": "Jose Miguel Dias Valdiviesso Alves",
       "type": "Unknown"
-    },
-    "57338": {
-      "name": "Florian Elke",
-      "type": "Cable/DSL/ISP"
     },
     "214929": {
       "name": "LastResponse",
@@ -141238,7 +141238,7 @@
     },
     "210352": {
       "name": "ZeroWolf Network",
-      "type": "Cable/DSL/ISP"
+      "type": "Educational/Research"
     },
     "201786": {
       "name": "Comline",
@@ -144451,6 +144451,10 @@
     "217946": {
       "name": "Burstwhite Network",
       "type": "Educational/Research"
+    },
+    "136137": {
+      "name": "RileyNet",
+      "type": "NSP"
     },
     "34411": {
       "name": "NETWORK +",
