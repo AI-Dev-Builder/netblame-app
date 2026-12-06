@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-05T05:19:51.457Z",
+  "updated_at": "2026-12-06T04:56:52.241Z",
   "source": "PeeringDB",
-  "entry_count": 36117,
+  "entry_count": 36123,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -36542,7 +36542,7 @@
     },
     "137912": {
       "name": "EXTREMELINK (SMC-Pvt.) Limited.",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "4575": {
       "name": "CyberHouse",
@@ -40805,7 +40805,7 @@
       "type": "Cable/DSL/ISP"
     },
     "133819": {
-      "name": "CITRA INFOMEDIA",
+      "name": "PT CITRA INFOMEDIA",
       "type": "Cable/DSL/ISP"
     },
     "268420": {
@@ -61185,7 +61185,7 @@
       "type": "Cable/DSL/ISP"
     },
     "142299": {
-      "name": "CLOUDFOREST CO.,LTD.",
+      "name": "CloudForest Co.,Ltd.",
       "type": "Content"
     },
     "139468": {
@@ -106224,10 +106224,6 @@
       "name": "YATSNET",
       "type": "Educational/Research"
     },
-    "218890": {
-      "name": "Yuri Systems LLC",
-      "type": "Content"
-    },
     "151615": {
       "name": "GenNext Technologies Limited",
       "type": "Unknown"
@@ -106562,10 +106558,6 @@
     },
     "215211": {
       "name": "GOLDIPV4",
-      "type": "Unknown"
-    },
-    "402577": {
-      "name": "VIXNET",
       "type": "Unknown"
     },
     "154872": {
@@ -108296,6 +108288,10 @@
       "name": "STREETHOSTING LTDA",
       "type": "Content"
     },
+    "132305": {
+      "name": "PTT NZ Limited",
+      "type": "NSP"
+    },
     "218362": {
       "name": "oktaviano Krist krisna",
       "type": "Non-Profit"
@@ -108973,7 +108969,7 @@
       "type": "Unknown"
     },
     "218195": {
-      "name": "AIARKS",
+      "name": "AIARKS TECH LTD",
       "type": "Network Services"
     },
     "218686": {
@@ -110032,10 +110028,6 @@
       "name": "FRANZ-NET",
       "type": "Unknown"
     },
-    "217922": {
-      "name": "N3XTHOP",
-      "type": "Unknown"
-    },
     "218646": {
       "name": "MintCloud",
       "type": "Content"
@@ -110059,6 +110051,46 @@
     "217907": {
       "name": "Huangyu Network EU",
       "type": "Educational/Research"
+    },
+    "217983": {
+      "name": "Ombori AG",
+      "type": "Enterprise"
+    },
+    "134201": {
+      "name": "MDM-AS-AP",
+      "type": "Unknown"
+    },
+    "218325": {
+      "name": "ISKO-AS",
+      "type": "Unknown"
+    },
+    "403185": {
+      "name": "Gotschna North America",
+      "type": "NSP"
+    },
+    "402792": {
+      "name": "DVC-NET-1",
+      "type": "Unknown"
+    },
+    "218133": {
+      "name": "Geodema-Solutions-Limited",
+      "type": "Unknown"
+    },
+    "218170": {
+      "name": "ChrisTokFYI",
+      "type": "Unknown"
+    },
+    "1970": {
+      "name": "TAMUS-NET",
+      "type": "Unknown"
+    },
+    "218109": {
+      "name": "NOCTHOST",
+      "type": "Unknown"
+    },
+    "206788": {
+      "name": "Razvan-Zeces",
+      "type": "Unknown"
     },
     "22822": {
       "name": "Edgio - AS22822",
@@ -112677,7 +112709,7 @@
       "type": "Content"
     },
     "61776": {
-      "name": "Provedor de Acesso a Internet EIRELI",
+      "name": "PROVEDOR DE ACESSO A INTERNET LTDA",
       "type": "Cable/DSL/ISP"
     },
     "61438": {
@@ -115282,10 +115314,6 @@
     },
     "21774": {
       "name": "The Exchange Global Server Center",
-      "type": "Cable/DSL/ISP"
-    },
-    "328009": {
-      "name": "BEONLINE TWENTY FOUR SEVEN INTERNET",
       "type": "Cable/DSL/ISP"
     },
     "264806": {
@@ -118513,7 +118541,7 @@
       "type": "Cable/DSL/ISP"
     },
     "134160": {
-      "name": "Vine Networks Pty Ltd",
+      "name": "Diverse Networks Group Pty Ltd",
       "type": "Cable/DSL/ISP"
     },
     "200533": {
@@ -129548,10 +129576,6 @@
       "name": "ADSON CORREIA DA SILVA",
       "type": "Cable/DSL/ISP"
     },
-    "328802": {
-      "name": "Khula Tech Solutions",
-      "type": "Cable/DSL/ISP"
-    },
     "212193": {
       "name": "VIVA INTERNET LIMITED SIRKETI",
       "type": "Cable/DSL/ISP"
@@ -137844,10 +137868,6 @@
       "name": "PT Flashnet Inovasi Teknologi",
       "type": "Cable/DSL/ISP"
     },
-    "215825": {
-      "name": "BIT-Cloud",
-      "type": "Educational/Research"
-    },
     "59993": {
       "name": "UNLIMITED IS LIMITED, LLC",
       "type": "Unknown"
@@ -143394,7 +143414,7 @@
     },
     "197166": {
       "name": "Gotschna",
-      "type": "Content"
+      "type": "NSP"
     },
     "197179": {
       "name": "OCASDEV - AIPB44-AD",
@@ -143904,6 +143924,10 @@
       "name": "HOSTSTACK-PRO",
       "type": "Network Services"
     },
+    "218890": {
+      "name": "Yuri Systems LLC",
+      "type": "Network Services"
+    },
     "264338": {
       "name": "Companhia de Processamento de Dados da Paraiba",
       "type": "Unknown"
@@ -143967,6 +143991,10 @@
     "218789": {
       "name": "Soundvia",
       "type": "Content"
+    },
+    "402577": {
+      "name": "VIXNET",
+      "type": "Unknown"
     },
     "218836": {
       "name": "Expeditioner Network",
@@ -144192,10 +144220,6 @@
       "name": "JWDB",
       "type": "Unknown"
     },
-    "132305": {
-      "name": "PTT NZ Limited",
-      "type": "NSP"
-    },
     "218330": {
       "name": "Artur Asratyan",
       "type": "Non-Profit"
@@ -144303,10 +144327,6 @@
     "47637": {
       "name": "inferna",
       "type": "Enterprise"
-    },
-    "403187": {
-      "name": "QOREXA LABS",
-      "type": "Content"
     },
     "218163": {
       "name": "encircle360",
@@ -144471,6 +144491,10 @@
     "329840": {
       "name": "ORG-ZCFH1-AFRINIC",
       "type": "Educational/Research"
+    },
+    "217922": {
+      "name": "N3XTHOP",
+      "type": "Non-Profit"
     }
   }
 }
