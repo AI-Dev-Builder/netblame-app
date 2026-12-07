@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-06T04:56:52.241Z",
+  "updated_at": "2026-12-07T05:20:12.003Z",
   "source": "PeeringDB",
-  "entry_count": 36123,
+  "entry_count": 36113,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -15292,10 +15292,6 @@
       "name": "Universitas Gadjah Mada",
       "type": "Educational/Research"
     },
-    "47628": {
-      "name": "Divider B.V.",
-      "type": "NSP"
-    },
     "61493": {
       "name": "InterBS S.R.L. (BAEHOST)",
       "type": "Content"
@@ -16447,10 +16443,6 @@
     "12847": {
       "name": "Latvijas Mobilais Telefons AS12847",
       "type": "Cable/DSL/ISP"
-    },
-    "262957": {
-      "name": "8-Bit Informatica e Provedor LTDA",
-      "type": "NSP"
     },
     "45814": {
       "name": "Fariya Networks",
@@ -42824,10 +42816,6 @@
       "name": "WIX Route Servers",
       "type": "Route Server"
     },
-    "265892": {
-      "name": "Telbe",
-      "type": "Unknown"
-    },
     "396970": {
       "name": "CommandLink",
       "type": "NSP"
@@ -51551,10 +51539,6 @@
     "26209": {
       "name": "Network Tool and Die Company",
       "type": "Cable/DSL/ISP"
-    },
-    "61602": {
-      "name": "HLP Mobile and Worldwide Tracking AS61602",
-      "type": "Route Server"
     },
     "46131": {
       "name": "TheIPGuys.Net",
@@ -67460,10 +67444,6 @@
       "name": "Cloudtronics",
       "type": "Unknown"
     },
-    "207117": {
-      "name": "ICU Solutions B.V.",
-      "type": "NSP"
-    },
     "400133": {
       "name": "Denvr Dataworks",
       "type": "Unknown"
@@ -74048,10 +74028,6 @@
       "name": "PT. Selaras Citra Artmedia",
       "type": "Cable/DSL/ISP"
     },
-    "212389": {
-      "name": "MikeNetworks AS212389",
-      "type": "Enterprise"
-    },
     "208022": {
       "name": "TNEX",
       "type": "Unknown"
@@ -75630,10 +75606,6 @@
     },
     "395157": {
       "name": "In-Touch Computer Services",
-      "type": "Unknown"
-    },
-    "273737": {
-      "name": "Olá Telecom Fibra Óptica Ltda",
       "type": "Unknown"
     },
     "206033": {
@@ -78395,10 +78367,6 @@
     "210574": {
       "name": "Poyraz Hosting",
       "type": "Unknown"
-    },
-    "328973": {
-      "name": "Future Fibre Installations (Pty) Ltd",
-      "type": "Cable/DSL/ISP"
     },
     "26904": {
       "name": "Nasulex Networks",
@@ -81998,7 +81966,7 @@
     },
     "215528": {
       "name": "InfoGenius SAS",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "13344": {
       "name": "NetEx Inc.",
@@ -83003,10 +82971,6 @@
     "273485": {
       "name": "LOGAE TELECOM",
       "type": "Cable/DSL/ISP"
-    },
-    "216164": {
-      "name": "EVA Network Services",
-      "type": "Network Services"
     },
     "400405": {
       "name": "Fort Dodge Fiber",
@@ -104702,7 +104666,7 @@
     },
     "219242": {
       "name": "XHH-NETWORKS",
-      "type": "Unknown"
+      "type": "Educational/Research"
     },
     "961": {
       "name": "Achieve Wireless",
@@ -109366,7 +109330,7 @@
     },
     "218068": {
       "name": "Perforlabs",
-      "type": "Unknown"
+      "type": "Content"
     },
     "49740": {
       "name": "GGN",
@@ -110090,7 +110054,23 @@
     },
     "206788": {
       "name": "Razvan-Zeces",
+      "type": "NSP"
+    },
+    "4168": {
+      "name": "GULFSTAR",
       "type": "Unknown"
+    },
+    "217899": {
+      "name": "COREVIX",
+      "type": "Unknown"
+    },
+    "217910": {
+      "name": "Nexamind",
+      "type": "Enterprise"
+    },
+    "135509": {
+      "name": "AlphaCore Network Hongkong",
+      "type": "NSP"
     },
     "22822": {
       "name": "Edgio - AS22822",
@@ -115384,10 +115364,6 @@
       "name": "evo (Allrede/Unilink)",
       "type": "Cable/DSL/ISP"
     },
-    "28361": {
-      "name": "RR conect",
-      "type": "Cable/DSL/ISP"
-    },
     "133685": {
       "name": "SDN TELECOM",
       "type": "Cable/DSL/ISP"
@@ -116492,10 +116468,6 @@
       "name": "Sanjeevan Networks Services Pvt Ltd",
       "type": "Cable/DSL/ISP"
     },
-    "206073": {
-      "name": "3MUSK",
-      "type": "Cable/DSL/ISP"
-    },
     "12897": {
       "name": "ENTEGA Medianet",
       "type": "Cable/DSL/ISP"
@@ -117502,10 +117474,6 @@
     },
     "265703": {
       "name": "AUSTRO INTERNET",
-      "type": "Cable/DSL/ISP"
-    },
-    "264230": {
-      "name": "INTERSUL TELECOM COMUNICAÇÕES EIRELI ME",
       "type": "Cable/DSL/ISP"
     },
     "26593": {
@@ -132768,10 +132736,6 @@
       "name": "YONCU",
       "type": "Cable/DSL/ISP"
     },
-    "210836": {
-      "name": "ASTROPHAGE",
-      "type": "Educational/Research"
-    },
     "210761": {
       "name": "Pudu AS210761",
       "type": "Educational/Research"
@@ -133815,10 +133779,6 @@
     "988": {
       "name": "Computer Technologies",
       "type": "Enterprise"
-    },
-    "203915": {
-      "name": "ISHRAK RAHMAN",
-      "type": "Educational/Research"
     },
     "150001": {
       "name": "Sixty Four Networks",
@@ -144362,7 +144322,7 @@
     },
     "218102": {
       "name": "AS218102 - F22Labs",
-      "type": "Enterprise"
+      "type": "NSP"
     },
     "215593": {
       "name": "FCP Network AS215593",
