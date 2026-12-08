@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-07T05:20:12.003Z",
+  "updated_at": "2026-12-08T09:05:39.626Z",
   "source": "PeeringDB",
-  "entry_count": 36113,
+  "entry_count": 36128,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -2191,10 +2191,6 @@
     "13878": {
       "name": "Scala Data Centers (SGRUTB01 AS)",
       "type": "NSP"
-    },
-    "8399": {
-      "name": "Sewan SAS",
-      "type": "Cable/DSL/ISP"
     },
     "17346": {
       "name": "Bitnik",
@@ -19860,10 +19856,6 @@
       "name": "Catholic Education Office Sydney",
       "type": "Unknown"
     },
-    "197524": {
-      "name": "LEONET Group GmbH",
-      "type": "Cable/DSL/ISP"
-    },
     "38622": {
       "name": "Edgio - AS38622 - Australia",
       "type": "Content"
@@ -30518,7 +30510,7 @@
     },
     "133957": {
       "name": "SOL-BD",
-      "type": "Network Services"
+      "type": "Cable/DSL/ISP"
     },
     "41139": {
       "name": "Stuttgart-IX Route Servers",
@@ -39077,7 +39069,7 @@
       "type": "Cable/DSL/ISP"
     },
     "40160": {
-      "name": "Sinch Voice AS40160",
+      "name": "Inteliquent AS40160",
       "type": "Content"
     },
     "3728": {
@@ -39085,7 +39077,7 @@
       "type": "Unknown"
     },
     "5715": {
-      "name": "Sinch Voice AS5715",
+      "name": "Inteliquent AS5715",
       "type": "Content"
     },
     "16550": {
@@ -71810,7 +71802,7 @@
     },
     "1085": {
       "name": "Prairie Crocus Rural Internet Limited",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "202046": {
       "name": "FairNetz",
@@ -98308,10 +98300,6 @@
       "name": "ACTIVENET TELECOM SERVICOS MULTIMIDIA LTDA",
       "type": "Unknown"
     },
-    "151064": {
-      "name": "FIC TECHNOLOGIES",
-      "type": "Unknown"
-    },
     "53779": {
       "name": "BOMGAR",
       "type": "Enterprise"
@@ -107260,17 +107248,13 @@
       "name": "BOCCHI-SH",
       "type": "Enterprise"
     },
-    "402761": {
-      "name": "NEUROGRID",
-      "type": "Unknown"
-    },
     "399874": {
       "name": "ASCENDCOM",
       "type": "Cable/DSL/ISP"
     },
     "275053": {
       "name": "REDES Y CONEXION360",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "270267": {
       "name": "GLOBALWEB TELECOMUNICAÇÃO",
@@ -108538,7 +108522,7 @@
     },
     "218268": {
       "name": "UnioHost Association declaree",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "218284": {
       "name": "Lion",
@@ -109750,7 +109734,7 @@
     },
     "57559": {
       "name": "Sidarion AG",
-      "type": "Unknown"
+      "type": "Enterprise"
     },
     "155139": {
       "name": "BitaServer",
@@ -109918,14 +109902,10 @@
     },
     "200513": {
       "name": "STM-NVR",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "329090": {
       "name": "Alhadatha Alalamiya for telecommunications and information technology",
-      "type": "Unknown"
-    },
-    "218001": {
-      "name": "MyRemoteMac",
       "type": "Unknown"
     },
     "402400": {
@@ -110006,7 +109986,7 @@
     },
     "217885": {
       "name": "NAING",
-      "type": "Unknown"
+      "type": "Non-Profit"
     },
     "40108": {
       "name": "LOGNET",
@@ -110069,8 +110049,72 @@
       "type": "Enterprise"
     },
     "135509": {
-      "name": "AlphaCore Network Hongkong",
+      "name": "AlphaCore Network Hongkong Limited",
       "type": "NSP"
+    },
+    "154254": {
+      "name": "SYNTAX-AS-AP",
+      "type": "Unknown"
+    },
+    "217949": {
+      "name": "DEDINETWORKS",
+      "type": "Content"
+    },
+    "263863": {
+      "name": "ASN263863",
+      "type": "Cable/DSL/ISP"
+    },
+    "153062": {
+      "name": "PT Sulbar Layanan Internet",
+      "type": "Cable/DSL/ISP"
+    },
+    "218270": {
+      "name": "FENNEC-NET",
+      "type": "Unknown"
+    },
+    "208378": {
+      "name": "BIGIT",
+      "type": "Content"
+    },
+    "217861": {
+      "name": "BRINIS-NETWORKS",
+      "type": "Unknown"
+    },
+    "39464": {
+      "name": "RO-STARDESIGN-ASN",
+      "type": "Unknown"
+    },
+    "199847": {
+      "name": "ASArianet",
+      "type": "Cable/DSL/ISP"
+    },
+    "217872": {
+      "name": "LAURANET",
+      "type": "Unknown"
+    },
+    "34686": {
+      "name": "AFFV-AS",
+      "type": "Unknown"
+    },
+    "400897": {
+      "name": "PetroSky",
+      "type": "Content"
+    },
+    "218881": {
+      "name": "ADAMS",
+      "type": "Unknown"
+    },
+    "403251": {
+      "name": "METRAHIT",
+      "type": "Content"
+    },
+    "9464": {
+      "name": "PSU-TH-AS-AP",
+      "type": "Unknown"
+    },
+    "152524": {
+      "name": "GIGAFIBER-AS-IN",
+      "type": "Unknown"
     },
     "22822": {
       "name": "Edgio - AS22822",
@@ -110475,6 +110519,10 @@
     "42525": {
       "name": "GlobalConnect AS42525",
       "type": "NSP"
+    },
+    "8399": {
+      "name": "Sewan SAS",
+      "type": "Cable/DSL/ISP"
     },
     "11404": {
       "name": "Wave Division Holdings",
@@ -142512,6 +142560,10 @@
       "name": "Xilin Xie",
       "type": "Non-Profit"
     },
+    "151064": {
+      "name": "FIC TECHNOLOGIES",
+      "type": "Cable/DSL/ISP"
+    },
     "274580": {
       "name": "CANAA TELECOM",
       "type": "Cable/DSL/ISP"
@@ -144056,6 +144108,10 @@
       "name": "TEAMRIVERBUBBLES",
       "type": "Educational/Research"
     },
+    "402761": {
+      "name": "NEUROGRID",
+      "type": "NSP"
+    },
     "218605": {
       "name": "Hamza Deniz Yilmaz",
       "type": "Content"
@@ -144443,6 +144499,10 @@
     "269586": {
       "name": "ARENNA FIBRA TELECOM",
       "type": "Cable/DSL/ISP"
+    },
+    "218001": {
+      "name": "MyRemoteMac",
+      "type": "Enterprise"
     },
     "217908": {
       "name": "Next Networks Inc.",
