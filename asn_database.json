@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-08T09:05:39.626Z",
+  "updated_at": "2026-12-09T08:40:51.813Z",
   "source": "PeeringDB",
-  "entry_count": 36128,
+  "entry_count": 36136,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -19030,10 +19030,6 @@
     },
     "262908": {
       "name": "D. A. Comercio e Servicos de Informatica",
-      "type": "Cable/DSL/ISP"
-    },
-    "45758": {
-      "name": "TripleT Broadband(AIS|3BB)",
       "type": "Cable/DSL/ISP"
     },
     "263784": {
@@ -58016,10 +58012,6 @@
       "name": "YOUONLINE",
       "type": "Unknown"
     },
-    "212711": {
-      "name": "NetSpawn",
-      "type": "NSP"
-    },
     "399240": {
       "name": "Blue Ridge Internet",
       "type": "Cable/DSL/ISP"
@@ -63148,6 +63140,10 @@
       "name": "ESTABLECIMIENTO CASCADA BLANCA",
       "type": "Cable/DSL/ISP"
     },
+    "142271": {
+      "name": "EWS DS Networks Inc",
+      "type": "Cable/DSL/ISP"
+    },
     "328825": {
       "name": "Access Internet",
       "type": "Unknown"
@@ -64483,6 +64479,10 @@
     "61637": {
       "name": "RADIOBRAS TELECOM",
       "type": "NSP"
+    },
+    "8888": {
+      "name": "xTom Global",
+      "type": "Cable/DSL/ISP"
     },
     "15389": {
       "name": "Telefonverkid",
@@ -69362,10 +69362,6 @@
     },
     "39344": {
       "name": "SMAYL SISTEMS",
-      "type": "Cable/DSL/ISP"
-    },
-    "210837": {
-      "name": "ROYA Communications",
       "type": "Cable/DSL/ISP"
     },
     "205041": {
@@ -74818,10 +74814,6 @@
     },
     "140446": {
       "name": "Kingpolah Network Solutions",
-      "type": "Cable/DSL/ISP"
-    },
-    "329231": {
-      "name": "Digitegrity",
       "type": "Cable/DSL/ISP"
     },
     "211192": {
@@ -90217,7 +90209,7 @@
       "type": "Unknown"
     },
     "213622": {
-      "name": "Falcon Network",
+      "name": "Falcon Networks",
       "type": "NSP"
     },
     "401593": {
@@ -96895,10 +96887,6 @@
     "135967": {
       "name": "Bach Kim Network Solutions",
       "type": "Enterprise"
-    },
-    "42919": {
-      "name": "LTD Darya",
-      "type": "Cable/DSL/ISP"
     },
     "329636": {
       "name": "Imani Labs",
@@ -109138,7 +109126,7 @@
     },
     "219072": {
       "name": "ALMASAR",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "20382": {
       "name": "OANET",
@@ -110082,7 +110070,7 @@
     },
     "39464": {
       "name": "RO-STARDESIGN-ASN",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "199847": {
       "name": "ASArianet",
@@ -110090,7 +110078,7 @@
     },
     "217872": {
       "name": "LAURANET",
-      "type": "Unknown"
+      "type": "Non-Profit"
     },
     "34686": {
       "name": "AFFV-AS",
@@ -110114,6 +110102,54 @@
     },
     "152524": {
       "name": "GIGAFIBER-AS-IN",
+      "type": "Unknown"
+    },
+    "154687": {
+      "name": "BUMI MASPUL INTERNET",
+      "type": "Unknown"
+    },
+    "217875": {
+      "name": "ECSO CLOUD",
+      "type": "Unknown"
+    },
+    "154005": {
+      "name": "MSL-AS-AP",
+      "type": "Unknown"
+    },
+    "141017": {
+      "name": "Navi Digital Utama",
+      "type": "Cable/DSL/ISP"
+    },
+    "217869": {
+      "name": "DAEDALUS-NET",
+      "type": "Content"
+    },
+    "217857": {
+      "name": "QUICKED",
+      "type": "Unknown"
+    },
+    "403316": {
+      "name": "Falcon Network",
+      "type": "NSP"
+    },
+    "217880": {
+      "name": "Weiselowski",
+      "type": "Unknown"
+    },
+    "329860": {
+      "name": "ORG-ASC1-AFRINIC",
+      "type": "Cable/DSL/ISP"
+    },
+    "155160": {
+      "name": "AIR1-AS-AP",
+      "type": "Unknown"
+    },
+    "12435": {
+      "name": "Norlys Voice Services",
+      "type": "NSP"
+    },
+    "137530": {
+      "name": "TRISHALNET-AS-AP",
       "type": "Unknown"
     },
     "22822": {
@@ -114513,7 +114549,7 @@
       "type": "NSP"
     },
     "53180": {
-      "name": "Infortel Comunicacoes",
+      "name": "Infortel Comunicacoes LTDA",
       "type": "NSP"
     },
     "52815": {
@@ -131400,10 +131436,6 @@
       "name": "Geek Inside Networks",
       "type": "Unknown"
     },
-    "142271": {
-      "name": "EWS DS Networks Inc",
-      "type": "Cable/DSL/ISP"
-    },
     "262550": {
       "name": "LUCAS NETWORK INFORMATICA",
       "type": "Cable/DSL/ISP"
@@ -131982,10 +132014,6 @@
     },
     "147100": {
       "name": "Buyas Media Technology",
-      "type": "Cable/DSL/ISP"
-    },
-    "8888": {
-      "name": "xTom Global",
       "type": "Cable/DSL/ISP"
     },
     "398668": {
@@ -133353,7 +133381,7 @@
       "type": "Network Services"
     },
     "400699": {
-      "name": "KitsapWiFi",
+      "name": "MSUptime",
       "type": "Cable/DSL/ISP"
     },
     "267222": {
@@ -142264,6 +142292,10 @@
       "name": "KONNEKT Smart Life LTD",
       "type": "Unknown"
     },
+    "42919": {
+      "name": "LTD Darya",
+      "type": "Cable/DSL/ISP"
+    },
     "140026": {
       "name": "PT. KUPANG INTERMEDIA",
       "type": "Unknown"
@@ -143197,7 +143229,7 @@
       "type": "Cable/DSL/ISP"
     },
     "199566": {
-      "name": "Artem Lomakin",
+      "name": "AS199566 | DataPasa",
       "type": "Network Services"
     },
     "273304": {
