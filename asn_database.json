@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-09T08:40:51.813Z",
+  "updated_at": "2026-12-10T12:09:39.506Z",
   "source": "PeeringDB",
-  "entry_count": 36136,
+  "entry_count": 36145,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -10533,7 +10533,7 @@
       "type": "Cable/DSL/ISP"
     },
     "37187": {
-      "name": "Skyband",
+      "name": "inq Digital Malawi",
       "type": "Cable/DSL/ISP"
     },
     "21485": {
@@ -15307,10 +15307,6 @@
     "264971": {
       "name": "RR64 SERVICOS ESPECIAIS EM TELECOMUNICACOES",
       "type": "NSP"
-    },
-    "20565": {
-      "name": "Netalis",
-      "type": "Cable/DSL/ISP"
     },
     "62044": {
       "name": "Zscaler AS62044",
@@ -40826,7 +40822,7 @@
     },
     "33300": {
       "name": "Electricity Distributors Association",
-      "type": "Unknown"
+      "type": "Enterprise"
     },
     "51430": {
       "name": "AltusHost",
@@ -57493,8 +57489,8 @@
       "type": "Educational/Research"
     },
     "5398": {
-      "name": "InternetONE-BackBone AS5398",
-      "type": "NSP"
+      "name": "InternetONE xDSL / FTTH AS5398",
+      "type": "Cable/DSL/ISP"
     },
     "16171": {
       "name": "STRENCOM",
@@ -73796,10 +73792,6 @@
       "name": "Columbia Power and Water Systems",
       "type": "Unknown"
     },
-    "271628": {
-      "name": "GIGANET.COM",
-      "type": "Cable/DSL/ISP"
-    },
     "8877": {
       "name": "Lir.bg",
       "type": "Unknown"
@@ -80166,7 +80158,7 @@
     },
     "142362": {
       "name": "PT Sukma Sejati Media",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "215999": {
       "name": "DATA-FORTRESS",
@@ -82882,7 +82874,7 @@
     },
     "329274": {
       "name": "Atlantique TELECOM CAR",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "215255": {
       "name": "Benjamin W. Broersma",
@@ -88300,10 +88292,6 @@
       "name": "IPARFIBRA",
       "type": "Unknown"
     },
-    "213972": {
-      "name": "Etere",
-      "type": "Cable/DSL/ISP"
-    },
     "151495": {
       "name": "Lelantos",
       "type": "Educational/Research"
@@ -91147,10 +91135,6 @@
     "272928": {
       "name": "P&C ON LINE S.R.L.",
       "type": "Network Services"
-    },
-    "48942": {
-      "name": "Daniel Eriksson Teknik AB",
-      "type": "Unknown"
     },
     "58439": {
       "name": "ICNC",
@@ -99290,7 +99274,7 @@
     },
     "401992": {
       "name": "Toztech Internet Services",
-      "type": "Unknown"
+      "type": "Content"
     },
     "24205": {
       "name": "PT. Bank Permata Tbk.",
@@ -103702,7 +103686,7 @@
     },
     "402611": {
       "name": "ROOTNET",
-      "type": "Unknown"
+      "type": "Content"
     },
     "402587": {
       "name": "SAKURADREAM",
@@ -103906,7 +103890,7 @@
     },
     "219439": {
       "name": "BC-HAMADANET",
-      "type": "Network Services"
+      "type": "Cable/DSL/ISP"
     },
     "219436": {
       "name": "CrocNet",
@@ -106590,7 +106574,7 @@
     },
     "219454": {
       "name": "FTH",
-      "type": "Unknown"
+      "type": "Non-Profit"
     },
     "275012": {
       "name": "FORERO & CIA COMUNICACIONES",
@@ -106953,8 +106937,8 @@
       "type": "Unknown"
     },
     "399297": {
-      "name": "Parallax Services (AS399297)",
-      "type": "Unknown"
+      "name": "Parallax Cloud Platform",
+      "type": "Content"
     },
     "19436": {
       "name": "CAPROCK-1",
@@ -107123,10 +107107,6 @@
     "264588": {
       "name": "TDVK TELECOM",
       "type": "Unknown"
-    },
-    "154894": {
-      "name": "Dataphoria Putra Indonesia",
-      "type": "NSP"
     },
     "218791": {
       "name": "BetterNetworx",
@@ -108774,7 +108754,7 @@
     },
     "57998": {
       "name": "ANFA-PL",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "218187": {
       "name": "Marcus Liotta",
@@ -110114,7 +110094,7 @@
     },
     "154005": {
       "name": "MSL-AS-AP",
-      "type": "Unknown"
+      "type": "Network Services"
     },
     "141017": {
       "name": "Navi Digital Utama",
@@ -110123,10 +110103,6 @@
     "217869": {
       "name": "DAEDALUS-NET",
       "type": "Content"
-    },
-    "217857": {
-      "name": "QUICKED",
-      "type": "Unknown"
     },
     "403316": {
       "name": "Falcon Network",
@@ -110151,6 +110127,50 @@
     "137530": {
       "name": "TRISHALNET-AS-AP",
       "type": "Unknown"
+    },
+    "212944": {
+      "name": "THUR-AS",
+      "type": "Content"
+    },
+    "199231": {
+      "name": "DATALAHTI-AS",
+      "type": "Unknown"
+    },
+    "329847": {
+      "name": "Endless Inclination",
+      "type": "Cable/DSL/ISP"
+    },
+    "329859": {
+      "name": "LOOP BACK TECHNOLOGIES LIMITED",
+      "type": "Cable/DSL/ISP"
+    },
+    "219215": {
+      "name": "KINGLAND-ID",
+      "type": "Unknown"
+    },
+    "271888": {
+      "name": "NeoFiber (AS271888)",
+      "type": "NSP"
+    },
+    "268308": {
+      "name": "ASN268308",
+      "type": "Unknown"
+    },
+    "26663": {
+      "name": "BANTELUSACORP-01",
+      "type": "Cable/DSL/ISP"
+    },
+    "155041": {
+      "name": "HUMENG-SG-AS-AP",
+      "type": "Unknown"
+    },
+    "136547": {
+      "name": "HUMENG-AS-AP",
+      "type": "Unknown"
+    },
+    "218081": {
+      "name": "Daniels-AS",
+      "type": "Network Services"
     },
     "22822": {
       "name": "Edgio - AS22822",
@@ -113492,6 +113512,10 @@
       "name": "NETRUN TECHNOLOGIES",
       "type": "Cable/DSL/ISP"
     },
+    "20565": {
+      "name": "Netalis",
+      "type": "Cable/DSL/ISP"
+    },
     "17408": {
       "name": "Chief",
       "type": "Cable/DSL/ISP"
@@ -116693,7 +116717,7 @@
       "type": "Cable/DSL/ISP"
     },
     "266475": {
-      "name": "SEM FRONTEIRAS TELECOMUNICAÇÕES",
+      "name": "SEM FRONTEIRAS Ultra-Fibra",
       "type": "NSP"
     },
     "61754": {
@@ -140296,6 +140320,10 @@
       "name": "Wen-Ju, Chiang",
       "type": "Non-Profit"
     },
+    "213972": {
+      "name": "Fiberloop",
+      "type": "Cable/DSL/ISP"
+    },
     "153258": {
       "name": "KAP TECHNOSOFT",
       "type": "Cable/DSL/ISP"
@@ -141031,6 +141059,10 @@
     "11967": {
       "name": "Hop179",
       "type": "NSP"
+    },
+    "48942": {
+      "name": "Daniel Eriksson Teknik AB",
+      "type": "Cable/DSL/ISP"
     },
     "197946": {
       "name": "CloudGuard",
@@ -143229,7 +143261,7 @@
       "type": "Cable/DSL/ISP"
     },
     "199566": {
-      "name": "AS199566 | DataPasa",
+      "name": "AS199566",
       "type": "Network Services"
     },
     "273304": {
@@ -144000,10 +144032,6 @@
       "name": "zsaz-net",
       "type": "Educational/Research"
     },
-    "272132": {
-      "name": "TELECOTUI",
-      "type": "Cable/DSL/ISP"
-    },
     "271520": {
       "name": "PLANET LINK",
       "type": "NSP"
@@ -144126,6 +144154,10 @@
     },
     "218681": {
       "name": "Xr3azn Network",
+      "type": "NSP"
+    },
+    "154894": {
+      "name": "Dataphoria Putra Indonesia",
       "type": "NSP"
     },
     "219135": {
@@ -144547,6 +144579,10 @@
     "217922": {
       "name": "N3XTHOP",
       "type": "Non-Profit"
+    },
+    "217857": {
+      "name": "QUICKED",
+      "type": "Content"
     }
   }
 }
