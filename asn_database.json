@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-10T12:09:39.506Z",
+  "updated_at": "2026-12-11T12:53:59.236Z",
   "source": "PeeringDB",
-  "entry_count": 36145,
+  "entry_count": 36147,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -619,10 +619,6 @@
     "43376": {
       "name": "DOTRO Telecom",
       "type": "Cable/DSL/ISP"
-    },
-    "13680": {
-      "name": "HGTN.net",
-      "type": "NSP"
     },
     "27257": {
       "name": "Webair",
@@ -6592,10 +6588,6 @@
       "name": "SG.GS",
       "type": "NSP"
     },
-    "46235": {
-      "name": "TrionWorlds, Inc",
-      "type": "Content"
-    },
     "55822": {
       "name": "MyIX Route Servers",
       "type": "Route Server"
@@ -11667,10 +11659,6 @@
     "393316": {
       "name": "Fusion Trading Solutions",
       "type": "Enterprise"
-    },
-    "16798": {
-      "name": "Ask.com (IAC Search & Media)",
-      "type": "Content"
     },
     "262500": {
       "name": "BS2 Sistemas para Internet Ltda",
@@ -32084,6 +32072,10 @@
       "name": "Cirrostratus Networks",
       "type": "Cable/DSL/ISP"
     },
+    "136977": {
+      "name": "LNL-AS-AP",
+      "type": "Unknown"
+    },
     "62412": {
       "name": "Borecom",
       "type": "Unknown"
@@ -38575,6 +38567,10 @@
     "26527": {
       "name": "LightWave Networks - Boston",
       "type": "Content"
+    },
+    "8949": {
+      "name": "Johan Hedberg",
+      "type": "Educational/Research"
     },
     "268560": {
       "name": "VIPTELECOM INTERNET BANDA LARGA",
@@ -64917,7 +64913,7 @@
       "type": "Cable/DSL/ISP"
     },
     "264309": {
-      "name": "IT Connect Tecnologia da Infomação",
+      "name": "ITCONNECT",
       "type": "NSP"
     },
     "61855": {
@@ -69218,10 +69214,6 @@
     },
     "328821": {
       "name": "RAXIO GROUP",
-      "type": "Enterprise"
-    },
-    "31786": {
-      "name": "PloxHost",
       "type": "Enterprise"
     },
     "8880": {
@@ -78692,10 +78684,6 @@
       "name": "Tillered",
       "type": "Network Services"
     },
-    "399924": {
-      "name": "ALLNEINS",
-      "type": "Unknown"
-    },
     "273798": {
       "name": "JS MELO COMUNICAÇÂO MULTIMIDIA LTDA",
       "type": "Cable/DSL/ISP"
@@ -79142,7 +79130,7 @@
     },
     "273651": {
       "name": "ARLEQUIM TECHNOLOGIES S.A.",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "216456": {
       "name": "dcent",
@@ -80135,10 +80123,6 @@
     "202246": {
       "name": "Valoo Oy",
       "type": "NSP"
-    },
-    "397727": {
-      "name": "CANIX Halifax Services",
-      "type": "Non-Profit"
     },
     "329022": {
       "name": "Gifra Wireless Network Limited",
@@ -82388,10 +82372,6 @@
       "name": "Multnet Fibra Ltda",
       "type": "Cable/DSL/ISP"
     },
-    "152363": {
-      "name": "PT Delapan Broadband Intermedia",
-      "type": "Unknown"
-    },
     "273067": {
       "name": "LOA NETWORK JL S.A.C.",
       "type": "Cable/DSL/ISP"
@@ -83454,7 +83434,7 @@
     },
     "273211": {
       "name": "IX AndeSpark Peering - IP Service",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "152376": {
       "name": "IONET",
@@ -83696,13 +83676,9 @@
       "name": "TWD2 Education and Research Network 2",
       "type": "Educational/Research"
     },
-    "400996": {
-      "name": "AeroSurf",
-      "type": "Unknown"
-    },
     "64162": {
       "name": "IX AndeSpark - Route Server",
-      "type": "Enterprise"
+      "type": "Route Server"
     },
     "146970": {
       "name": "BBS",
@@ -89635,10 +89611,6 @@
     "198315": {
       "name": "garbe",
       "type": "Unknown"
-    },
-    "153255": {
-      "name": "RT-7 NETWORK",
-      "type": "Cable/DSL/ISP"
     },
     "212176": {
       "name": "NETKOMP",
@@ -96040,10 +96012,6 @@
       "name": "Shine Effort Inc Limited",
       "type": "Enterprise"
     },
-    "153292": {
-      "name": "Nextbit Communication Private Limited",
-      "type": "Cable/DSL/ISP"
-    },
     "62998": {
       "name": "USAZY",
       "type": "Unknown"
@@ -98213,8 +98181,8 @@
       "type": "Unknown"
     },
     "212234": {
-      "name": "QUICKEDIN",
-      "type": "Unknown"
+      "name": "Markéta Šmejkalová",
+      "type": "Non-Profit"
     },
     "398346": {
       "name": "Micro Logic",
@@ -103294,7 +103262,7 @@
     },
     "402570": {
       "name": "PANDA LLC",
-      "type": "Network Services"
+      "type": "NSP"
     },
     "197176": {
       "name": "Kyliecdn",
@@ -108436,10 +108404,6 @@
       "name": "Polnet24",
       "type": "NSP"
     },
-    "269200": {
-      "name": "Connect Telecomunicações (AS269200)",
-      "type": "Unknown"
-    },
     "403039": {
       "name": "KICYA",
       "type": "Unknown"
@@ -108647,10 +108611,6 @@
     "272434": {
       "name": "Ondernet Sistema de Comunicação de Mirassol",
       "type": "Unknown"
-    },
-    "218343": {
-      "name": "Mikhail Popov",
-      "type": "Enterprise"
     },
     "152827": {
       "name": "Smartlink Teknologi Indonesia",
@@ -109063,10 +109023,6 @@
     "269547": {
       "name": "TERALINK TELECOMUNICACOES",
       "type": "Cable/DSL/ISP"
-    },
-    "218101": {
-      "name": "KATIA-ESPOSITO",
-      "type": "Unknown"
     },
     "218938": {
       "name": "Potuzhno Telecom",
@@ -109810,7 +109766,7 @@
     },
     "215029": {
       "name": "OXIGEN Data Center",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "35030": {
       "name": "Comfone",
@@ -109842,7 +109798,7 @@
     },
     "200097": {
       "name": "Linksma",
-      "type": "Unknown"
+      "type": "Content"
     },
     "212337": {
       "name": "PatrasBroadband",
@@ -109959,10 +109915,6 @@
     "40108": {
       "name": "LOGNET",
       "type": "Unknown"
-    },
-    "217907": {
-      "name": "Huangyu Network EU",
-      "type": "Educational/Research"
     },
     "217983": {
       "name": "Ombori AG",
@@ -110171,6 +110123,50 @@
     "218081": {
       "name": "Daniels-AS",
       "type": "Network Services"
+    },
+    "403098": {
+      "name": "SKIMIT-NET",
+      "type": "Unknown"
+    },
+    "275333": {
+      "name": "ASN275333",
+      "type": "Unknown"
+    },
+    "329728": {
+      "name": "ORG-FTL3-AFRINIC",
+      "type": "Unknown"
+    },
+    "217827": {
+      "name": "HUANG-AS",
+      "type": "Educational/Research"
+    },
+    "274121": {
+      "name": "274121",
+      "type": "Unknown"
+    },
+    "274492": {
+      "name": "ASN274492",
+      "type": "Unknown"
+    },
+    "275019": {
+      "name": "275019",
+      "type": "Cable/DSL/ISP"
+    },
+    "218080": {
+      "name": "Juris-AS",
+      "type": "Unknown"
+    },
+    "154876": {
+      "name": "MARAWICONNECT-AS-AP",
+      "type": "Unknown"
+    },
+    "403321": {
+      "name": "ESSENTIAL-TELECOMMUNICATIONS-01",
+      "type": "Unknown"
+    },
+    "329750": {
+      "name": "ORG-LSCL2-AFRINIC",
+      "type": "Unknown"
     },
     "22822": {
       "name": "Edgio - AS22822",
@@ -121283,10 +121279,6 @@
     "48641": {
       "name": "Syntegra Telecom",
       "type": "Cable/DSL/ISP"
-    },
-    "8949": {
-      "name": "Johan Hedberg",
-      "type": "Educational/Research"
     },
     "264328": {
       "name": "ECLIPSE TELECOM",
@@ -137704,6 +137696,10 @@
       "name": "BLAZEHOST",
       "type": "Network Services"
     },
+    "397727": {
+      "name": "CANIX Halifax Services",
+      "type": "Non-Profit"
+    },
     "273709": {
       "name": "MR Telecom",
       "type": "Cable/DSL/ISP"
@@ -137733,7 +137729,7 @@
       "type": "Enterprise"
     },
     "44547": {
-      "name": "NETUNDWEB TELEKOMUNIKASYON",
+      "name": "NetDC Datacenter Solutions",
       "type": "Content"
     },
     "151004": {
@@ -138492,6 +138488,10 @@
       "name": "ONEX DATA CENTERS LTDA",
       "type": "Content"
     },
+    "152363": {
+      "name": "PT Delapan Broadband Intermedia",
+      "type": "Cable/DSL/ISP"
+    },
     "329403": {
       "name": "Vhost Limited",
       "type": "Cable/DSL/ISP"
@@ -138700,10 +138700,6 @@
       "name": "StoneApp Network",
       "type": "Non-Profit"
     },
-    "14219": {
-      "name": "ENTRYWAN",
-      "type": "NSP"
-    },
     "265680": {
       "name": "HNTELCO",
       "type": "Cable/DSL/ISP"
@@ -138887,10 +138883,6 @@
     "211492": {
       "name": "INFRASH",
       "type": "Non-Profit"
-    },
-    "26880": {
-      "name": "NODELORD",
-      "type": "Enterprise"
     },
     "272946": {
       "name": "MAR FIX, C.A",
@@ -142152,6 +142144,10 @@
       "name": "Crestline Networks",
       "type": "Educational/Research"
     },
+    "153292": {
+      "name": "Nextbit Communication Private Limited",
+      "type": "Cable/DSL/ISP"
+    },
     "213036": {
       "name": "Sven Wagner",
       "type": "Unknown"
@@ -144377,7 +144373,7 @@
       "type": "Enterprise"
     },
     "218222": {
-      "name": "Miguel da Mota",
+      "name": "miggi",
       "type": "Content"
     },
     "218215": {
@@ -144439,6 +144435,10 @@
     "153432": {
       "name": "Tongi Online",
       "type": "NSP"
+    },
+    "218101": {
+      "name": "KATNET",
+      "type": "Network Services"
     },
     "218102": {
       "name": "AS218102 - F22Labs",
@@ -144580,9 +144580,17 @@
       "name": "N3XTHOP",
       "type": "Non-Profit"
     },
+    "217907": {
+      "name": "Huangyu Network EU",
+      "type": "Educational/Research"
+    },
     "217857": {
-      "name": "QUICKED",
+      "name": "Quicked in",
       "type": "Content"
+    },
+    "403291": {
+      "name": "AS-MAXHQ",
+      "type": "Educational/Research"
     }
   }
 }
