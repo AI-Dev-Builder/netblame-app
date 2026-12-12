@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-11T12:53:59.236Z",
+  "updated_at": "2026-12-12T13:01:17.878Z",
   "source": "PeeringDB",
   "entry_count": 36147,
   "entries": {
@@ -53872,6 +53872,10 @@
       "name": "BRANDEIS",
       "type": "Unknown"
     },
+    "33711": {
+      "name": "Saddle Network",
+      "type": "NSP"
+    },
     "58065": {
       "name": "Packet Exchange",
       "type": "Cable/DSL/ISP"
@@ -59907,10 +59911,6 @@
     "32331": {
       "name": "WINS",
       "type": "Unknown"
-    },
-    "211480": {
-      "name": "Sami Yessou",
-      "type": "Educational/Research"
     },
     "136929": {
       "name": "Meridian Cable TV, Inc.",
@@ -68683,10 +68683,6 @@
     "139377": {
       "name": "Universitas Sultan Ageng Tirtayasa",
       "type": "Educational/Research"
-    },
-    "149585": {
-      "name": "Goprime Networks And Systems",
-      "type": "Enterprise"
     },
     "9681": {
       "name": "FOX Route Servers",
@@ -82007,10 +82003,6 @@
     "268156": {
       "name": "tatiana de souza informatica me",
       "type": "Cable/DSL/ISP"
-    },
-    "215507": {
-      "name": "Miantiao Lab",
-      "type": "Educational/Research"
     },
     "272193": {
       "name": "Fly Conecta Internet LTDA.",
@@ -102213,8 +102205,8 @@
       "type": "Unknown"
     },
     "30154": {
-      "name": "DAVEN",
-      "type": "Unknown"
+      "name": "Davenport University",
+      "type": "Cable/DSL/ISP"
     },
     "402414": {
       "name": "Northwest Fiberworx",
@@ -109150,7 +109142,7 @@
     },
     "218065": {
       "name": "PRUNK",
-      "type": "Unknown"
+      "type": "Educational/Research"
     },
     "41791": {
       "name": "Datagio Systems Ltd.",
@@ -109942,7 +109934,7 @@
     },
     "218170": {
       "name": "ChrisTokFYI",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "1970": {
       "name": "TAMUS-NET",
@@ -110137,7 +110129,7 @@
       "type": "Unknown"
     },
     "217827": {
-      "name": "HUANG-AS",
+      "name": "SQUIGGLY-AS",
       "type": "Educational/Research"
     },
     "274121": {
@@ -110166,6 +110158,30 @@
     },
     "329750": {
       "name": "ORG-LSCL2-AFRINIC",
+      "type": "Unknown"
+    },
+    "402966": {
+      "name": "DATNOC-DC-01",
+      "type": "Unknown"
+    },
+    "402909": {
+      "name": "Verda Cloud US",
+      "type": "Enterprise"
+    },
+    "52122": {
+      "name": "BONANETTO-AS",
+      "type": "Unknown"
+    },
+    "267750": {
+      "name": "267750",
+      "type": "Unknown"
+    },
+    "403302": {
+      "name": "LINKTELCO",
+      "type": "NSP"
+    },
+    "217870": {
+      "name": "BGPNest",
       "type": "Unknown"
     },
     "22822": {
@@ -123772,10 +123788,6 @@
       "name": "KlickKlack Information Security",
       "type": "Enterprise"
     },
-    "57166": {
-      "name": "Stefan Brand",
-      "type": "Educational/Research"
-    },
     "58396": {
       "name": "DETELNET",
       "type": "Network Services"
@@ -127527,10 +127539,6 @@
     "268793": {
       "name": "Restarty Tech Internet",
       "type": "Cable/DSL/ISP"
-    },
-    "33711": {
-      "name": "Saddle Network",
-      "type": "Content"
     },
     "270359": {
       "name": "iXnet Fibra",
@@ -134906,7 +134914,7 @@
     },
     "329170": {
       "name": "Boss Telecom",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "210618": {
       "name": "Exodus Consultancy",
@@ -139864,10 +139872,6 @@
       "name": "IBERICA DE REDES (REDI)",
       "type": "Cable/DSL/ISP"
     },
-    "214279": {
-      "name": "DASABO",
-      "type": "Content"
-    },
     "11097": {
       "name": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
       "type": "Educational/Research"
@@ -141815,10 +141819,6 @@
     "329583": {
       "name": "Simplux Solutions",
       "type": "Content"
-    },
-    "401835": {
-      "name": "Brass City Residences Inc.",
-      "type": "Cable/DSL/ISP"
     },
     "11715": {
       "name": "Kisara Development",
