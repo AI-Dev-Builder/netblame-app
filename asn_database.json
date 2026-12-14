@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-13T10:54:13.856Z",
+  "updated_at": "2026-12-14T11:39:52.930Z",
   "source": "PeeringDB",
-  "entry_count": 36149,
+  "entry_count": 36151,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -943,10 +943,6 @@
     "28788": {
       "name": "Unilogic Networks B.V.",
       "type": "Cable/DSL/ISP"
-    },
-    "8365": {
-      "name": "MANDA",
-      "type": "Educational/Research"
     },
     "20704": {
       "name": "www.funknetz.at LE GmbH",
@@ -49560,10 +49556,6 @@
       "name": "VerdeFibra",
       "type": "Cable/DSL/ISP"
     },
-    "200752": {
-      "name": "T.I.E.T. di Franceschini Maris & C.",
-      "type": "Cable/DSL/ISP"
-    },
     "138650": {
       "name": "Summit Communications Limited (NIX Route Server)",
       "type": "Route Server"
@@ -54146,6 +54138,10 @@
     },
     "264147": {
       "name": "INTERA COMUNICA O MULTIMIDIA E INFORMATICA",
+      "type": "NSP"
+    },
+    "140840": {
+      "name": "LD-AS-AP",
       "type": "NSP"
     },
     "208485": {
@@ -62175,10 +62171,6 @@
     "36776": {
       "name": "FIVE9",
       "type": "Unknown"
-    },
-    "137207": {
-      "name": "JUCC",
-      "type": "Educational/Research"
     },
     "270295": {
       "name": "MVM INTERNET FIBRA OPTICA",
@@ -86314,7 +86306,7 @@
     },
     "214428": {
       "name": "Wired",
-      "type": "Cable/DSL/ISP"
+      "type": "Content"
     },
     "11110": {
       "name": "SERVERCLOUD",
@@ -90799,10 +90791,6 @@
     "214837": {
       "name": "GETSWISH",
       "type": "Unknown"
-    },
-    "213430": {
-      "name": "Cloudbase Network (AS213430)",
-      "type": "Educational/Research"
     },
     "213564": {
       "name": "RAIL_SET",
@@ -96280,10 +96268,6 @@
       "name": "Communicate Technology LTD",
       "type": "Enterprise"
     },
-    "216039": {
-      "name": "EdgeSec Technologies Limited",
-      "type": "Content"
-    },
     "394519": {
       "name": "GRUVE",
       "type": "Unknown"
@@ -98992,6 +98976,10 @@
       "name": "I PLUS",
       "type": "Cable/DSL/ISP"
     },
+    "215110": {
+      "name": "ZeroTunnel",
+      "type": "Content"
+    },
     "266375": {
       "name": "R. N. Informatica Ltda - ME",
       "type": "Cable/DSL/ISP"
@@ -99194,7 +99182,7 @@
     },
     "198000": {
       "name": "Spoldzielnia Mieszkaniowa \"Polnoc\"",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "24780": {
       "name": "AUTOSTRADE",
@@ -100083,10 +100071,6 @@
     "267742": {
       "name": "LIBERTY NETWORKS PERÚ S.A.C.",
       "type": "Unknown"
-    },
-    "131653": {
-      "name": "Cloudbase Connected",
-      "type": "Cable/DSL/ISP"
     },
     "268971": {
       "name": "BETEL TELECOMUNICAÇÕES LTDA",
@@ -103880,10 +103864,6 @@
       "name": "Trigart Internet",
       "type": "Unknown"
     },
-    "219421": {
-      "name": "Jonatan Miarecki",
-      "type": "Content"
-    },
     "35142": {
       "name": "BLX",
       "type": "Unknown"
@@ -104987,10 +104967,6 @@
     "219166": {
       "name": "labv6.de",
       "type": "Educational/Research"
-    },
-    "219319": {
-      "name": "Zertix",
-      "type": "Unknown"
     },
     "26858": {
       "name": "Sonic.net, Inc. (TX)",
@@ -106328,10 +106304,6 @@
       "name": "Mahmood Althawadi",
       "type": "Educational/Research"
     },
-    "218822": {
-      "name": "Minhyeok Park",
-      "type": "Educational/Research"
-    },
     "218811": {
       "name": "Peeraboon Tangnipatjinda",
       "type": "Educational/Research"
@@ -107572,10 +107544,6 @@
       "name": "HBING",
       "type": "Unknown"
     },
-    "218546": {
-      "name": "VGS",
-      "type": "Cable/DSL/ISP"
-    },
     "218626": {
       "name": "wi5ir",
       "type": "Content"
@@ -108392,6 +108360,10 @@
       "name": "Polnet24",
       "type": "NSP"
     },
+    "269200": {
+      "name": "Connect Telecomunicações (AS269200)",
+      "type": "Unknown"
+    },
     "403039": {
       "name": "KICYA",
       "type": "Unknown"
@@ -109002,7 +108974,7 @@
     },
     "218100": {
       "name": "QUICKMETAL-LLC",
-      "type": "Unknown"
+      "type": "Network Services"
     },
     "50019": {
       "name": "TURKLOKASYON",
@@ -110022,7 +109994,7 @@
     },
     "152524": {
       "name": "GIGAFIBER-AS-IN",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "154687": {
       "name": "BUMI MASPUL INTERNET",
@@ -110050,7 +110022,7 @@
     },
     "217880": {
       "name": "Weiselowski",
-      "type": "Unknown"
+      "type": "Non-Profit"
     },
     "329860": {
       "name": "ORG-ASC1-AFRINIC",
@@ -110187,6 +110159,30 @@
     "136528": {
       "name": "UConnect Telecom (Private) Limited",
       "type": "Cable/DSL/ISP"
+    },
+    "217915": {
+      "name": "HOSTFIX-AS",
+      "type": "Content"
+    },
+    "148978": {
+      "name": "AAYAT-AS-AP",
+      "type": "Content"
+    },
+    "217825": {
+      "name": "GERO-GERKE",
+      "type": "Unknown"
+    },
+    "49421": {
+      "name": "LINUXLTD",
+      "type": "Unknown"
+    },
+    "213487": {
+      "name": "GFiber IL",
+      "type": "Cable/DSL/ISP"
+    },
+    "137883": {
+      "name": "SK COMMUNICATION",
+      "type": "Unknown"
     },
     "22822": {
       "name": "Edgio - AS22822",
@@ -110609,7 +110605,7 @@
       "type": "Content"
     },
     "39792": {
-      "name": "Nicolas CHEVRIER",
+      "name": "AS39792",
       "type": "Educational/Research"
     },
     "31477": {
@@ -131056,6 +131052,10 @@
       "name": "Xerio",
       "type": "Content"
     },
+    "137207": {
+      "name": "JUCC",
+      "type": "Educational/Research"
+    },
     "39521": {
       "name": "TNGNET B.V.",
       "type": "Unknown"
@@ -141330,7 +141330,7 @@
     },
     "210352": {
       "name": "ZeroWolf Network",
-      "type": "Educational/Research"
+      "type": "Cable/DSL/ISP"
     },
     "201786": {
       "name": "Comline",
@@ -141610,7 +141610,7 @@
     },
     "153895": {
       "name": "PT RAJASA SINERGI KOMUNIKASI",
-      "type": "Cable/DSL/ISP"
+      "type": "Network Services"
     },
     "207155": {
       "name": "Stormnet Hosting",
@@ -142748,10 +142748,6 @@
       "name": "AOM INFORMÁTICA LTDA",
       "type": "Cable/DSL/ISP"
     },
-    "215110": {
-      "name": "ZeroTunnel",
-      "type": "Content"
-    },
     "271660": {
       "name": "Planície Net Telecom Eireli",
       "type": "NSP"
@@ -143600,6 +143596,10 @@
       "name": "S3 Company",
       "type": "Unknown"
     },
+    "219421": {
+      "name": "Jonatan Miarecki",
+      "type": "Content"
+    },
     "132023": {
       "name": "tNet Network and Data Solution",
       "type": "Unknown"
@@ -144052,6 +144052,10 @@
       "name": "Airspine",
       "type": "Non-Profit"
     },
+    "218822": {
+      "name": "Minhyeok Park",
+      "type": "Educational/Research"
+    },
     "218807": {
       "name": "Pixel Networks",
       "type": "NSP"
@@ -144203,6 +144207,10 @@
     "218684": {
       "name": "QA-HMC",
       "type": "Unknown"
+    },
+    "218546": {
+      "name": "VGS",
+      "type": "NSP"
     },
     "204603": {
       "name": "LOWPINGS DIGITAL SERVICES",
@@ -144386,7 +144394,7 @@
     },
     "218215": {
       "name": "NETWORK !",
-      "type": "Network Services"
+      "type": "Content"
     },
     "218218": {
       "name": "Florian Voit",
@@ -144566,7 +144574,7 @@
     },
     "34411": {
       "name": "NETWORK +",
-      "type": "Content"
+      "type": "Network Services"
     },
     "269586": {
       "name": "ARENNA FIBRA TELECOM",
