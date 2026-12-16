@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-15T17:43:31.241Z",
+  "updated_at": "2026-12-16T10:38:13.268Z",
   "source": "PeeringDB",
-  "entry_count": 36169,
+  "entry_count": 36176,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -8569,7 +8569,7 @@
       "type": "Content"
     },
     "14746": {
-      "name": "NocTel Communications, Inc.",
+      "name": "NocTel-West",
       "type": "Enterprise"
     },
     "26167": {
@@ -32614,7 +32614,7 @@
     },
     "39519": {
       "name": "WIIT AG - Enterprise Access",
-      "type": "Enterprise"
+      "type": "Cable/DSL/ISP"
     },
     "62416": {
       "name": "SAMPLING LINE-SERVICOS E INTERNET",
@@ -50280,10 +50280,6 @@
       "name": "Wolfined",
       "type": "Educational/Research"
     },
-    "44486": {
-      "name": "SYNLINQ",
-      "type": "NSP"
-    },
     "269373": {
       "name": "RG TELECOM",
       "type": "Cable/DSL/ISP"
@@ -52354,7 +52350,7 @@
     },
     "398465": {
       "name": "Rackdog",
-      "type": "Cable/DSL/ISP"
+      "type": "Content"
     },
     "328670": {
       "name": "Nowtech",
@@ -72349,7 +72345,7 @@
       "type": "Unknown"
     },
     "207821": {
-      "name": "INTERNETBOLAGET (Germany)",
+      "name": "InternetNord GmbH",
       "type": "Unknown"
     },
     "212765": {
@@ -109292,10 +109288,6 @@
       "name": "CLOUD247-VN",
       "type": "Unknown"
     },
-    "218018": {
-      "name": "Jaewook Lee",
-      "type": "Unknown"
-    },
     "218824": {
       "name": "Netiyo",
       "type": "Unknown"
@@ -109349,7 +109341,7 @@
       "type": "Unknown"
     },
     "218013": {
-      "name": "CHAOS-NETWORKS",
+      "name": "Chaos Networks",
       "type": "Unknown"
     },
     "25953": {
@@ -109758,7 +109750,7 @@
     },
     "138445": {
       "name": "Lightspeed Hosting (AS138445)",
-      "type": "Unknown"
+      "type": "Enterprise"
     },
     "200513": {
       "name": "STM-NVR",
@@ -110057,7 +110049,7 @@
       "type": "Unknown"
     },
     "275333": {
-      "name": "ASN275333",
+      "name": "OCTORLINK TELECOM LTDA",
       "type": "Unknown"
     },
     "329728": {
@@ -110065,11 +110057,11 @@
       "type": "Unknown"
     },
     "217827": {
-      "name": "SQUIGGLY-AS",
+      "name": "Jining Huang",
       "type": "Educational/Research"
     },
     "274121": {
-      "name": "274121",
+      "name": "OPTINET, S.A.",
       "type": "Unknown"
     },
     "274492": {
@@ -110086,10 +110078,10 @@
     },
     "154876": {
       "name": "MarawiConnect",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "403321": {
-      "name": "ESSENTIAL-TELECOMMUNICATIONS-01",
+      "name": "US Connect",
       "type": "Unknown"
     },
     "329750": {
@@ -110172,10 +110164,6 @@
       "name": "275001",
       "type": "Unknown"
     },
-    "403341": {
-      "name": "DFW-IX Monitoring",
-      "type": "Route Collector"
-    },
     "22389": {
       "name": "DFW-IX-Transit",
       "type": "Network Services"
@@ -110210,6 +110198,38 @@
     },
     "217973": {
       "name": "ThomasDye-AS",
+      "type": "Unknown"
+    },
+    "328979": {
+      "name": "ORG-NPDS1-AFRINIC",
+      "type": "Unknown"
+    },
+    "403314": {
+      "name": "EMBERCREST",
+      "type": "Enterprise"
+    },
+    "216222": {
+      "name": "Julien_BELLIER",
+      "type": "Unknown"
+    },
+    "64206": {
+      "name": "NocTel-Fiber",
+      "type": "Unknown"
+    },
+    "403339": {
+      "name": "NocTel-East",
+      "type": "Unknown"
+    },
+    "153939": {
+      "name": "IDNIC-SANDEQ-AS-ID",
+      "type": "Cable/DSL/ISP"
+    },
+    "274947": {
+      "name": "Cablenet Universat",
+      "type": "Cable/DSL/ISP"
+    },
+    "138689": {
+      "name": "CPTVNET-AS-AP",
       "type": "Unknown"
     },
     "22822": {
@@ -114018,10 +114038,6 @@
     },
     "42830": {
       "name": "TV SAT 364",
-      "type": "Cable/DSL/ISP"
-    },
-    "263518": {
-      "name": "Grupo Almeida e Reis",
       "type": "Cable/DSL/ISP"
     },
     "45582": {
@@ -142766,7 +142782,7 @@
     },
     "202934": {
       "name": "SINCITY HOSTING LLC",
-      "type": "Content"
+      "type": "NSP"
     },
     "202734": {
       "name": "Tianshome",
@@ -144576,6 +144592,10 @@
       "name": "SYSTEMCROSSING",
       "type": "Educational/Research"
     },
+    "218018": {
+      "name": "Naru Ltd.",
+      "type": "Content"
+    },
     "218093": {
       "name": "CarlHost",
       "type": "Content"
@@ -144672,6 +144692,10 @@
       "name": "SILKON NETWORK",
       "type": "Unknown"
     },
+    "403341": {
+      "name": "DFW-IX Monitoring",
+      "type": "Route Collector"
+    },
     "403154": {
       "name": "MotorCity Networks",
       "type": "Content"
@@ -144679,6 +144703,10 @@
     "217801": {
       "name": "MyIP Network",
       "type": "Educational/Research"
+    },
+    "217795": {
+      "name": "ludeon",
+      "type": "Content"
     }
   }
 }
