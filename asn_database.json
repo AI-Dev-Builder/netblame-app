@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-16T10:38:13.268Z",
+  "updated_at": "2026-12-17T03:57:56.085Z",
   "source": "PeeringDB",
-  "entry_count": 36176,
+  "entry_count": 36178,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -17478,7 +17478,7 @@
     },
     "263703": {
       "name": "CORPORACION VNET, C.A.",
-      "type": "Cable/DSL/ISP"
+      "type": "NSP"
     },
     "133421": {
       "name": "Innet Solutions",
@@ -19446,10 +19446,6 @@
     },
     "52938": {
       "name": "EMA Comércio de Eletrônicos e Servicos",
-      "type": "Cable/DSL/ISP"
-    },
-    "264949": {
-      "name": "RealLink Provedor de Internet",
       "type": "Cable/DSL/ISP"
     },
     "395354": {
@@ -26459,6 +26455,10 @@
     "17492": {
       "name": "Vector Fibre",
       "type": "Cable/DSL/ISP"
+    },
+    "206924": {
+      "name": "BENJOJONET",
+      "type": "Unknown"
     },
     "32308": {
       "name": "8x8, Inc.",
@@ -37127,10 +37127,6 @@
     "266840": {
       "name": "CMP WILL TELECOMUNICACIONES",
       "type": "Cable/DSL/ISP"
-    },
-    "262997": {
-      "name": "FAAr turboNet LTDA.",
-      "type": "Unknown"
     },
     "394710": {
       "name": "TelMAX",
@@ -50280,6 +50276,10 @@
       "name": "Wolfined",
       "type": "Educational/Research"
     },
+    "44486": {
+      "name": "SYNLINQ",
+      "type": "NSP"
+    },
     "269373": {
       "name": "RG TELECOM",
       "type": "Cable/DSL/ISP"
@@ -59270,7 +59270,7 @@
     },
     "398874": {
       "name": "Lost Creek Technology",
-      "type": "Unknown"
+      "type": "Network Services"
     },
     "271335": {
       "name": "GATEWAY ENTERPRISE CORPORATION",
@@ -69240,10 +69240,6 @@
       "name": "GET RACKED",
       "type": "Content"
     },
-    "271597": {
-      "name": "NEW LINK CONNECT",
-      "type": "Unknown"
-    },
     "25274": {
       "name": "Naracom",
       "type": "Cable/DSL/ISP"
@@ -72738,7 +72734,7 @@
     },
     "12119": {
       "name": "ITV-3",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "139455": {
       "name": "Micromax Internets",
@@ -80039,10 +80035,6 @@
     "266339": {
       "name": "Grupo DDSAT",
       "type": "NSP"
-    },
-    "212101": {
-      "name": "Crystal Moon",
-      "type": "Unknown"
     },
     "133712": {
       "name": "Spectra Technologies India Private Limited",
@@ -97800,10 +97792,6 @@
       "name": "24IT MEDIA Sp. z o.o.",
       "type": "Cable/DSL/ISP"
     },
-    "203643": {
-      "name": "G0L4NET",
-      "type": "Unknown"
-    },
     "6802": {
       "name": "UNICOM",
       "type": "Educational/Research"
@@ -108336,10 +108324,6 @@
       "name": "Polnet24",
       "type": "NSP"
     },
-    "269200": {
-      "name": "Connect Telecomunicações (AS269200)",
-      "type": "Unknown"
-    },
     "403039": {
       "name": "KICYA",
       "type": "Unknown"
@@ -109342,7 +109326,7 @@
     },
     "218013": {
       "name": "Chaos Networks",
-      "type": "Unknown"
+      "type": "Educational/Research"
     },
     "25953": {
       "name": "IIG",
@@ -110097,7 +110081,7 @@
       "type": "Enterprise"
     },
     "52122": {
-      "name": "BONANETTO-AS",
+      "name": "BONANETTO",
       "type": "Unknown"
     },
     "403302": {
@@ -110109,7 +110093,7 @@
       "type": "Unknown"
     },
     "54889": {
-      "name": "MYMSP-INC",
+      "name": "MyMSP Inc",
       "type": "Unknown"
     },
     "136528": {
@@ -110230,6 +110214,46 @@
     },
     "138689": {
       "name": "CPTVNET-AS-AP",
+      "type": "Unknown"
+    },
+    "207973": {
+      "name": "ISNET-AS",
+      "type": "Unknown"
+    },
+    "154972": {
+      "name": "IDNIC-GIMS-ID",
+      "type": "NSP"
+    },
+    "217789": {
+      "name": "ZETA17-AS",
+      "type": "Unknown"
+    },
+    "201300": {
+      "name": "AZV6",
+      "type": "Unknown"
+    },
+    "155104": {
+      "name": "TOCURVE-AS-AP",
+      "type": "Unknown"
+    },
+    "265614": {
+      "name": "265614",
+      "type": "Unknown"
+    },
+    "274883": {
+      "name": "274883",
+      "type": "Unknown"
+    },
+    "154778": {
+      "name": "IDNIC-JAVVARANET-ID",
+      "type": "Cable/DSL/ISP"
+    },
+    "393368": {
+      "name": "NYAKI",
+      "type": "Unknown"
+    },
+    "154926": {
+      "name": "IDNIC-DIGNET-ID",
       "type": "Unknown"
     },
     "22822": {
@@ -114158,7 +114182,7 @@
     },
     "41405": {
       "name": "Altinea",
-      "type": "Content"
+      "type": "Cable/DSL/ISP"
     },
     "52381": {
       "name": "Sociedad Cooperativa Popular Limitada de Comodoro Rivadavia",
@@ -116696,10 +116720,6 @@
       "name": "UNITEL T Telecomunicacoes, Sociedade Unipessoal S.A.",
       "type": "Cable/DSL/ISP"
     },
-    "206924": {
-      "name": "BENJOJONET",
-      "type": "Unknown"
-    },
     "43588": {
       "name": "iHost",
       "type": "Content"
@@ -117879,10 +117899,6 @@
     "201730": {
       "name": "DataSpring",
       "type": "NSP"
-    },
-    "264323": {
-      "name": "OXMAN TECNOLOGIA",
-      "type": "Cable/DSL/ISP"
     },
     "263019": {
       "name": "QUICKNET TELECOM LTDA EPP",
@@ -127270,7 +127286,7 @@
     },
     "270034": {
       "name": "Aky Telecom",
-      "type": "NSP"
+      "type": "Cable/DSL/ISP"
     },
     "139351": {
       "name": "AERO COMMUNICATIONS BROADBAND",
@@ -128864,10 +128880,6 @@
       "name": "Royell Communications",
       "type": "Cable/DSL/ISP"
     },
-    "52978": {
-      "name": "RG3.Net Comercio e Servicos",
-      "type": "Cable/DSL/ISP"
-    },
     "138243": {
       "name": "FIBERAGE",
       "type": "Unknown"
@@ -129151,10 +129163,6 @@
     "57780": {
       "name": "XENIA Systems",
       "type": "Enterprise"
-    },
-    "264209": {
-      "name": "LINKFORT TELECOM LTDA ME",
-      "type": "NSP"
     },
     "269212": {
       "name": "INSTALE TELECOM",
@@ -133932,6 +133940,10 @@
       "name": "Pinheiro NET",
       "type": "NSP"
     },
+    "271597": {
+      "name": "NEW LINK CONNECT",
+      "type": "Cable/DSL/ISP"
+    },
     "149672": {
       "name": "PT Aktech Digital Solutions",
       "type": "Cable/DSL/ISP"
@@ -135829,8 +135841,8 @@
       "type": "Cable/DSL/ISP"
     },
     "208068": {
-      "name": "ieleven",
-      "type": "Non-Profit"
+      "name": "windpott",
+      "type": "Enterprise"
     },
     "213305": {
       "name": "SIMSALASIMDE",
@@ -137795,10 +137807,6 @@
     "28742": {
       "name": "Axera AS28742",
       "type": "Cable/DSL/ISP"
-    },
-    "216005": {
-      "name": "ELIVELD ICT",
-      "type": "Educational/Research"
     },
     "264559": {
       "name": "Inovti Solucoes em Informatica Ltda",
@@ -140019,10 +140027,6 @@
     "268842": {
       "name": "Igap Net",
       "type": "Cable/DSL/ISP"
-    },
-    "214223": {
-      "name": "FPNET",
-      "type": "Network Services"
     },
     "153210": {
       "name": "KAASHVIN MANAGEIT NETWORKS",
@@ -144391,6 +144395,10 @@
     "64160": {
       "name": "NimblyNet",
       "type": "Content"
+    },
+    "269200": {
+      "name": "Connect Telecomunicações (AS269200)",
+      "type": "Network Services"
     },
     "218274": {
       "name": "Fabrizio Borelli",
