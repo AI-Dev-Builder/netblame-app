@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-17T03:57:56.085Z",
+  "updated_at": "2026-12-18T03:18:02.739Z",
   "source": "PeeringDB",
-  "entry_count": 36178,
+  "entry_count": 36188,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -102502,7 +102502,7 @@
     },
     "274119": {
       "name": "GRUPO VERNET INTERNET S. A. S.",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "56335": {
       "name": "Nocsult Ltd",
@@ -107140,10 +107140,6 @@
       "name": "7315",
       "type": "Unknown"
     },
-    "134084": {
-      "name": "TOSLINK",
-      "type": "Network Services"
-    },
     "36901": {
       "name": "Datanet Superblock1",
       "type": "Enterprise"
@@ -109432,10 +109428,6 @@
       "name": "YALNIZ",
       "type": "Unknown"
     },
-    "64184": {
-      "name": "PUNTO DE INTERCAMBIO DE TRAFICO IXP AMAZONICO S.A.",
-      "type": "Unknown"
-    },
     "273951": {
       "name": "PASTAZATV S.A.",
       "type": "Cable/DSL/ISP"
@@ -109692,10 +109684,6 @@
       "name": "ORQOO",
       "type": "Unknown"
     },
-    "217918": {
-      "name": "ProxPanel",
-      "type": "NSP"
-    },
     "217925": {
       "name": "ANKRO PRODUCTS",
       "type": "Unknown"
@@ -109770,10 +109758,6 @@
     },
     "217900": {
       "name": "NBADNJAR-AS",
-      "type": "Educational/Research"
-    },
-    "217898": {
-      "name": "EDEN Network",
       "type": "Educational/Research"
     },
     "200489": {
@@ -109863,6 +109847,10 @@
     "218109": {
       "name": "NOCTHOST",
       "type": "Unknown"
+    },
+    "206788": {
+      "name": "Razvan-Zeces",
+      "type": "Network Services"
     },
     "4168": {
       "name": "GULFSTAR",
@@ -109965,7 +109953,7 @@
       "type": "NSP"
     },
     "217880": {
-      "name": "Weiselowski",
+      "name": "SID6",
       "type": "Non-Profit"
     },
     "329860": {
@@ -110125,15 +110113,15 @@
       "type": "Unknown"
     },
     "403330": {
-      "name": "GB-NET",
+      "name": "GreenBedroom LLC",
       "type": "Unknown"
     },
     "150299": {
-      "name": "RAYCOMMUNICATIONS-AS-AP",
+      "name": "Ray Communications",
       "type": "Unknown"
     },
     "136938": {
-      "name": "IDNIC-YOANCORP-ID",
+      "name": "PT Yoan Corp Indonesian",
       "type": "Unknown"
     },
     "217805": {
@@ -110242,10 +110230,10 @@
     },
     "274883": {
       "name": "274883",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "154778": {
-      "name": "IDNIC-JAVVARANET-ID",
+      "name": "PT Javvara Technology Solutions",
       "type": "Cable/DSL/ISP"
     },
     "393368": {
@@ -110254,6 +110242,42 @@
     },
     "154926": {
       "name": "IDNIC-DIGNET-ID",
+      "type": "Unknown"
+    },
+    "217785": {
+      "name": "HOPSET-AS",
+      "type": "Unknown"
+    },
+    "217817": {
+      "name": "TURTLEGUARD LTD",
+      "type": "Unknown"
+    },
+    "219506": {
+      "name": "TurtleGuard",
+      "type": "Unknown"
+    },
+    "49438": {
+      "name": "CHILLISHOT",
+      "type": "Content"
+    },
+    "217782": {
+      "name": "CLOUDBT",
+      "type": "Content"
+    },
+    "217774": {
+      "name": "Tytec",
+      "type": "Unknown"
+    },
+    "217773": {
+      "name": "FR-AXELBRUA-20261215",
+      "type": "Unknown"
+    },
+    "400805": {
+      "name": "Disney Streaming Backbone",
+      "type": "Content"
+    },
+    "274730": {
+      "name": "ASN274730",
       "type": "Unknown"
     },
     "22822": {
@@ -114098,7 +114122,7 @@
     },
     "264479": {
       "name": "Turbozone Internet",
-      "type": "Cable/DSL/ISP"
+      "type": "NSP"
     },
     "263018": {
       "name": "Alvo Telecom",
@@ -144256,6 +144280,10 @@
       "name": "Hamza Deniz Yilmaz",
       "type": "Content"
     },
+    "134084": {
+      "name": "TOSLINK",
+      "type": "Network Services"
+    },
     "403001": {
       "name": "Mirage Global Technologies",
       "type": "NSP"
@@ -144628,6 +144656,10 @@
       "name": "Routeplex Limited",
       "type": "Educational/Research"
     },
+    "64184": {
+      "name": "PUNTO DE INTERCAMBIO DE TRAFICO IXP AMAZONICO S.A.",
+      "type": "Route Server"
+    },
     "329648": {
       "name": "Ciphervault",
       "type": "Enterprise"
@@ -144652,6 +144684,10 @@
       "name": "RileyNet",
       "type": "NSP"
     },
+    "217918": {
+      "name": "ProxPanel",
+      "type": "NSP"
+    },
     "34411": {
       "name": "NETWORK +",
       "type": "Network Services"
@@ -144672,6 +144708,10 @@
       "name": "ORG-ZCFH1-AFRINIC",
       "type": "Educational/Research"
     },
+    "217898": {
+      "name": "EDEN Network",
+      "type": "Educational/Research"
+    },
     "217922": {
       "name": "N3XTHOP",
       "type": "Non-Profit"
@@ -144679,10 +144719,6 @@
     "217907": {
       "name": "Huangyu Network EU",
       "type": "Educational/Research"
-    },
-    "206788": {
-      "name": "Razvan-Zeces",
-      "type": "Network Services"
     },
     "217861": {
       "name": "BRINIS-NETWORKS",
@@ -144715,6 +144751,10 @@
     "217795": {
       "name": "ludeon",
       "type": "Content"
+    },
+    "52996": {
+      "name": "ASN52996",
+      "type": "Government"
     }
   }
 }
