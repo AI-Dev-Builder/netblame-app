@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-18T03:18:02.739Z",
+  "updated_at": "2026-12-19T03:11:53.911Z",
   "source": "PeeringDB",
-  "entry_count": 36188,
+  "entry_count": 36191,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -2359,6 +2359,10 @@
     "18101": {
       "name": "Reliance Communications",
       "type": "NSP"
+    },
+    "39792": {
+      "name": "AS39792",
+      "type": "Educational/Research"
     },
     "14907": {
       "name": "Wikimedia Foundation",
@@ -25908,6 +25912,10 @@
       "name": "Transmog Inc S.A.L",
       "type": "Unknown"
     },
+    "207176": {
+      "name": "OpenFiber NL",
+      "type": "Cable/DSL/ISP"
+    },
     "202120": {
       "name": "Comsave BV",
       "type": "Cable/DSL/ISP"
@@ -35321,8 +35329,8 @@
       "type": "Cable/DSL/ISP"
     },
     "10715": {
-      "name": "Universidade Federal de Santa Catarina",
-      "type": "Unknown"
+      "name": "Rede Academica Catarinense",
+      "type": "Educational/Research"
     },
     "267518": {
       "name": "TECHNIK INFORMATICA",
@@ -58420,10 +58428,6 @@
       "name": "PC A LA CARTE",
       "type": "Enterprise"
     },
-    "267375": {
-      "name": "F. G TELECOMUNICACAO",
-      "type": "Cable/DSL/ISP"
-    },
     "264014": {
       "name": "Led Internet",
       "type": "Cable/DSL/ISP"
@@ -62870,7 +62874,7 @@
     },
     "269936": {
       "name": "TELEVISION MONTALVO VISION MONVISION",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "265727": {
       "name": "Infinite Wireless & Networking",
@@ -70364,10 +70368,6 @@
       "name": "TZULO",
       "type": "Unknown"
     },
-    "208115": {
-      "name": "SmartLink-ISP",
-      "type": "Unknown"
-    },
     "272122": {
       "name": "G-Network",
       "type": "Cable/DSL/ISP"
@@ -70575,10 +70575,6 @@
     "31441": {
       "name": "Reykjavik Fiber Network",
       "type": "Unknown"
-    },
-    "202941": {
-      "name": "hostner",
-      "type": "NSP"
     },
     "149689": {
       "name": "Akm Link Net",
@@ -75634,7 +75630,7 @@
     },
     "265615": {
       "name": "Assetel",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "267494": {
       "name": "DNL NETWORK TELECOMUNICAÇÕES LTDA",
@@ -82894,7 +82890,7 @@
     },
     "199415": {
       "name": "YORKHOST",
-      "type": "Unknown"
+      "type": "Content"
     },
     "44354": {
       "name": "BROCK VOJKOVIC",
@@ -85067,10 +85063,6 @@
     "142484": {
       "name": "Link4data Communications",
       "type": "Unknown"
-    },
-    "214801": {
-      "name": "The Xeon Network",
-      "type": "Non-Profit"
     },
     "36743": {
       "name": "Ausra Systems AS36743",
@@ -94816,10 +94808,6 @@
       "name": "National bureau of credit history",
       "type": "Enterprise"
     },
-    "206115": {
-      "name": "MIKRON-BILISIM",
-      "type": "Educational/Research"
-    },
     "34121": {
       "name": "RUSAL MANAGEMENT",
       "type": "Enterprise"
@@ -103480,10 +103468,6 @@
       "name": "JCIX - Route Server",
       "type": "Route Server"
     },
-    "402602": {
-      "name": "HFS-01",
-      "type": "Enterprise"
-    },
     "153549": {
       "name": "MUI Technology Company Limited",
       "type": "Content"
@@ -104110,7 +104094,7 @@
     },
     "219364": {
       "name": "Louis-Klaiber",
-      "type": "Unknown"
+      "type": "Enterprise"
     },
     "219365": {
       "name": "QYRO",
@@ -106441,8 +106425,8 @@
       "type": "Enterprise"
     },
     "275798": {
-      "name": "Universidade Federal de Santa Catarina (AS275798)",
-      "type": "Unknown"
+      "name": "REMEP-SC",
+      "type": "Educational/Research"
     },
     "267415": {
       "name": "BRASILIANET PROVEDOR DE INTERNET",
@@ -106713,8 +106697,8 @@
       "type": "Unknown"
     },
     "218813": {
-      "name": "MEDIATRIPLE",
-      "type": "Unknown"
+      "name": "CDN.com.tr",
+      "type": "Content"
     },
     "54460": {
       "name": "OES-US1",
@@ -108996,10 +108980,6 @@
       "name": "ceccun",
       "type": "Educational/Research"
     },
-    "403229": {
-      "name": "SULPHANIC",
-      "type": "Unknown"
-    },
     "218298": {
       "name": "PURPURSYSTEMS",
       "type": "Network Services"
@@ -110034,7 +110014,7 @@
     },
     "274121": {
       "name": "OPTINET, S.A.",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "274492": {
       "name": "INOV TELECOM",
@@ -110246,7 +110226,7 @@
     },
     "217785": {
       "name": "HOPSET-AS",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "217817": {
       "name": "TURTLEGUARD LTD",
@@ -110264,10 +110244,6 @@
       "name": "CLOUDBT",
       "type": "Content"
     },
-    "217774": {
-      "name": "Tytec",
-      "type": "Unknown"
-    },
     "217773": {
       "name": "FR-AXELBRUA-20261215",
       "type": "Unknown"
@@ -110278,6 +110254,58 @@
     },
     "274730": {
       "name": "ASN274730",
+      "type": "Unknown"
+    },
+    "402923": {
+      "name": "VPS-PLUS-LLC",
+      "type": "Unknown"
+    },
+    "134596": {
+      "name": "WICLOUDPVTLTD-AS-AP",
+      "type": "Cable/DSL/ISP"
+    },
+    "217768": {
+      "name": "Moriz",
+      "type": "Educational/Research"
+    },
+    "136787": {
+      "name": "PacketHub AS136787",
+      "type": "Unknown"
+    },
+    "329863": {
+      "name": "ORG-KVL1-AFRINIC",
+      "type": "Cable/DSL/ISP"
+    },
+    "217762": {
+      "name": "ONEZEROTEL2",
+      "type": "Enterprise"
+    },
+    "402821": {
+      "name": "NETVAZ",
+      "type": "Unknown"
+    },
+    "217766": {
+      "name": "PERAP-AS",
+      "type": "Content"
+    },
+    "61971": {
+      "name": "SARLINK-AS",
+      "type": "Cable/DSL/ISP"
+    },
+    "154987": {
+      "name": "IDNIC-AMARTA-ID",
+      "type": "Unknown"
+    },
+    "217757": {
+      "name": "Eneko Lizarraga",
+      "type": "Unknown"
+    },
+    "19748": {
+      "name": "SECTORLINK",
+      "type": "Unknown"
+    },
+    "16203": {
+      "name": "UNSPECIFIED !",
       "type": "Unknown"
     },
     "22822": {
@@ -110699,10 +110727,6 @@
     "12931": {
       "name": "IDKOM Networks",
       "type": "Content"
-    },
-    "39792": {
-      "name": "AS39792",
-      "type": "Educational/Research"
     },
     "31477": {
       "name": "Duocast",
@@ -116592,10 +116616,6 @@
       "name": "RO-IX RouteServers",
       "type": "Route Server"
     },
-    "207176": {
-      "name": "OpenFiber NL",
-      "type": "Cable/DSL/ISP"
-    },
     "32035": {
       "name": "NetFortris",
       "type": "Cable/DSL/ISP"
@@ -118214,10 +118234,6 @@
     },
     "54821": {
       "name": "Alpine Connective",
-      "type": "Cable/DSL/ISP"
-    },
-    "265056": {
-      "name": "NSLink Provedor de acesso internet",
       "type": "Cable/DSL/ISP"
     },
     "200799": {
@@ -124884,10 +124900,6 @@
       "name": "Foerderverein Freie Infrastruktur",
       "type": "Non-Profit"
     },
-    "133114": {
-      "name": "ControlVM",
-      "type": "Content"
-    },
     "50475": {
       "name": "Point of Trade Co.",
       "type": "Content"
@@ -127271,10 +127283,6 @@
     "206804": {
       "name": "EstNOC",
       "type": "Enterprise"
-    },
-    "270836": {
-      "name": "NGS NET COMUNICACOES MULTIMIDIA",
-      "type": "Cable/DSL/ISP"
     },
     "17213": {
       "name": "SSCLOUD",
@@ -130175,10 +130183,6 @@
     "52946": {
       "name": "RADIUM NET INTERNET PROVEDOR LTDA ME",
       "type": "Cable/DSL/ISP"
-    },
-    "57401": {
-      "name": "OFTEIN Network",
-      "type": "Educational/Research"
     },
     "43067": {
       "name": "Pretcher",
@@ -135276,10 +135280,6 @@
       "name": "QHost",
       "type": "Content"
     },
-    "272654": {
-      "name": "V6 TELECOM",
-      "type": "Network Services"
-    },
     "200351": {
       "name": "Dynamic Quantum Networks - Testing",
       "type": "Educational/Research"
@@ -139364,10 +139364,6 @@
       "name": "LUKESTAR INFOTAINMENT",
       "type": "Cable/DSL/ISP"
     },
-    "274590": {
-      "name": "Caseto & Benetti EIRELI",
-      "type": "Cable/DSL/ISP"
-    },
     "152395": {
       "name": "PT Giga Global Network",
       "type": "Cable/DSL/ISP"
@@ -141968,6 +141964,10 @@
       "name": "Andal Ciptamedia Sarana",
       "type": "Cable/DSL/ISP"
     },
+    "206115": {
+      "name": "Mekanode Limited",
+      "type": "NSP"
+    },
     "153774": {
       "name": "Microcyber Data Indonesia, PT",
       "type": "Cable/DSL/ISP"
@@ -143290,7 +143290,7 @@
     },
     "199794": {
       "name": "EMOCLOUD LTD",
-      "type": "Educational/Research"
+      "type": "Cable/DSL/ISP"
     },
     "204197": {
       "name": "JD Group",
@@ -143623,6 +143623,10 @@
     "329759": {
       "name": "Frostbyte Networks",
       "type": "Unknown"
+    },
+    "402602": {
+      "name": "HFS-01",
+      "type": "Enterprise"
     },
     "133588": {
       "name": "Cambodian Network Exchange Co., Ltd. Anycast",
@@ -144580,6 +144584,10 @@
       "name": "SANTANA & LOPES TELECOMUNICACOES",
       "type": "Cable/DSL/ISP"
     },
+    "403229": {
+      "name": "SULPHANIC",
+      "type": "Unknown"
+    },
     "218060": {
       "name": "newtn-aphos",
       "type": "Educational/Research"
@@ -144746,11 +144754,15 @@
     },
     "217801": {
       "name": "MyIP Network",
-      "type": "Educational/Research"
+      "type": "NSP"
     },
     "217795": {
       "name": "ludeon",
       "type": "Content"
+    },
+    "217774": {
+      "name": "Tytec",
+      "type": "Network Services"
     },
     "52996": {
       "name": "ASN52996",
