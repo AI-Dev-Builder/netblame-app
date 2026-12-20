@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-19T03:11:53.911Z",
+  "updated_at": "2026-12-20T02:55:14.417Z",
   "source": "PeeringDB",
-  "entry_count": 36191,
+  "entry_count": 36193,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -36076,10 +36076,6 @@
       "name": "ADEO SERVICES",
       "type": "Enterprise"
     },
-    "137909": {
-      "name": "PT JALUR DATA INDONESIA",
-      "type": "Cable/DSL/ISP"
-    },
     "197294": {
       "name": "NETonSKY.pl",
       "type": "Cable/DSL/ISP"
@@ -39783,10 +39779,6 @@
     "30150": {
       "name": "Exegy",
       "type": "Unknown"
-    },
-    "209757": {
-      "name": "Cava Energia",
-      "type": "Cable/DSL/ISP"
     },
     "3389": {
       "name": "Ford Motor Company",
@@ -47622,7 +47614,7 @@
     },
     "18112": {
       "name": "Sejuta Jaring Global",
-      "type": "Enterprise"
+      "type": "NSP"
     },
     "269615": {
       "name": "FIBRAXX TELECOM",
@@ -78241,8 +78233,8 @@
       "type": "Cable/DSL/ISP"
     },
     "216425": {
-      "name": "Hanarin LTD.",
-      "type": "Content"
+      "name": "Tefexia Co., Ltd.",
+      "type": "Cable/DSL/ISP"
     },
     "327947": {
       "name": "Kwame Nkrumah University of Science and Technology",
@@ -102646,7 +102638,7 @@
     },
     "275635": {
       "name": "ASN COM E SERV EM TECNOLOGIA",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "198375": {
       "name": "Delusion",
@@ -104728,10 +104720,6 @@
       "name": "Keepit BR-SP",
       "type": "Content"
     },
-    "154761": {
-      "name": "PT Bagler Nusantara Interkoneksi",
-      "type": "Cable/DSL/ISP"
-    },
     "54700": {
       "name": "LEARN-INTERNAL",
       "type": "Unknown"
@@ -106403,10 +106391,6 @@
     "402932": {
       "name": "BlueComet Networks",
       "type": "Enterprise"
-    },
-    "218772": {
-      "name": "Barbonetworks",
-      "type": "NSP"
     },
     "328318": {
       "name": "Réseau National d'Education et de Recherche du Mali - MALIREN",
@@ -110293,8 +110277,8 @@
       "type": "Cable/DSL/ISP"
     },
     "154987": {
-      "name": "IDNIC-AMARTA-ID",
-      "type": "Unknown"
+      "name": "PT Amarta Teknologi Nusantara",
+      "type": "Network Services"
     },
     "217757": {
       "name": "Eneko Lizarraga",
@@ -110306,6 +110290,14 @@
     },
     "16203": {
       "name": "UNSPECIFIED !",
+      "type": "Unknown"
+    },
+    "154276": {
+      "name": "IRINN-DOSNET-AS-IN",
+      "type": "Unknown"
+    },
+    "151517": {
+      "name": "IDNIC-TOPCLASS-AS-ID",
       "type": "Unknown"
     },
     "22822": {
@@ -120268,6 +120260,10 @@
       "name": "TURBONET CE",
       "type": "Cable/DSL/ISP"
     },
+    "137909": {
+      "name": "PT JALUR DATA INDONESIA",
+      "type": "Cable/DSL/ISP"
+    },
     "264329": {
       "name": "ESTRATEGIA REDES DE TELECOMUNICACOES",
       "type": "NSP"
@@ -122034,6 +122030,10 @@
     },
     "199508": {
       "name": "S1 Networks",
+      "type": "Cable/DSL/ISP"
+    },
+    "209757": {
+      "name": "Cava Energia",
       "type": "Cable/DSL/ISP"
     },
     "267369": {
@@ -138229,8 +138229,8 @@
       "type": "NSP"
     },
     "51692": {
-      "name": "HyberHost",
-      "type": "Content"
+      "name": "HostMyNet",
+      "type": "NSP"
     },
     "23158": {
       "name": "ETEX COMMUNICATIONS",
@@ -142002,7 +142002,7 @@
     },
     "401896": {
       "name": "MISIU LLC",
-      "type": "NSP"
+      "type": "Educational/Research"
     },
     "43847": {
       "name": "NbIServ",
@@ -143864,6 +143864,10 @@
       "name": "ASIAGIGA FIBERNET",
       "type": "Cable/DSL/ISP"
     },
+    "154761": {
+      "name": "PT Bagler Nusantara Interkoneksi",
+      "type": "Cable/DSL/ISP"
+    },
     "219212": {
       "name": "HYW COMMUNICATIONS LTD AS",
       "type": "Enterprise"
@@ -144175,6 +144179,10 @@
     "218836": {
       "name": "Expeditioner Network",
       "type": "Content"
+    },
+    "218772": {
+      "name": "Barbonetworks",
+      "type": "NSP"
     },
     "218758": {
       "name": "Azzurri Communications",
