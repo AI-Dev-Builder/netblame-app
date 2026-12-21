@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-20T02:55:14.417Z",
+  "updated_at": "2026-12-21T03:14:41.208Z",
   "source": "PeeringDB",
-  "entry_count": 36193,
+  "entry_count": 36196,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -8961,8 +8961,8 @@
       "type": "Content"
     },
     "49962": {
-      "name": "ALUE NETWORK @AS49962",
-      "type": "Enterprise"
+      "name": "ALUE NETWORK - Research",
+      "type": "Educational/Research"
     },
     "38794": {
       "name": "United Information Highway (UIH)",
@@ -28031,10 +28031,6 @@
     "12229": {
       "name": "SAS Institute",
       "type": "Enterprise"
-    },
-    "135011": {
-      "name": "Kunming Broadcast&TV Network",
-      "type": "Cable/DSL/ISP"
     },
     "6855": {
       "name": "Slovak Telekom/T-Mobile CZ",
@@ -55604,10 +55600,6 @@
       "name": "High Speed Telekomunikasyon",
       "type": "Cable/DSL/ISP"
     },
-    "135494": {
-      "name": "Karsan Net",
-      "type": "Unknown"
-    },
     "327737": {
       "name": "Custom Solutions Business Trust",
       "type": "Cable/DSL/ISP"
@@ -64975,10 +64967,6 @@
     "400061": {
       "name": "Hyonix-40061",
       "type": "Unknown"
-    },
-    "210508": {
-      "name": "Justifi Network",
-      "type": "Network Services"
     },
     "25215": {
       "name": "BNP Paribas AS25215",
@@ -103322,7 +103310,7 @@
     },
     "25085": {
       "name": "ALUE NETWORK",
-      "type": "Network Services"
+      "type": "Educational/Research"
     },
     "55134": {
       "name": "SKYNET360 LLC",
@@ -103808,6 +103796,10 @@
       "name": "Trigart Internet",
       "type": "Unknown"
     },
+    "219421": {
+      "name": "Jonatan Miarecki",
+      "type": "Content"
+    },
     "35142": {
       "name": "BLX",
       "type": "Unknown"
@@ -104261,8 +104253,8 @@
       "type": "Unknown"
     },
     "56367": {
-      "name": "ALUE NETWORK @AS56367",
-      "type": "Network Services"
+      "name": "ALUE NETWORK - Private",
+      "type": "Enterprise"
     },
     "275781": {
       "name": "VELORA NETWORK E TELECOMUNICACOES PROVEDORES DE I",
@@ -106150,7 +106142,7 @@
     },
     "42460": {
       "name": "Euralb",
-      "type": "Unknown"
+      "type": "Content"
     },
     "218834": {
       "name": "NKX",
@@ -109781,7 +109773,7 @@
       "type": "Enterprise"
     },
     "134201": {
-      "name": "MDM-AS-AP",
+      "name": "Metaphor Digital Media",
       "type": "Unknown"
     },
     "218325": {
@@ -110176,10 +110168,6 @@
       "name": "IDNIC-GIMS-ID",
       "type": "NSP"
     },
-    "217789": {
-      "name": "ZETA17-AS",
-      "type": "Unknown"
-    },
     "201300": {
       "name": "AZV6",
       "type": "Unknown"
@@ -110248,10 +110236,6 @@
       "name": "WICLOUDPVTLTD-AS-AP",
       "type": "Cable/DSL/ISP"
     },
-    "217768": {
-      "name": "Moriz",
-      "type": "Educational/Research"
-    },
     "136787": {
       "name": "PacketHub AS136787",
       "type": "Unknown"
@@ -110298,6 +110282,30 @@
     },
     "151517": {
       "name": "IDNIC-TOPCLASS-AS-ID",
+      "type": "Unknown"
+    },
+    "217930": {
+      "name": "Varun Sinai Priolkar",
+      "type": "Educational/Research"
+    },
+    "147033": {
+      "name": "LIZAONLINEBD-AS-AP",
+      "type": "Unknown"
+    },
+    "275867": {
+      "name": "ASN275867",
+      "type": "Unknown"
+    },
+    "214961": {
+      "name": "STELLARGROUPSAS",
+      "type": "Unknown"
+    },
+    "200136": {
+      "name": "LibraHost",
+      "type": "Unknown"
+    },
+    "135580": {
+      "name": "NEUTRANS-AS-AP",
       "type": "Unknown"
     },
     "22822": {
@@ -143688,10 +143696,6 @@
       "name": "S3 Company",
       "type": "Unknown"
     },
-    "219421": {
-      "name": "Jonatan Miarecki",
-      "type": "Content"
-    },
     "132023": {
       "name": "tNet Network and Data Solution",
       "type": "Unknown"
@@ -144768,6 +144772,10 @@
       "name": "ludeon",
       "type": "Content"
     },
+    "217789": {
+      "name": "ZETA17-AS",
+      "type": "Unknown"
+    },
     "217774": {
       "name": "Tytec",
       "type": "Network Services"
@@ -144775,6 +144783,10 @@
     "52996": {
       "name": "ASN52996",
       "type": "Government"
+    },
+    "217768": {
+      "name": "Moriz",
+      "type": "Educational/Research"
     }
   }
 }
