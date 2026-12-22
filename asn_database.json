@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-21T03:14:41.208Z",
+  "updated_at": "2026-12-22T04:55:30.137Z",
   "source": "PeeringDB",
-  "entry_count": 36196,
+  "entry_count": 36206,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -8128,10 +8128,6 @@
       "name": "Proximus Luxembourg",
       "type": "Cable/DSL/ISP"
     },
-    "19169": {
-      "name": "Telconet",
-      "type": "Cable/DSL/ISP"
-    },
     "32740": {
       "name": "Sliqua Enterprise Hosting",
       "type": "Content"
@@ -14102,10 +14098,6 @@
     },
     "21351": {
       "name": "Canal+ Telecom",
-      "type": "Cable/DSL/ISP"
-    },
-    "262778": {
-      "name": "NGT TELECOMUNICACOES",
       "type": "Cable/DSL/ISP"
     },
     "25943": {
@@ -37865,7 +37857,7 @@
       "type": "Cable/DSL/ISP"
     },
     "263765": {
-      "name": "XINWEI INTELCOM.NIC, S.A.",
+      "name": "CONSUL TIC, S.A.",
       "type": "Unknown"
     },
     "19060": {
@@ -38017,7 +38009,7 @@
       "type": "NSP"
     },
     "137987": {
-      "name": "SK Link",
+      "name": "Md. Shohidul Islam T/A SK Link",
       "type": "Unknown"
     },
     "137897": {
@@ -61468,6 +61460,10 @@
       "name": "ARTHA TELEKOMINDO",
       "type": "NSP"
     },
+    "211597": {
+      "name": "IAF - AS21159",
+      "type": "Cable/DSL/ISP"
+    },
     "266000": {
       "name": "R F de Souza Junior",
       "type": "Cable/DSL/ISP"
@@ -71720,6 +71716,10 @@
       "name": "WEBER COUNTY",
       "type": "Government"
     },
+    "203442": {
+      "name": "CONNBYTE",
+      "type": "Content"
+    },
     "1085": {
       "name": "Prairie Crocus Rural Internet Limited",
       "type": "Cable/DSL/ISP"
@@ -73720,6 +73720,10 @@
       "name": "Columbia Power and Water Systems",
       "type": "Unknown"
     },
+    "271628": {
+      "name": "REDNET LTDA",
+      "type": "Cable/DSL/ISP"
+    },
     "8877": {
       "name": "Lir.bg",
       "type": "Unknown"
@@ -74770,7 +74774,7 @@
     },
     "59958": {
       "name": "MMJ Marcin Janos",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "271339": {
       "name": "ZEUSNET TELECOM",
@@ -75499,6 +75503,10 @@
     "203039": {
       "name": "Cavea",
       "type": "Content"
+    },
+    "198981": {
+      "name": "netshield BYOIP",
+      "type": "Network Services"
     },
     "400282": {
       "name": "UPX LLC",
@@ -86248,10 +86256,6 @@
       "name": "Vuln Seeker Unipessoal LDA",
       "type": "Unknown"
     },
-    "214428": {
-      "name": "Wired",
-      "type": "Content"
-    },
     "11110": {
       "name": "SERVERCLOUD",
       "type": "Content"
@@ -87210,10 +87214,6 @@
     },
     "214242": {
       "name": "Jiaxing Xing",
-      "type": "Unknown"
-    },
-    "210717": {
-      "name": "Masanori Sunagawa",
       "type": "Unknown"
     },
     "214199": {
@@ -95314,7 +95314,7 @@
     },
     "205417": {
       "name": "TsukiNoShizuku Project",
-      "type": "Educational/Research"
+      "type": "Content"
     },
     "205480": {
       "name": "Stasiuk Vadym",
@@ -104150,7 +104150,7 @@
     },
     "62468": {
       "name": "HKCLOUDX",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "329441": {
       "name": "FZX Media Consulting",
@@ -104641,8 +104641,8 @@
       "type": "Unknown"
     },
     "23811": {
-      "name": "University of Nagasaki (AS23811)",
-      "type": "Educational/Research"
+      "name": "AS23811",
+      "type": "Unknown"
     },
     "262668": {
       "name": "Mar Provedor de Internet",
@@ -106217,7 +106217,7 @@
       "type": "NSP"
     },
     "218805": {
-      "name": "Stacklayer Communications",
+      "name": "Vantal Group LTD",
       "type": "Content"
     },
     "197448": {
@@ -109649,8 +109649,8 @@
       "type": "NSP"
     },
     "403284": {
-      "name": "ETHRYN",
-      "type": "Unknown"
+      "name": "Ethryn",
+      "type": "Enterprise"
     },
     "200097": {
       "name": "Linksma",
@@ -110158,7 +110158,7 @@
     },
     "138689": {
       "name": "CPTVNET-AS-AP",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "207973": {
       "name": "ISNET-AS",
@@ -110306,6 +110306,38 @@
     },
     "135580": {
       "name": "NEUTRANS-AS-AP",
+      "type": "Unknown"
+    },
+    "217748": {
+      "name": "ZaeXT Network",
+      "type": "Unknown"
+    },
+    "218095": {
+      "name": "akdeniznet33",
+      "type": "Cable/DSL/ISP"
+    },
+    "267110": {
+      "name": "ASN267110",
+      "type": "Unknown"
+    },
+    "403358": {
+      "name": "REDBARON",
+      "type": "Educational/Research"
+    },
+    "46861": {
+      "name": "SOFTVOYAGE-NET",
+      "type": "Unknown"
+    },
+    "403370": {
+      "name": "LIBRE-SOLUTIONS",
+      "type": "Unknown"
+    },
+    "22778": {
+      "name": "Replica Cyber",
+      "type": "Enterprise"
+    },
+    "403347": {
+      "name": "DALINET-2",
       "type": "Unknown"
     },
     "22822": {
@@ -136132,10 +136164,6 @@
       "name": "PROJECT ELIV",
       "type": "Content"
     },
-    "198981": {
-      "name": "netshield :-)",
-      "type": "Content"
-    },
     "134486": {
       "name": "Bit Networks Pty Ltd",
       "type": "Unknown"
@@ -139740,6 +139768,10 @@
       "name": "Be Byte S.R.L.",
       "type": "Cable/DSL/ISP"
     },
+    "214428": {
+      "name": "Wired",
+      "type": "Content"
+    },
     "153085": {
       "name": "Bestinet",
       "type": "Cable/DSL/ISP"
@@ -142934,7 +142966,7 @@
     },
     "214507": {
       "name": "SIA \"Puces datorsistemas\"",
-      "type": "Educational/Research"
+      "type": "Content"
     },
     "57222": {
       "name": "HAASE IT",
@@ -144787,6 +144819,14 @@
     "217768": {
       "name": "Moriz",
       "type": "Educational/Research"
+    },
+    "403348": {
+      "name": "SUMRACK LLC",
+      "type": "Cable/DSL/ISP"
+    },
+    "275077": {
+      "name": "FIBEX TELECOM CORPORATIVOS",
+      "type": "Cable/DSL/ISP"
     }
   }
 }
