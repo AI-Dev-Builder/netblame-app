@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-22T04:55:30.137Z",
+  "updated_at": "2026-12-23T04:06:09.887Z",
   "source": "PeeringDB",
-  "entry_count": 36206,
+  "entry_count": 36225,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -4462,7 +4462,7 @@
     },
     "21336": {
       "name": "INFORENT GmbH",
-      "type": "Cable/DSL/ISP"
+      "type": "NSP"
     },
     "42605": {
       "name": "Radiodata",
@@ -4595,6 +4595,10 @@
     "33597": {
       "name": "Atlantic Metro (InfoRelay)",
       "type": "Unknown"
+    },
+    "21159": {
+      "name": "IAF B.V.",
+      "type": "Cable/DSL/ISP"
     },
     "49634": {
       "name": "PITER-IX Riga Route Servers",
@@ -61460,10 +61464,6 @@
       "name": "ARTHA TELEKOMINDO",
       "type": "NSP"
     },
-    "211597": {
-      "name": "IAF - AS21159",
-      "type": "Cable/DSL/ISP"
-    },
     "266000": {
       "name": "R F de Souza Junior",
       "type": "Cable/DSL/ISP"
@@ -72659,10 +72659,6 @@
     "60841": {
       "name": "BerryByte",
       "type": "NSP"
-    },
-    "201421": {
-      "name": "Daniel Muehlbachler-Pietrzykowski",
-      "type": "Educational/Research"
     },
     "43612": {
       "name": "A1 Makedonija (AS43612)",
@@ -92045,7 +92041,7 @@
       "type": "Unknown"
     },
     "213939": {
-      "name": "Steffen Schiffel GmbH - SIT Telecom",
+      "name": "SIT Telecom GmbH",
       "type": "Cable/DSL/ISP"
     },
     "270946": {
@@ -106968,10 +106964,6 @@
       "name": "KESKOOYJ",
       "type": "Enterprise"
     },
-    "219092": {
-      "name": "12spark Software NL",
-      "type": "Educational/Research"
-    },
     "196827": {
       "name": "CONSC1A",
       "type": "Unknown"
@@ -107942,7 +107934,7 @@
     },
     "132495": {
       "name": "Internet Indonesia Anugerah",
-      "type": "Unknown"
+      "type": "Network Services"
     },
     "403067": {
       "name": "Flake Networks",
@@ -108426,7 +108418,7 @@
     },
     "133033": {
       "name": "DRAGON SPIRIT INVESTMENTS INTERNATIONAL",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "46953": {
       "name": "INCLEAF",
@@ -109446,7 +109438,7 @@
     },
     "403289": {
       "name": "Share Global, Inc.",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "155127": {
       "name": "PT Meidia Fast Network",
@@ -109802,7 +109794,7 @@
     },
     "218109": {
       "name": "NOCTHOST",
-      "type": "Unknown"
+      "type": "Enterprise"
     },
     "206788": {
       "name": "Razvan-Zeces",
@@ -110052,10 +110044,6 @@
       "name": "AAYAT-AS-AP",
       "type": "Content"
     },
-    "217825": {
-      "name": "GERO-GERKE",
-      "type": "Unknown"
-    },
     "49421": {
       "name": "LINUXLTD",
       "type": "Unknown"
@@ -110074,10 +110062,6 @@
     },
     "150299": {
       "name": "Ray Communications",
-      "type": "Unknown"
-    },
-    "136938": {
-      "name": "PT Yoan Corp Indonesian",
       "type": "Unknown"
     },
     "217805": {
@@ -110250,7 +110234,7 @@
     },
     "402821": {
       "name": "NETVAZ",
-      "type": "Unknown"
+      "type": "Content"
     },
     "217766": {
       "name": "PERAP-AS",
@@ -110305,7 +110289,7 @@
       "type": "Unknown"
     },
     "135580": {
-      "name": "NEUTRANS-AS-AP",
+      "name": "Neutral Transmission Malaysia Sdn. Bhd.",
       "type": "Unknown"
     },
     "217748": {
@@ -110338,6 +110322,70 @@
     },
     "403347": {
       "name": "DALINET-2",
+      "type": "Unknown"
+    },
+    "152004": {
+      "name": "IDNIC-TUJUHFONDASI-AS-ID",
+      "type": "Unknown"
+    },
+    "49008": {
+      "name": "Elstir",
+      "type": "Content"
+    },
+    "403337": {
+      "name": "REMIAFT-NETWORK",
+      "type": "Cable/DSL/ISP"
+    },
+    "198935": {
+      "name": "Cybernet_WMW-AS",
+      "type": "Cable/DSL/ISP"
+    },
+    "27753": {
+      "name": "27753",
+      "type": "Unknown"
+    },
+    "217728": {
+      "name": "CF-AS",
+      "type": "Unknown"
+    },
+    "274031": {
+      "name": "274031",
+      "type": "Unknown"
+    },
+    "217802": {
+      "name": "ELETRICHOSTDC",
+      "type": "Content"
+    },
+    "217738": {
+      "name": "FOGHEAD",
+      "type": "Unknown"
+    },
+    "403233": {
+      "name": "NETVAZ AS403233",
+      "type": "Content"
+    },
+    "217722": {
+      "name": "OLIVER-SCHLEGEL-AS",
+      "type": "Non-Profit"
+    },
+    "53213": {
+      "name": "BLV TECNOLOGIA LTDA",
+      "type": "Cable/DSL/ISP"
+    },
+    "217735": {
+      "name": "ARLEDALNET",
+      "type": "Unknown"
+    },
+    "217879": {
+      "name": "Anke",
+      "type": "Unknown"
+    },
+    "403360": {
+      "name": "ULTRABAND",
+      "type": "Cable/DSL/ISP"
+    },
+    "403374": {
+      "name": "INSOMNIA-NET-01",
       "type": "Unknown"
     },
     "22822": {
@@ -135256,6 +135304,10 @@
       "name": "Novelcomm",
       "type": "Cable/DSL/ISP"
     },
+    "201421": {
+      "name": "Daniel Muehlbachler-Pietrzykowski",
+      "type": "Educational/Research"
+    },
     "200536": {
       "name": "186526 Network",
       "type": "Educational/Research"
@@ -144138,7 +144190,7 @@
     },
     "218931": {
       "name": "HOSTSTACK-PRO",
-      "type": "Network Services"
+      "type": "Content"
     },
     "218890": {
       "name": "Yuri Systems LLC",
@@ -144307,6 +144359,10 @@
     "154894": {
       "name": "Dataphoria Putra Indonesia",
       "type": "NSP"
+    },
+    "219092": {
+      "name": "12spark Software NL",
+      "type": "Educational/Research"
     },
     "219135": {
       "name": "Natsom Bilisim Teknolojileri",
@@ -144788,6 +144844,14 @@
       "name": "SILKON NETWORK",
       "type": "Unknown"
     },
+    "217825": {
+      "name": "GERO-GERKE",
+      "type": "Unknown"
+    },
+    "136938": {
+      "name": "PT Yoan Corp Indonesian",
+      "type": "Unknown"
+    },
     "403341": {
       "name": "DFW-IX Monitoring",
       "type": "Route Collector"
@@ -144826,6 +144890,18 @@
     },
     "275077": {
       "name": "FIBEX TELECOM CORPORATIVOS",
+      "type": "Cable/DSL/ISP"
+    },
+    "217723": {
+      "name": "FYX",
+      "type": "Non-Profit"
+    },
+    "155090": {
+      "name": "IDNIC-SMEDINET-ID",
+      "type": "Cable/DSL/ISP"
+    },
+    "398371": {
+      "name": "ORANGE-COUNTY-BROADBAND-AUTHORITY",
       "type": "Cable/DSL/ISP"
     }
   }
