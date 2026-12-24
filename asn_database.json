@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-23T04:06:09.887Z",
+  "updated_at": "2026-12-24T04:13:18.510Z",
   "source": "PeeringDB",
-  "entry_count": 36225,
+  "entry_count": 36238,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -28778,7 +28778,7 @@
     },
     "52291": {
       "name": "Coop. Provincia de Serv. Publicos y Comunitarios de Neuquen LTDA.",
-      "type": "Enterprise"
+      "type": "Cable/DSL/ISP"
     },
     "262731": {
       "name": "CTINET SOLUCOES EM CONECTIVIDADE E INFORMATICA LTD",
@@ -49676,10 +49676,6 @@
       "name": "InfotecNet",
       "type": "NSP"
     },
-    "207317": {
-      "name": "JQ-Network",
-      "type": "Unknown"
-    },
     "135725": {
       "name": "NISPLMTR",
       "type": "Cable/DSL/ISP"
@@ -61366,7 +61362,7 @@
     },
     "49125": {
       "name": "Uteam",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "271746": {
       "name": "GPONNET FIBRA OPTICA",
@@ -76100,6 +76096,10 @@
       "name": "Regionnet",
       "type": "Unknown"
     },
+    "198590": {
+      "name": "Ben Klinke",
+      "type": "Educational/Research"
+    },
     "199414": {
       "name": "NeoProtect",
       "type": "Network Services"
@@ -82165,7 +82165,7 @@
       "type": "Content"
     },
     "400936": {
-      "name": "BlueFur Pacific & West Coast Region",
+      "name": "BlueFur 2",
       "type": "Cable/DSL/ISP"
     },
     "272373": {
@@ -83105,7 +83105,7 @@
       "type": "Cable/DSL/ISP"
     },
     "266952": {
-      "name": "Acesso Fibra",
+      "name": "ACESSO FIBRA",
       "type": "Cable/DSL/ISP"
     },
     "215936": {
@@ -94628,6 +94628,10 @@
       "name": "FR-ALTSYSNET",
       "type": "Unknown"
     },
+    "215685": {
+      "name": "Dotnet",
+      "type": "NSP"
+    },
     "34696": {
       "name": "Mismelink Networks",
       "type": "NSP"
@@ -99249,7 +99253,7 @@
       "type": "Unknown"
     },
     "274092": {
-      "name": "SURNET TELECOM C.A.",
+      "name": "FLEXVE NETWORKS C.A.",
       "type": "NSP"
     },
     "210097": {
@@ -101371,10 +101375,6 @@
     "265046": {
       "name": "NET-MAIS INFORMATICA",
       "type": "Unknown"
-    },
-    "28381": {
-      "name": "Grupo Hidalguense de Desarrollo",
-      "type": "Cable/DSL/ISP"
     },
     "263936": {
       "name": "BRASIL NET EMPREENDIMENTOS",
@@ -109717,8 +109717,8 @@
       "type": "Unknown"
     },
     "219536": {
-      "name": "TEVIODATACENTER",
-      "type": "Unknown"
+      "name": "TEVIO DATACENTER NO BRASIL LTDA",
+      "type": "Content"
     },
     "203235": {
       "name": "ZANANET",
@@ -110023,10 +110023,6 @@
     "403302": {
       "name": "LINKTELCO",
       "type": "NSP"
-    },
-    "217870": {
-      "name": "BGPNest",
-      "type": "Unknown"
     },
     "54889": {
       "name": "MyMSP Inc",
@@ -110345,7 +110341,7 @@
       "type": "Unknown"
     },
     "217728": {
-      "name": "CF-AS",
+      "name": "Changxu Fang",
       "type": "Unknown"
     },
     "274031": {
@@ -110373,7 +110369,7 @@
       "type": "Cable/DSL/ISP"
     },
     "217735": {
-      "name": "ARLEDALNET",
+      "name": "Simon Arledal",
       "type": "Unknown"
     },
     "217879": {
@@ -110386,6 +110382,46 @@
     },
     "403374": {
       "name": "INSOMNIA-NET-01",
+      "type": "Unknown"
+    },
+    "137894": {
+      "name": "CMI Mobile Network",
+      "type": "NSP"
+    },
+    "198616": {
+      "name": "ASMEDIAKVANT",
+      "type": "Unknown"
+    },
+    "217739": {
+      "name": "Yuduoduo",
+      "type": "Unknown"
+    },
+    "218061": {
+      "name": "ORE-SOLUTIONS-AS",
+      "type": "Unknown"
+    },
+    "207318": {
+      "name": "NGEN",
+      "type": "Unknown"
+    },
+    "217721": {
+      "name": "TRUEPATH-ICT-AS",
+      "type": "Unknown"
+    },
+    "273580": {
+      "name": "ASN273580",
+      "type": "Unknown"
+    },
+    "217736": {
+      "name": "IT-ON-DEMAND",
+      "type": "Unknown"
+    },
+    "212641": {
+      "name": "INCOM",
+      "type": "Unknown"
+    },
+    "273671": {
+      "name": "ASN273671",
       "type": "Unknown"
     },
     "22822": {
@@ -120757,7 +120793,7 @@
       "type": "Cable/DSL/ISP"
     },
     "61657": {
-      "name": "JR NET INFORMATICA",
+      "name": "Goiás Net Telecom",
       "type": "Cable/DSL/ISP"
     },
     "138023": {
@@ -126088,6 +126124,10 @@
       "name": "VARS",
       "type": "Content"
     },
+    "207317": {
+      "name": "JQ-Network",
+      "type": "Unknown"
+    },
     "138316": {
       "name": "VNETCOM",
       "type": "Cable/DSL/ISP"
@@ -127962,7 +128002,7 @@
     },
     "140287": {
       "name": "OK Network and Communications",
-      "type": "Educational/Research"
+      "type": "Cable/DSL/ISP"
     },
     "271025": {
       "name": "FLASHNET PROVEDOR",
@@ -139060,6 +139100,10 @@
       "name": "PE Luseya Plyus",
       "type": "Cable/DSL/ISP"
     },
+    "215086": {
+      "name": "bonzi",
+      "type": "Educational/Research"
+    },
     "215085": {
       "name": "PixelHosting",
       "type": "Content"
@@ -142032,10 +142076,6 @@
       "name": "Imtech Solution and Data Providers",
       "type": "Cable/DSL/ISP"
     },
-    "215685": {
-      "name": "Dotnet",
-      "type": "NSP"
-    },
     "273976": {
       "name": "FICOM INTERNATIONAL",
       "type": "Cable/DSL/ISP"
@@ -143444,6 +143484,10 @@
       "name": "AS199566",
       "type": "Network Services"
     },
+    "28381": {
+      "name": "Grupo Hidalguense de Desarrollo",
+      "type": "Cable/DSL/ISP"
+    },
     "273304": {
       "name": "Somnet de México",
       "type": "Network Services"
@@ -144830,7 +144874,7 @@
     },
     "217861": {
       "name": "BRINIS-NETWORKS",
-      "type": "Network Services"
+      "type": "Cable/DSL/ISP"
     },
     "217857": {
       "name": "Quicked in",
@@ -144843,6 +144887,10 @@
     "267750": {
       "name": "SILKON NETWORK",
       "type": "Unknown"
+    },
+    "217870": {
+      "name": "BGPNest",
+      "type": "Educational/Research"
     },
     "217825": {
       "name": "GERO-GERKE",
@@ -144903,6 +144951,10 @@
     "398371": {
       "name": "ORANGE-COUNTY-BROADBAND-AUTHORITY",
       "type": "Cable/DSL/ISP"
+    },
+    "217725": {
+      "name": "NIORAM-NET",
+      "type": "Educational/Research"
     }
   }
 }
