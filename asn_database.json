@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-24T04:13:18.510Z",
+  "updated_at": "2026-12-25T03:55:56.394Z",
   "source": "PeeringDB",
-  "entry_count": 36238,
+  "entry_count": 36244,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -89521,7 +89521,7 @@
       "type": "Enterprise"
     },
     "53343": {
-      "name": "sc Network",
+      "name": "Ntrix",
       "type": "NSP"
     },
     "133547": {
@@ -90113,7 +90113,7 @@
       "type": "Educational/Research"
     },
     "401600": {
-      "name": "sc Network (Research)",
+      "name": "Ntrix (Research)",
       "type": "Educational/Research"
     },
     "266638": {
@@ -95346,7 +95346,7 @@
     },
     "213165": {
       "name": "MYCLOUD",
-      "type": "Unknown"
+      "type": "Content"
     },
     "273491": {
       "name": "ISP RW NET INFORMATICA LTDA",
@@ -99476,10 +99476,6 @@
       "name": "DEVELOPMENT OF BIG TECHNOLOGIES - DOBIT S.A.S.",
       "type": "NSP"
     },
-    "274402": {
-      "name": "ONE LINK",
-      "type": "Unknown"
-    },
     "401860": {
       "name": "FiberWise LLC",
       "type": "NSP"
@@ -102232,10 +102228,6 @@
       "name": "Node-Catch",
       "type": "Enterprise"
     },
-    "274328": {
-      "name": "GSE DOMINICANA",
-      "type": "Cable/DSL/ISP"
-    },
     "198607": {
       "name": "HaloAgency",
       "type": "Network Services"
@@ -102902,7 +102894,7 @@
     },
     "197371": {
       "name": "SVCS",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "197462": {
       "name": "UPHOST SOLUTIONS",
@@ -108052,10 +108044,6 @@
       "name": "ICTNETWORKS (PTY) LTD",
       "type": "NSP"
     },
-    "219488": {
-      "name": "Fidelir Security Network",
-      "type": "Content"
-    },
     "153952": {
       "name": "HongKong XIYE",
       "type": "Unknown"
@@ -110286,7 +110274,7 @@
     },
     "135580": {
       "name": "Neutral Transmission Malaysia Sdn. Bhd.",
-      "type": "Unknown"
+      "type": "Route Server"
     },
     "217748": {
       "name": "ZaeXT Network",
@@ -110423,6 +110411,30 @@
     "273671": {
       "name": "ASN273671",
       "type": "Unknown"
+    },
+    "275149": {
+      "name": "275149",
+      "type": "Unknown"
+    },
+    "217702": {
+      "name": "ROBINNT",
+      "type": "Educational/Research"
+    },
+    "206836": {
+      "name": "Fortytwo",
+      "type": "Unknown"
+    },
+    "154745": {
+      "name": "IDNIC-OCTA-AS-ID",
+      "type": "Cable/DSL/ISP"
+    },
+    "206755": {
+      "name": "netcube",
+      "type": "Unknown"
+    },
+    "217698": {
+      "name": "RSM ISP",
+      "type": "Cable/DSL/ISP"
     },
     "22822": {
       "name": "Edgio - AS22822",
@@ -137730,7 +137742,7 @@
     },
     "216190": {
       "name": "OCASDEV",
-      "type": "Network Services"
+      "type": "Cable/DSL/ISP"
     },
     "269634": {
       "name": "FIXTELL TELECOM NE LTDA",
@@ -143092,6 +143104,10 @@
       "name": "BKNIX L3 services",
       "type": "Non-Profit"
     },
+    "274402": {
+      "name": "ONE LINK",
+      "type": "Unknown"
+    },
     "142220": {
       "name": "PT Citalang Digital Network",
       "type": "Cable/DSL/ISP"
@@ -143563,6 +143579,10 @@
     "198402": {
       "name": "FlowHardware",
       "type": "Network Services"
+    },
+    "274328": {
+      "name": "GSE DOMINICANA",
+      "type": "Cable/DSL/ISP"
     },
     "56401": {
       "name": "MIRTELEKOM",
@@ -144555,6 +144575,10 @@
     "219101": {
       "name": "JWDB",
       "type": "Unknown"
+    },
+    "219488": {
+      "name": "Fidelir Security Network",
+      "type": "Content"
     },
     "218330": {
       "name": "Artur Asratyan",
