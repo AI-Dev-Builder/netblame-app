@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-25T03:55:56.394Z",
+  "updated_at": "2026-12-26T03:54:12.885Z",
   "source": "PeeringDB",
-  "entry_count": 36244,
+  "entry_count": 36247,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -27080,10 +27080,6 @@
       "name": "NET-SPACE",
       "type": "Cable/DSL/ISP"
     },
-    "206674": {
-      "name": "Telecentrum",
-      "type": "Unknown"
-    },
     "201332": {
       "name": "F.P.H.U. Opticom",
       "type": "Cable/DSL/ISP"
@@ -32899,10 +32895,6 @@
     "29319": {
       "name": "Informational-measuring systems",
       "type": "Unknown"
-    },
-    "41546": {
-      "name": "Nodion Cloud",
-      "type": "Content"
     },
     "44297": {
       "name": "ICODIA",
@@ -101012,10 +101004,6 @@
       "name": "Dalchandra Sharma, 5582249",
       "type": "Unknown"
     },
-    "11421": {
-      "name": "HYW Global Network",
-      "type": "Unknown"
-    },
     "267616": {
       "name": "DVNET SOLUÇÕES E INFORMATICA LTDA",
       "type": "Unknown"
@@ -110435,6 +110423,26 @@
     "217698": {
       "name": "RSM ISP",
       "type": "Cable/DSL/ISP"
+    },
+    "403351": {
+      "name": "LAKEAVE",
+      "type": "Unknown"
+    },
+    "217763": {
+      "name": "BASTIVAN-CONSULTING",
+      "type": "Network Services"
+    },
+    "217833": {
+      "name": "HPRN",
+      "type": "Unknown"
+    },
+    "61139": {
+      "name": "TV-TEOMAR-AS",
+      "type": "Unknown"
+    },
+    "55676": {
+      "name": "GARUDA-AS-ID",
+      "type": "Unknown"
     },
     "22822": {
       "name": "Edgio - AS22822",
@@ -130518,7 +130526,7 @@
     },
     "211358": {
       "name": "PP-Networks Solutions, IT",
-      "type": "Educational/Research"
+      "type": "NSP"
     },
     "211814": {
       "name": "Fortis Telekomunikasyon",
@@ -134311,10 +134319,6 @@
     "32582": {
       "name": "600Amps Internet Services, Inc.",
       "type": "Network Services"
-    },
-    "203636": {
-      "name": "Robin Jung",
-      "type": "NSP"
     },
     "150010": {
       "name": "Leroy Networks",
@@ -143424,6 +143428,10 @@
       "name": "Talkie Communications",
       "type": "Unknown"
     },
+    "11421": {
+      "name": "HYW Global Network",
+      "type": "Content"
+    },
     "199920": {
       "name": "Velix",
       "type": "Cable/DSL/ISP"
@@ -144979,6 +144987,10 @@
     "217725": {
       "name": "NIORAM-NET",
       "type": "Educational/Research"
+    },
+    "403158": {
+      "name": "TBAX Cache Network",
+      "type": "Network Services"
     }
   }
 }
