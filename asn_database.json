@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-26T03:54:12.885Z",
+  "updated_at": "2026-12-27T03:33:42.086Z",
   "source": "PeeringDB",
-  "entry_count": 36247,
+  "entry_count": 36252,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -60484,10 +60484,6 @@
       "name": "Create Online",
       "type": "Cable/DSL/ISP"
     },
-    "57470": {
-      "name": "Dragon",
-      "type": "Unknown"
-    },
     "139076": {
       "name": "EnjoyVC Japan",
       "type": "Unknown"
@@ -98717,7 +98713,7 @@
       "type": "Content"
     },
     "215619": {
-      "name": "Cheung Yat Hei Sean",
+      "name": "Red Coke Development Ltd",
       "type": "Unknown"
     },
     "2535": {
@@ -101954,7 +101950,7 @@
     },
     "198840": {
       "name": "ALCLOUD",
-      "type": "Unknown"
+      "type": "Content"
     },
     "401152": {
       "name": "Ace Data Centers II",
@@ -102882,7 +102878,7 @@
     },
     "197371": {
       "name": "SVCS",
-      "type": "Cable/DSL/ISP"
+      "type": "NSP"
     },
     "197462": {
       "name": "UPHOST SOLUTIONS",
@@ -106760,6 +106756,10 @@
       "name": "Fibramar Telecomunicações Ltda",
       "type": "Cable/DSL/ISP"
     },
+    "218668": {
+      "name": "CENA",
+      "type": "Unknown"
+    },
     "136089": {
       "name": "Mitra Mandiri Network",
       "type": "Unknown"
@@ -107814,7 +107814,7 @@
     },
     "218414": {
       "name": "MaVi ST",
-      "type": "Unknown"
+      "type": "Enterprise"
     },
     "41298": {
       "name": "juris",
@@ -110442,6 +110442,26 @@
     },
     "55676": {
       "name": "GARUDA-AS-ID",
+      "type": "Unknown"
+    },
+    "201249": {
+      "name": "IPRO",
+      "type": "Unknown"
+    },
+    "212947": {
+      "name": "ETLGR",
+      "type": "Content"
+    },
+    "217726": {
+      "name": "Serhii Antropov",
+      "type": "Educational/Research"
+    },
+    "218495": {
+      "name": "mindspit",
+      "type": "Educational/Research"
+    },
+    "218161": {
+      "name": "FLOOFNET",
       "type": "Unknown"
     },
     "22822": {
@@ -144400,10 +144420,6 @@
       "name": "ALEMAL",
       "type": "Educational/Research"
     },
-    "218668": {
-      "name": "CENA",
-      "type": "Unknown"
-    },
     "218654": {
       "name": "SWISH-WORLD",
       "type": "Content"
@@ -144991,6 +145007,10 @@
     "403158": {
       "name": "TBAX Cache Network",
       "type": "Network Services"
+    },
+    "403305": {
+      "name": "Kaltaro Networks",
+      "type": "NSP"
     }
   }
 }
