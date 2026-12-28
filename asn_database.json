@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-27T03:33:42.086Z",
+  "updated_at": "2026-12-28T03:57:49.073Z",
   "source": "PeeringDB",
-  "entry_count": 36252,
+  "entry_count": 36257,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -67156,10 +67156,6 @@
       "name": "RISE",
       "type": "Unknown"
     },
-    "41568": {
-      "name": "Cloud2y",
-      "type": "Unknown"
-    },
     "211432": {
       "name": "Improvizus",
       "type": "Cable/DSL/ISP"
@@ -110330,7 +110326,7 @@
     },
     "217738": {
       "name": "FOGHEAD",
-      "type": "Unknown"
+      "type": "Content"
     },
     "403233": {
       "name": "NETVAZ AS403233",
@@ -110462,6 +110458,26 @@
     },
     "218161": {
       "name": "FLOOFNET",
+      "type": "Unknown"
+    },
+    "217697": {
+      "name": "CLOUDIX",
+      "type": "Content"
+    },
+    "217828": {
+      "name": "nsin",
+      "type": "Unknown"
+    },
+    "50499": {
+      "name": "INETCLOUD-AS",
+      "type": "Unknown"
+    },
+    "218517": {
+      "name": "Dr-Nefarios-Lab",
+      "type": "Unknown"
+    },
+    "218583": {
+      "name": "Dr-Nefarios-Lab !",
       "type": "Unknown"
     },
     "22822": {
@@ -125568,6 +125584,10 @@
       "name": "PLANETA NET TELECOM",
       "type": "Cable/DSL/ISP"
     },
+    "269633": {
+      "name": "LINKCE Internet AS269633",
+      "type": "Cable/DSL/ISP"
+    },
     "14363": {
       "name": "MTC Communications",
       "type": "Cable/DSL/ISP"
@@ -133420,6 +133440,10 @@
       "name": "SateliX",
       "type": "Cable/DSL/ISP"
     },
+    "41568": {
+      "name": "Cloud2y",
+      "type": "NSP"
+    },
     "44620": {
       "name": "Netlen Internet",
       "type": "NSP"
@@ -138887,10 +138911,6 @@
     "327771": {
       "name": "Milan Cable",
       "type": "Cable/DSL/ISP"
-    },
-    "216105": {
-      "name": "F-WuTS",
-      "type": "Educational/Research"
     },
     "14978": {
       "name": "CSSBB",
