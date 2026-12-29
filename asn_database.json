@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-28T03:57:49.073Z",
+  "updated_at": "2026-12-29T05:21:45.151Z",
   "source": "PeeringDB",
-  "entry_count": 36257,
+  "entry_count": 36274,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -59338,7 +59338,7 @@
     },
     "212336": {
       "name": "ByteVirt LLC",
-      "type": "Unknown"
+      "type": "Content"
     },
     "268162": {
       "name": "Natural Soluções Internet e Sistemas Ltda",
@@ -90070,7 +90070,7 @@
     },
     "53266": {
       "name": "DFN Systems",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "213622": {
       "name": "Falcon Networks",
@@ -107630,7 +107630,7 @@
     },
     "218444": {
       "name": "Muhammet Eren Karaman",
-      "type": "Unknown"
+      "type": "Non-Profit"
     },
     "402697": {
       "name": "IMTX Holdings, LLC",
@@ -110146,7 +110146,7 @@
     },
     "154926": {
       "name": "IDNIC-DIGNET-ID",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "217785": {
       "name": "HOPSET-AS",
@@ -110478,6 +110478,74 @@
     },
     "218583": {
       "name": "Dr-Nefarios-Lab !",
+      "type": "Unknown"
+    },
+    "155049": {
+      "name": "IDNIC-JETLINK-ID",
+      "type": "NSP"
+    },
+    "155170": {
+      "name": "PALS1-AS-AP",
+      "type": "Content"
+    },
+    "147127": {
+      "name": "IDNIC-TUJUHLANGITNET-AS-ID",
+      "type": "Cable/DSL/ISP"
+    },
+    "56720": {
+      "name": "FORTUNA-AS",
+      "type": "Unknown"
+    },
+    "205355": {
+      "name": "CCC-AS",
+      "type": "Unknown"
+    },
+    "154936": {
+      "name": "eSIM.TAIPEI APAC",
+      "type": "Cable/DSL/ISP"
+    },
+    "217692": {
+      "name": "PULSEFLARE-AS",
+      "type": "Unknown"
+    },
+    "147237": {
+      "name": "CLOUDMINI-AS-IN",
+      "type": "Unknown"
+    },
+    "275081": {
+      "name": "275081",
+      "type": "Unknown"
+    },
+    "394188": {
+      "name": "PRIMEVOX",
+      "type": "Unknown"
+    },
+    "154630": {
+      "name": "IDNIC-TMC-AS-ID",
+      "type": "Unknown"
+    },
+    "401333": {
+      "name": "CERANET",
+      "type": "Unknown"
+    },
+    "11330": {
+      "name": "BANKPLUS-NETWORK-01",
+      "type": "Unknown"
+    },
+    "329873": {
+      "name": "ORG-MTL17-AFRINIC",
+      "type": "Unknown"
+    },
+    "401236": {
+      "name": "SBI",
+      "type": "Cable/DSL/ISP"
+    },
+    "217679": {
+      "name": "RE-NET",
+      "type": "Network Services"
+    },
+    "214900": {
+      "name": "RiGE-AS",
       "type": "Unknown"
     },
     "22822": {
@@ -111953,7 +112021,7 @@
       "type": "Cable/DSL/ISP"
     },
     "34756": {
-      "name": "NEP Connect",
+      "name": "NEP Media Solutions",
       "type": "Content"
     },
     "61194": {
@@ -144633,7 +144701,7 @@
       "type": "Network Services"
     },
     "218294": {
-      "name": "MERIDIAN-BACKBONE",
+      "name": "Meridian Backbone",
       "type": "Educational/Research"
     },
     "64160": {
