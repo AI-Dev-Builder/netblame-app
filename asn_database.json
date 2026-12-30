@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-29T05:21:45.151Z",
+  "updated_at": "2026-12-30T04:15:14.734Z",
   "source": "PeeringDB",
-  "entry_count": 36274,
+  "entry_count": 36292,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -32935,6 +32935,10 @@
     "21734": {
       "name": "Trading Technologies Intl",
       "type": "Unknown"
+    },
+    "52951": {
+      "name": "NETFLEX TELECOMUNICACOES LTDA",
+      "type": "Cable/DSL/ISP"
     },
     "205357": {
       "name": "winVS software",
@@ -82388,10 +82392,6 @@
       "name": "QuickSoft LLC",
       "type": "Content"
     },
-    "273309": {
-      "name": "ISPRO TELECOM",
-      "type": "Cable/DSL/ISP"
-    },
     "215649": {
       "name": "SN-TUX",
       "type": "Content"
@@ -95744,6 +95744,10 @@
       "name": "INTERSIGHT ENGINEERING LIMITED",
       "type": "Unknown"
     },
+    "154190": {
+      "name": "NANOISP-AS-AP",
+      "type": "Enterprise"
+    },
     "154189": {
       "name": "Fiber 4",
       "type": "Cable/DSL/ISP"
@@ -105970,7 +105974,7 @@
     },
     "329798": {
       "name": "Orannge Libya for Telecommunication and Modern Technology",
-      "type": "NSP"
+      "type": "Cable/DSL/ISP"
     },
     "218871": {
       "name": "YATSNET",
@@ -107114,7 +107118,7 @@
     },
     "152734": {
       "name": "Maxnito Company",
-      "type": "Unknown"
+      "type": "Enterprise"
     },
     "60584": {
       "name": "IN8INITY",
@@ -107222,7 +107226,7 @@
     },
     "154954": {
       "name": "Maxtop Tech",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "60901": {
       "name": "ch-1swiss1",
@@ -109744,10 +109748,6 @@
       "name": "ISKO-AS",
       "type": "Unknown"
     },
-    "403185": {
-      "name": "Gotschna North America",
-      "type": "NSP"
-    },
     "402792": {
       "name": "DVC-NET-1",
       "type": "Unknown"
@@ -110505,7 +110505,7 @@
       "type": "Cable/DSL/ISP"
     },
     "217692": {
-      "name": "PULSEFLARE-AS",
+      "name": "Pulseflare ehf.",
       "type": "Unknown"
     },
     "147237": {
@@ -110546,6 +110546,66 @@
     },
     "214900": {
       "name": "RiGE-AS",
+      "type": "Unknown"
+    },
+    "155177": {
+      "name": "IDNIC-NETLINKAKSES-ID",
+      "type": "Unknown"
+    },
+    "217873": {
+      "name": "jaba",
+      "type": "Unknown"
+    },
+    "215201": {
+      "name": "TVSAT-AS",
+      "type": "Unknown"
+    },
+    "270834": {
+      "name": "ASN270834",
+      "type": "Unknown"
+    },
+    "211831": {
+      "name": "Canfield",
+      "type": "Unknown"
+    },
+    "401723": {
+      "name": "PRIMECORP",
+      "type": "Unknown"
+    },
+    "268348": {
+      "name": "ASN268348",
+      "type": "Unknown"
+    },
+    "403361": {
+      "name": "DOTMOOSE",
+      "type": "NSP"
+    },
+    "275107": {
+      "name": "BLIZZARNET S.A.C.",
+      "type": "Unknown"
+    },
+    "403392": {
+      "name": "Impulse Hosting",
+      "type": "NSP"
+    },
+    "273250": {
+      "name": "273250",
+      "type": "Unknown"
+    },
+    "401048": {
+      "name": "SUPREME-SERVERS",
+      "type": "Content"
+    },
+    "275365": {
+      "name": "Zenifra",
+      "type": "Content"
+    },
+    "218241": {
+      "name": "SP9SKA",
+      "type": "Unknown"
+    },
+    "393265": {
+      "name": "WAVELINK-COMMUNICATIONS",
       "type": "Unknown"
     },
     "22822": {
@@ -114350,6 +114410,10 @@
     },
     "42830": {
       "name": "TV SAT 364",
+      "type": "Cable/DSL/ISP"
+    },
+    "263518": {
+      "name": "NOSSA NET LTDA",
       "type": "Cable/DSL/ISP"
     },
     "45582": {
@@ -119028,10 +119092,6 @@
       "name": "Acquire BPO",
       "type": "Enterprise"
     },
-    "52951": {
-      "name": "Catanduva Sistemas a Cabo",
-      "type": "Cable/DSL/ISP"
-    },
     "136311": {
       "name": "Gayatri Telecom",
       "type": "Cable/DSL/ISP"
@@ -121969,7 +122029,7 @@
       "type": "NSP"
     },
     "37347": {
-      "name": "NGCOM",
+      "name": "Ngcom Network Solution",
       "type": "Cable/DSL/ISP"
     },
     "138259": {
@@ -133352,6 +133412,10 @@
       "name": "Wesfarmers Industrial Safety NZ",
       "type": "Enterprise"
     },
+    "399348": {
+      "name": "JeanComputech Corpoation",
+      "type": "Cable/DSL/ISP"
+    },
     "269267": {
       "name": "ProLink Internet Fibra",
       "type": "Cable/DSL/ISP"
@@ -137377,7 +137441,7 @@
       "type": "Cable/DSL/ISP"
     },
     "198037": {
-      "name": "SpaceCore",
+      "name": "AS198037",
       "type": "Content"
     },
     "151533": {
@@ -138878,6 +138942,10 @@
     },
     "63150": {
       "name": "BAGE",
+      "type": "Cable/DSL/ISP"
+    },
+    "273309": {
+      "name": "ISPRO TELECOM",
       "type": "Cable/DSL/ISP"
     },
     "141591": {
@@ -145007,6 +145075,10 @@
     "217907": {
       "name": "Huangyu Network EU",
       "type": "Educational/Research"
+    },
+    "403185": {
+      "name": "Gotschna North America",
+      "type": "NSP"
     },
     "217861": {
       "name": "BRINIS-NETWORKS",
