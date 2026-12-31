@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-30T04:15:14.734Z",
+  "updated_at": "2026-12-31T04:26:15.772Z",
   "source": "PeeringDB",
-  "entry_count": 36292,
+  "entry_count": 36299,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -32936,10 +32936,6 @@
       "name": "Trading Technologies Intl",
       "type": "Unknown"
     },
-    "52951": {
-      "name": "NETFLEX TELECOMUNICACOES LTDA",
-      "type": "Cable/DSL/ISP"
-    },
     "205357": {
       "name": "winVS software",
       "type": "Enterprise"
@@ -35701,8 +35697,8 @@
       "type": "Unknown"
     },
     "198189": {
-      "name": "STEALTHVM",
-      "type": "Unknown"
+      "name": "StealthVM",
+      "type": "Content"
     },
     "205889": {
       "name": "Giga Nineveh for internet services",
@@ -57408,10 +57404,6 @@
       "name": "FIBRA PLUS TELECOM",
       "type": "NSP"
     },
-    "141033": {
-      "name": "Pranta Enterprise",
-      "type": "Unknown"
-    },
     "39032": {
       "name": "East Telecom",
       "type": "Cable/DSL/ISP"
@@ -69978,7 +69970,7 @@
     },
     "61228": {
       "name": "BGP NETWORKS",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "400091": {
       "name": "ISC F-ROOT DFW1",
@@ -71399,10 +71391,6 @@
     "272889": {
       "name": "URDATEL",
       "type": "Unknown"
-    },
-    "149873": {
-      "name": "MOBILECARE",
-      "type": "Cable/DSL/ISP"
     },
     "889": {
       "name": "Deerfield Valley Communications Union District",
@@ -73153,7 +73141,7 @@
       "type": "Cable/DSL/ISP"
     },
     "938": {
-      "name": "Fergus Euan McKay AS938",
+      "name": "RQX",
       "type": "Unknown"
     },
     "200305": {
@@ -75483,10 +75471,6 @@
     "203039": {
       "name": "Cavea",
       "type": "Content"
-    },
-    "198981": {
-      "name": "netshield BYOIP",
-      "type": "Network Services"
     },
     "400282": {
       "name": "UPX LLC",
@@ -80913,7 +80897,7 @@
       "type": "Unknown"
     },
     "49418": {
-      "name": "netshield",
+      "name": "NEWINFO SYSTEMS GLOBAL LLC",
       "type": "NSP"
     },
     "64158": {
@@ -109918,7 +109902,7 @@
     },
     "268308": {
       "name": "VIVA CONNECTION TELECOMUNICAÇÕES LTDA ME",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "26663": {
       "name": "BANTELUSACORP-01",
@@ -110249,8 +110233,8 @@
       "type": "Unknown"
     },
     "214961": {
-      "name": "STELLARGROUPSAS",
-      "type": "Unknown"
+      "name": "Stellar Group SAS - rdp.monster",
+      "type": "Content"
     },
     "200136": {
       "name": "LibraHost",
@@ -110293,8 +110277,8 @@
       "type": "Unknown"
     },
     "152004": {
-      "name": "IDNIC-TUJUHFONDASI-AS-ID",
-      "type": "Unknown"
+      "name": "Tujuh Fondasi Teknologi",
+      "type": "Cable/DSL/ISP"
     },
     "49008": {
       "name": "Elstir",
@@ -110409,7 +110393,7 @@
       "type": "Unknown"
     },
     "154745": {
-      "name": "IDNIC-OCTA-AS-ID",
+      "name": "PT Octa Netmedia Indonesia",
       "type": "Cable/DSL/ISP"
     },
     "206755": {
@@ -110426,6 +110410,10 @@
     },
     "217763": {
       "name": "BASTIVAN-CONSULTING",
+      "type": "Network Services"
+    },
+    "403158": {
+      "name": "TBAX MS Cache",
       "type": "Network Services"
     },
     "217833": {
@@ -110508,10 +110496,6 @@
       "name": "Pulseflare ehf.",
       "type": "Unknown"
     },
-    "147237": {
-      "name": "CLOUDMINI-AS-IN",
-      "type": "Unknown"
-    },
     "275081": {
       "name": "275081",
       "type": "Unknown"
@@ -110533,8 +110517,8 @@
       "type": "Unknown"
     },
     "329873": {
-      "name": "ORG-MTL17-AFRINIC",
-      "type": "Unknown"
+      "name": "Metanet Technologies KE",
+      "type": "Network Services"
     },
     "401236": {
       "name": "SBI",
@@ -110600,12 +110584,52 @@
       "name": "Zenifra",
       "type": "Content"
     },
-    "218241": {
-      "name": "SP9SKA",
-      "type": "Unknown"
-    },
     "393265": {
       "name": "WAVELINK-COMMUNICATIONS",
+      "type": "Unknown"
+    },
+    "154690": {
+      "name": "VAYNE-AS-AP",
+      "type": "NSP"
+    },
+    "275341": {
+      "name": "ASN275341",
+      "type": "Unknown"
+    },
+    "265010": {
+      "name": "ASN265010",
+      "type": "Unknown"
+    },
+    "217665": {
+      "name": "IT-FRANCESCOCAS-20261228",
+      "type": "Unknown"
+    },
+    "217959": {
+      "name": "Zero Sapte Security Srl",
+      "type": "Content"
+    },
+    "34312": {
+      "name": "ARMNET-AS",
+      "type": "Unknown"
+    },
+    "403281": {
+      "name": "TSC-NET",
+      "type": "Unknown"
+    },
+    "217781": {
+      "name": "dediswitch",
+      "type": "Unknown"
+    },
+    "403396": {
+      "name": "UNCLASS-NET",
+      "type": "Enterprise"
+    },
+    "14485": {
+      "name": "RURAL-CONNECTION-MANITOBA",
+      "type": "Unknown"
+    },
+    "275064": {
+      "name": "275064",
       "type": "Unknown"
     },
     "22822": {
@@ -118788,10 +118812,6 @@
       "name": "Penkiu kontinentu komunikaciju centras",
       "type": "Cable/DSL/ISP"
     },
-    "136917": {
-      "name": "IFRA ENTERPRISE",
-      "type": "Cable/DSL/ISP"
-    },
     "52499": {
       "name": "MegaLink IXP",
       "type": "Non-Profit"
@@ -119091,6 +119111,10 @@
     "58907": {
       "name": "Acquire BPO",
       "type": "Enterprise"
+    },
+    "52951": {
+      "name": "NETFLEX TELECOMUNICACOES LTDA",
+      "type": "Cable/DSL/ISP"
     },
     "136311": {
       "name": "Gayatri Telecom",
@@ -130131,10 +130155,6 @@
     "208434": {
       "name": "Martin Jahn",
       "type": "Educational/Research"
-    },
-    "39347": {
-      "name": "Zero Sapte Services Srl",
-      "type": "Content"
     },
     "397553": {
       "name": "FGLTEL",
@@ -141998,7 +142018,7 @@
     },
     "207530": {
       "name": "TIMOSCHAFFERT",
-      "type": "NSP"
+      "type": "Content"
     },
     "44032": {
       "name": "PP \"TRC\"City TV center\"",
@@ -145164,12 +145184,20 @@
       "name": "NIORAM-NET",
       "type": "Educational/Research"
     },
-    "403158": {
-      "name": "TBAX Cache Network",
-      "type": "Network Services"
-    },
     "403305": {
       "name": "Kaltaro Networks",
+      "type": "NSP"
+    },
+    "147237": {
+      "name": "CLOUDMINI-AS-IN",
+      "type": "Content"
+    },
+    "218241": {
+      "name": "Dawid Kulas",
+      "type": "Educational/Research"
+    },
+    "403395": {
+      "name": "Next Networks Inc",
       "type": "NSP"
     }
   }
