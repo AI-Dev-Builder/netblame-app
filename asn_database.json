@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-31T04:26:15.772Z",
+  "updated_at": "2027-01-01T04:43:16.504Z",
   "source": "PeeringDB",
-  "entry_count": 36299,
+  "entry_count": 36307,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -56762,7 +56762,7 @@
     },
     "138383": {
       "name": "Advance Communication Network Bangladesh",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "140385": {
       "name": "Inti Tech Indonesia",
@@ -89474,7 +89474,7 @@
     },
     "18956": {
       "name": "Llama Networks LLC",
-      "type": "Unknown"
+      "type": "NSP"
     },
     "141534": {
       "name": "Malachandra Broadband Services Private Limited OPC",
@@ -91689,7 +91689,7 @@
       "type": "Unknown"
     },
     "40419": {
-      "name": "Northdeck",
+      "name": "Ashland Area Amateur Radio Club",
       "type": "Educational/Research"
     },
     "151999": {
@@ -100084,10 +100084,6 @@
       "name": "PUSHPKT OU",
       "type": "Unknown"
     },
-    "153744": {
-      "name": "SPACE INFOWAY",
-      "type": "Unknown"
-    },
     "26653": {
       "name": "La Maison Simons Inc.",
       "type": "Enterprise"
@@ -102018,7 +102014,7 @@
     },
     "141083": {
       "name": "Filltech Antar Nusa",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "133729": {
       "name": "Equinox",
@@ -108476,10 +108472,6 @@
       "name": "G2 Telecommunications Group",
       "type": "Unknown"
     },
-    "155021": {
-      "name": "Access Jaringan Nusantara",
-      "type": "Cable/DSL/ISP"
-    },
     "153818": {
       "name": "MARAJA DIGITAL NUSANTARA",
       "type": "Unknown"
@@ -108942,7 +108934,7 @@
     },
     "218999": {
       "name": "N0-PW",
-      "type": "Unknown"
+      "type": "Network Services"
     },
     "50461": {
       "name": "CITYTELECOM",
@@ -109402,7 +109394,7 @@
     },
     "155127": {
       "name": "PT Meidia Fast Network",
-      "type": "Unknown"
+      "type": "Cable/DSL/ISP"
     },
     "403263": {
       "name": "MINADUKI",
@@ -110412,10 +110404,6 @@
       "name": "BASTIVAN-CONSULTING",
       "type": "Network Services"
     },
-    "403158": {
-      "name": "TBAX MS Cache",
-      "type": "Network Services"
-    },
     "217833": {
       "name": "HPRN",
       "type": "Unknown"
@@ -110461,11 +110449,11 @@
       "type": "Unknown"
     },
     "218517": {
-      "name": "Dr-Nefarios-Lab",
+      "name": "Dr-Nefarios-Lab AS218517",
       "type": "Unknown"
     },
     "218583": {
-      "name": "Dr-Nefarios-Lab !",
+      "name": "Dr-Nefarios-Lab AS218583",
       "type": "Unknown"
     },
     "155049": {
@@ -110589,7 +110577,7 @@
       "type": "Unknown"
     },
     "154690": {
-      "name": "VAYNE-AS-AP",
+      "name": "Vayne Network Pte. Ltd.",
       "type": "NSP"
     },
     "275341": {
@@ -110630,6 +110618,38 @@
     },
     "275064": {
       "name": "275064",
+      "type": "Unknown"
+    },
+    "403309": {
+      "name": "ZanHosting",
+      "type": "Content"
+    },
+    "401115": {
+      "name": "ER TECH PROS LLC",
+      "type": "Unknown"
+    },
+    "217659": {
+      "name": "VELCRON-AS",
+      "type": "Unknown"
+    },
+    "218490": {
+      "name": "Dr-Nefarios-Lab AS218490",
+      "type": "Unknown"
+    },
+    "218491": {
+      "name": "Dr-Nefarios-Lab AS218491",
+      "type": "Unknown"
+    },
+    "218998": {
+      "name": "TAIPANTRANSIT",
+      "type": "NSP"
+    },
+    "154789": {
+      "name": "IDNIC-CMPNET-ID",
+      "type": "Unknown"
+    },
+    "402715": {
+      "name": "RB-OKLAHOMA",
       "type": "Unknown"
     },
     "22822": {
@@ -113265,7 +113285,7 @@
       "type": "Cable/DSL/ISP"
     },
     "263649": {
-      "name": "BrPhonia Provedor IP",
+      "name": "BRPhonia",
       "type": "Cable/DSL/ISP"
     },
     "61449": {
@@ -143440,6 +143460,10 @@
       "name": "14097335 Canada inc",
       "type": "NSP"
     },
+    "153744": {
+      "name": "SPACE INFOWAY",
+      "type": "Cable/DSL/ISP"
+    },
     "149616": {
       "name": "Saileelas Internet Service Private Limited",
       "type": "Cable/DSL/ISP"
@@ -143686,7 +143710,7 @@
     },
     "201182": {
       "name": "IT Uoga MB",
-      "type": "Content"
+      "type": "Enterprise"
     },
     "154454": {
       "name": "PT. Dikta Teknologi",
@@ -144860,6 +144884,10 @@
       "name": "Hubs",
       "type": "Enterprise"
     },
+    "155021": {
+      "name": "Access Jaringan Nusantara",
+      "type": "Cable/DSL/ISP"
+    },
     "218222": {
       "name": "miggi",
       "type": "Content"
@@ -145183,6 +145211,10 @@
     "217725": {
       "name": "NIORAM-NET",
       "type": "Educational/Research"
+    },
+    "403158": {
+      "name": "TBAX MS Cache",
+      "type": "Network Services"
     },
     "403305": {
       "name": "Kaltaro Networks",
