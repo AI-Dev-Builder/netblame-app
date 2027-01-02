@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "updated_at": "2027-01-01T04:43:16.504Z",
+  "updated_at": "2027-01-02T04:09:19.767Z",
   "source": "PeeringDB",
-  "entry_count": 36307,
+  "entry_count": 36314,
   "entries": {
     "4436": {
       "name": "GTT Communications (AS4436)",
@@ -84353,7 +84353,7 @@
       "type": "Unknown"
     },
     "214946": {
-      "name": "Kireshki",
+      "name": "MydilaTelecom",
       "type": "Unknown"
     },
     "267704": {
@@ -88890,7 +88890,7 @@
     },
     "18340": {
       "name": "SBKOREA",
-      "type": "NSP"
+      "type": "Cable/DSL/ISP"
     },
     "329263": {
       "name": "Libyan Spider for IT LTD.",
@@ -89474,7 +89474,7 @@
     },
     "18956": {
       "name": "Llama Networks LLC",
-      "type": "NSP"
+      "type": "Cable/DSL/ISP"
     },
     "141534": {
       "name": "Malachandra Broadband Services Private Limited OPC",
@@ -110173,7 +110173,7 @@
       "type": "Cable/DSL/ISP"
     },
     "217762": {
-      "name": "ONEZEROTEL2",
+      "name": "One Zero Group Secondary Network",
       "type": "Enterprise"
     },
     "402821": {
@@ -110317,8 +110317,8 @@
       "type": "Cable/DSL/ISP"
     },
     "217735": {
-      "name": "Simon Arledal",
-      "type": "Unknown"
+      "name": "arledal.net",
+      "type": "Educational/Research"
     },
     "217879": {
       "name": "Anke",
@@ -110410,10 +110410,6 @@
     },
     "61139": {
       "name": "TV-TEOMAR-AS",
-      "type": "Unknown"
-    },
-    "55676": {
-      "name": "GARUDA-AS-ID",
       "type": "Unknown"
     },
     "201249": {
@@ -110644,12 +110640,32 @@
       "name": "TAIPANTRANSIT",
       "type": "NSP"
     },
-    "154789": {
-      "name": "IDNIC-CMPNET-ID",
-      "type": "Unknown"
-    },
     "402715": {
       "name": "RB-OKLAHOMA",
+      "type": "Unknown"
+    },
+    "217713": {
+      "name": "evlos",
+      "type": "Content"
+    },
+    "217678": {
+      "name": "One Zero Group Primary Network",
+      "type": "Enterprise"
+    },
+    "40403": {
+      "name": "RCS-ASN",
+      "type": "Cable/DSL/ISP"
+    },
+    "275070": {
+      "name": "Kingdom Network, C.A.",
+      "type": "Cable/DSL/ISP"
+    },
+    "64294": {
+      "name": "PAC-GCS",
+      "type": "Unknown"
+    },
+    "154821": {
+      "name": "ELITEEVPERTH-AS-AP",
       "type": "Unknown"
     },
     "22822": {
@@ -137524,6 +137540,10 @@
       "name": "CIANET TELECOM",
       "type": "Cable/DSL/ISP"
     },
+    "216432": {
+      "name": "Yuan Network",
+      "type": "Educational/Research"
+    },
     "151210": {
       "name": "NEXGENET COMPANY LIMITED",
       "type": "NSP"
@@ -138913,7 +138933,7 @@
       "type": "Cable/DSL/ISP"
     },
     "50338": {
-      "name": "GamerHost s.r.o.",
+      "name": "PacketRush.com",
       "type": "NSP"
     },
     "34945": {
@@ -144409,7 +144429,7 @@
       "type": "Content"
     },
     "218973": {
-      "name": "ONEZEROTEL",
+      "name": "One Zero Telecommunications",
       "type": "NSP"
     },
     "218969": {
@@ -144657,7 +144677,7 @@
       "type": "Content"
     },
     "402011": {
-      "name": "Braeden LLC",
+      "name": "Márquez LLC",
       "type": "Government"
     },
     "218593": {
@@ -145216,6 +145236,10 @@
       "name": "TBAX MS Cache",
       "type": "Network Services"
     },
+    "55676": {
+      "name": "GARUDA-AS-ID",
+      "type": "Cable/DSL/ISP"
+    },
     "403305": {
       "name": "Kaltaro Networks",
       "type": "NSP"
@@ -145231,6 +145255,10 @@
     "403395": {
       "name": "Next Networks Inc",
       "type": "NSP"
+    },
+    "154789": {
+      "name": "IDNIC-CMPNET-ID",
+      "type": "Unknown"
     }
   }
 }
